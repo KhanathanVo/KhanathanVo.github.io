@@ -26,7 +26,7 @@ The vehicle is designed to be **positively buoyant**: when its position estimate
 
 ## Modular Internals
 
-![Top view of the POBS chassis showing the central internal bay](/images/pobs/pobs-internals-top.png)
+![Animation of the modular internal tray sliding out of the POBS chassis](/images/pobs/POBSInternalsGif5.gif)
 
 The electronics and internal hardware sit on a **modular tray that slides out** of the central bay as one unit. Instead of disassembling the hull to reach a component, the whole internal stack can be pulled out, worked on at the bench, and slid back in. This makes iteration much faster while the electrical and software teams are still changing the layout.
 
