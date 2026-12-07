@@ -17,6 +17,8 @@ POBS is a cost-effective, resilient, and energy-efficient autonomous underwater 
 
 The vehicle is designed to be **positively buoyant**: when its position estimate drifts too far, it can rise to the surface, re-localize with GPS, and dive again.
 
+Currently, the project is in its early design phases; electronics, design, and manufacturing are still going through review
+
 ## Chassis and Thruster Layout
 
 - 3D-printed AUV chassis that mounts **6 Blue Robotics T200 thrusters**: 4 vertical and 2 horizontal
