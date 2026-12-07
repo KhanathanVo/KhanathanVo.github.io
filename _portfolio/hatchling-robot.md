@@ -2,13 +2,13 @@
 title: "Hatchling Development Program: Cube-Stacking Robot"
 excerpt: "Team Lead for a cube-stacking robot with mecanum drive and a four-bar lift. Won 1st place out of 20 teams and set the program's stack height record of 6 cubes (15\").<br/><img src='/images/hatchling/hatchling-robot-cad.png' alt='CAD render of the Hatchling cube-stacking robot' width='500'>"
 collection: portfolio
-date: 2025-08-01
+date: 2025-08-01 # sets the order on the Portfolio page (newest first)
+timeline: "August 2025 – December 2025"
 ---
 
 ![CAD render of the Hatchling cube-stacking robot](/images/hatchling/hatchling-robot-cad.png)
 
 **Role:** Team Lead · TURTLE Hatchling Development Program  
-**Timeline:** August 2025 – December 2025  
 **Tools:** SolidWorks CAD, 3D printing, laser cutting, ESP32
 
 ## Overview
