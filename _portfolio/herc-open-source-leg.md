@@ -86,3 +86,6 @@ $$\tau = k\left(\theta_{eq} - \theta\right) - c\,\dot{\theta}$$
 - The stiffness and damping set how the joint responds, through its natural frequency and damping ratio, where $$J$$ is the joint's moment of inertia:
 
 $$\omega_n = \sqrt{\frac{k}{J}} \qquad \zeta = \frac{c}{2\sqrt{kJ}}$$
+
+- The controller still requires some tuning. Unfortunately, I was not personally able to finish it or get it to work correctly before this semester's finals season
+- I'm planning to take on more responsibilities within TURTLE, so I am not planning to continue at the HERC Lab in Spring 2027; this controller has been handed off to a peer 
