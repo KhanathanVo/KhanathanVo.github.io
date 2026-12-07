@@ -2,7 +2,7 @@
 title: "TURTLE Robotics Fidget Spinners"
 excerpt: "TURTLE Robotics-branded fidget spinners.<br/><img src='/images/side-projects/turtle-spinners/spinner-cad.png' alt='CAD render of the TURTLE fidget spinner' width='400'>"
 collection: side_projects
-date: 2026-10-01 # sets the order on the Side Projects page (newest first)
+date: 2026-10-15 # sets the order on the Side Projects page (newest first)
 timeline: "October 2026"
 ---
 
