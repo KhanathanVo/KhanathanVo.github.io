@@ -1,4 +1,5 @@
 ---
+published: false # hidden from the site; this file is kept as a formatting reference
 permalink: /markdown/
 title: "Markdown"
 author_profile: true
