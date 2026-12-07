@@ -66,6 +66,7 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin stiffened
 
 ## Project Poster
 
-Team poster summarizing the mechanical, electrical, and software work on POBS. Click the image to open it at full size.
+Team poster summarizing the mechanical, electrical, and software work on POBS.
 
 [![POBS project poster](/images/pobs/pobs-poster.jpg)](/images/pobs/pobs-poster.jpg)
+<p align="center"><em>Project poster (click to enlarge)</em></p>
