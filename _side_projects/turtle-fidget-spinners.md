@@ -14,6 +14,7 @@ timeline: "October 2026"
 ## Overview
 
  - TURTLE Robotics-branded fidget spinners that I developed recently. They were balanced using SolidWorks Mass Properties tools
+ - They feature chamfered edges to prevent discomfort when holding, are balanced to prevent wobbling, and are printed fully solid to increase spin time
  - These Spinners were originally developed as a prize for the winners of TURTLE's Development program competitions. (Hatchling Tournament and Mechanical Incubator Tournament)
  - However, they were quite popular with members, with many requests to create more.
 
