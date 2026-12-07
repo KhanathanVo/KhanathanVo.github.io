@@ -1,47 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 700" width="1100" height="700" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 740" width="1140" height="740" font-family="Helvetica, Arial, sans-serif">
 <style>.t{font-size:16px;font-weight:700;text-anchor:middle;fill:#222}.s{font-size:13px;text-anchor:middle;fill:#444}.w{font-size:13px;font-weight:600}.n{font-size:13px;text-anchor:middle;fill:#555;font-style:italic}</style>
-<rect width="1100" height="700" fill="#fff"/>
 <path d="M960,100 L960,140 L250,140" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round"/>
-<path d="M990,100 L990,156 L235,156" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
 <path d="M250,140 L250,180" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round"/>
 <path d="M520,140 L520,180" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round"/>
 <path d="M790,140 L790,180" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round"/>
-<path d="M235,156 L235,180" fill="none" stroke="#fff" stroke-width="8"/>
+<text x="815" y="132" class="w" text-anchor="start" fill="#d62828">7.2 V to VS</text>
+<path d="M990,100 L990,156 L235,156" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
 <path d="M235,156 L235,180" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
-<path d="M505,156 L505,180" fill="none" stroke="#fff" stroke-width="8"/>
 <path d="M505,156 L505,180" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
-<path d="M775,156 L775,180" fill="none" stroke="#fff" stroke-width="8"/>
 <path d="M775,156 L775,180" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
-<text x="815" y="132" class="w" fill="#d62828">Battery + to VS</text>
-<text x="840" y="174" class="w" fill="#222">Battery – to GND</text>
-<path d="M100,100 L100,180" fill="none" stroke="#fff" stroke-width="8"/>
-<path d="M100,100 L100,180" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round"/>
+<text x="840" y="174" class="w" text-anchor="start" fill="#222">GND</text>
+<path d="M990,156 L1110,156 L1110,690 L490,690 L490,640" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M100,100 L100,180" fill="none" stroke="#666" stroke-width="3" stroke-linejoin="round"/>
 <rect x="50" y="40" width="100" height="60" rx="8" fill="#fff6cc" stroke="#3d4144" stroke-width="2"/>
 <text x="100.0" y="66.0" class="t">TT motor</text>
 <text x="100.0" y="86.0" class="s">Front-left</text>
-<path d="M220,100 L220,180" fill="none" stroke="#fff" stroke-width="8"/>
-<path d="M220,100 L220,180" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round"/>
+<path d="M220,100 L220,180" fill="none" stroke="#666" stroke-width="3" stroke-linejoin="round"/>
 <rect x="170" y="40" width="100" height="60" rx="8" fill="#fff6cc" stroke="#3d4144" stroke-width="2"/>
 <text x="220.0" y="66.0" class="t">TT motor</text>
 <text x="220.0" y="86.0" class="s">Front-right</text>
-<path d="M370,100 L370,180" fill="none" stroke="#fff" stroke-width="8"/>
-<path d="M370,100 L370,180" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round"/>
+<path d="M370,100 L370,180" fill="none" stroke="#666" stroke-width="3" stroke-linejoin="round"/>
 <rect x="320" y="40" width="100" height="60" rx="8" fill="#fff6cc" stroke="#3d4144" stroke-width="2"/>
 <text x="370.0" y="66.0" class="t">TT motor</text>
 <text x="370.0" y="86.0" class="s">Rear-left</text>
-<path d="M490,100 L490,180" fill="none" stroke="#fff" stroke-width="8"/>
-<path d="M490,100 L490,180" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round"/>
+<path d="M490,100 L490,180" fill="none" stroke="#666" stroke-width="3" stroke-linejoin="round"/>
 <rect x="440" y="40" width="100" height="60" rx="8" fill="#fff6cc" stroke="#3d4144" stroke-width="2"/>
 <text x="490.0" y="66.0" class="t">TT motor</text>
 <text x="490.0" y="86.0" class="s">Rear-right</text>
-<path d="M700,100 L700,180" fill="none" stroke="#fff" stroke-width="8"/>
-<path d="M700,100 L700,180" fill="none" stroke="#555" stroke-width="3" stroke-linejoin="round"/>
+<path d="M700,100 L700,180" fill="none" stroke="#666" stroke-width="3" stroke-linejoin="round"/>
 <rect x="620" y="40" width="160" height="60" rx="8" fill="#fff6cc" stroke="#3d4144" stroke-width="2"/>
 <text x="700.0" y="66.0" class="t">TT motor</text>
 <text x="700.0" y="86.0" class="s">Arm lift</text>
 <rect x="860" y="40" width="220" height="60" rx="8" fill="#ffe3e3" stroke="#3d4144" stroke-width="2"/>
 <text x="970.0" y="66.0" class="t">Battery pack</text>
-<text x="970.0" y="86.0" class="s">Motor power</text>
+<text x="970.0" y="86.0" class="s">7.2 V 2200 mAh NiMH</text>
 <rect x="40" y="180" width="240" height="120" rx="8" fill="#ffe9e0" stroke="#3d4144" stroke-width="2"/>
 <text x="160.0" y="227.0" class="t">L298N #1 — Front drive</text>
 <text x="160.0" y="247.0" class="s">OUT1/2 + OUT3/4: 2 motors</text>
@@ -51,45 +43,76 @@
 <text x="430.0" y="247.0" class="s">OUT1/2 + OUT3/4: 2 motors</text>
 <text x="430.0" y="264.0" class="s">ENA / ENB: PWM speed</text>
 <rect x="580" y="180" width="240" height="120" rx="8" fill="#ffe9e0" stroke="#3d4144" stroke-width="2"/>
-<text x="700.0" y="227.0" class="t">L298N #3 — Arm</text>
-<text x="700.0" y="247.0" class="s">OUT1/2: 1 motor</text>
-<text x="700.0" y="264.0" class="s">ENA jumpered: no PWM</text>
-<path d="M160,300 L160,330 L390,330 L390,380" fill="none" stroke="#fff" stroke-width="8"/>
-<path d="M160,300 L160,330 L390,330 L390,380" fill="none" stroke="#1d6fb8" stroke-width="3" stroke-linejoin="round"/>
-<path d="M430,300 L430,380" fill="none" stroke="#fff" stroke-width="8"/>
-<path d="M430,300 L430,380" fill="none" stroke="#1d6fb8" stroke-width="3" stroke-linejoin="round"/>
-<path d="M700,300 L700,340 L590,340 L590,380" fill="none" stroke="#fff" stroke-width="8"/>
-<path d="M700,300 L700,340 L590,340 L590,380" fill="none" stroke="#1d6fb8" stroke-width="3" stroke-linejoin="round"/>
+<text x="700.0" y="218.0" class="t">L298N #3 — Arm</text>
+<text x="700.0" y="238.0" class="s">OUT1/2: 1 motor</text>
+<text x="700.0" y="255.0" class="s">ENA jumpered: no PWM</text>
+<text x="700.0" y="272.0" class="s">5 V out powers logic</text>
+<path d="M160,300 L160,330 L390,330 L390,400" fill="none" stroke="#1d6fb8" stroke-width="3" stroke-linejoin="round"/>
+<path d="M430,300 L430,400" fill="none" stroke="#1d6fb8" stroke-width="3" stroke-linejoin="round"/>
+<path d="M700,300 L700,340 L560,340 L560,400" fill="none" stroke="#1d6fb8" stroke-width="3" stroke-linejoin="round"/>
 <text x="60" y="350" class="w" text-anchor="start" fill="#1d6fb8">IN1–IN4 (direction)</text>
 <text x="60" y="366" class="w" text-anchor="start" fill="#e07a00">+ ENA/ENB (PWM)</text>
 <text x="440" y="358" class="w" text-anchor="start" fill="#1d6fb8">IN1–IN4</text>
 <text x="440" y="374" class="w" text-anchor="start" fill="#e07a00">+ ENA/ENB</text>
-<text x="710" y="330" class="w" text-anchor="start" fill="#1d6fb8">IN1–IN2 only</text>
-<rect x="330" y="380" width="320" height="260" rx="8" fill="#e6f0fb" stroke="#3d4144" stroke-width="2"/>
-<text x="490.0" y="479.0" class="t">ESP32-WROOM</text>
-<text x="490.0" y="499.0" class="s">Microcontroller</text>
-<text x="490.0" y="516.0" class="s"></text>
-<text x="490.0" y="533.0" class="s">Drive speed calibrated per motor</text>
-<text x="490.0" y="550.0" class="s">in code (PWM duty)</text>
-<path d="M650,422 L860,422" fill="none" stroke="#e07a00" stroke-width="3" stroke-linejoin="round"/>
-<text x="755" y="414" class="w" text-anchor="middle" fill="#e07a00">PWM signal</text>
-<rect x="860" y="400" width="220" height="48" rx="8" fill="#eef7ee" stroke="#3d4144" stroke-width="2"/>
-<text x="970.0" y="420.0" class="t">MG90 micro servo</text>
-<text x="970.0" y="440.0" class="s">End effector</text>
-<path d="M650,492 L860,492" fill="none" stroke="#2a9d4b" stroke-width="3" stroke-linejoin="round"/>
-<text x="755" y="484" class="w" text-anchor="middle" fill="#2a9d4b">TRIG / ECHO</text>
-<rect x="860" y="470" width="220" height="48" rx="8" fill="#eef7ee" stroke="#3d4144" stroke-width="2"/>
-<text x="970.0" y="490.0" class="t">Ultrasonic sensor</text>
-<text x="970.0" y="510.0" class="s">Distance</text>
-<path d="M650,562 L860,562" fill="none" stroke="#7b3fb0" stroke-width="3" stroke-linejoin="round"/>
-<text x="755" y="554" class="w" text-anchor="middle" fill="#7b3fb0">GPIO</text>
-<rect x="860" y="540" width="220" height="48" rx="8" fill="#eef7ee" stroke="#3d4144" stroke-width="2"/>
-<text x="970.0" y="560.0" class="t">LED</text>
-<text x="970.0" y="580.0" class="s">Indicator</text>
-<path d="M650,622 L860,622" fill="none" stroke="#1d6fb8" stroke-width="3" stroke-linejoin="round"/>
-<text x="755" y="614" class="w" text-anchor="middle" fill="#1d6fb8">SDA / SCL (I²C)</text>
-<rect x="860" y="600" width="220" height="48" rx="8" fill="#eef7ee" stroke="#3d4144" stroke-width="2"/>
-<text x="970.0" y="620.0" class="t">MPU-6050 (GY-521)</text>
-<text x="970.0" y="640.0" class="s">IMU</text>
-<text x="550" y="680" class="n">Signal names shown, not GPIO numbers. Servo, sensor and LED share the 5 V / GND rail on the breadboard; all grounds are common.</text>
+<text x="598" y="332" class="w" text-anchor="start" fill="#1d6fb8">IN1–IN2 only</text>
+<path d="M790,300 L790,370 L840,370 L840,630" fill="none" stroke="#c2185b" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<path d="M790,370 L620,370 L620,400" fill="none" stroke="#c2185b" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<text x="802" y="362" class="w" text-anchor="start" fill="#c2185b">5 V</text>
+<text x="628" y="392" class="w" text-anchor="start" fill="#c2185b">5 V in</text>
+<rect x="330" y="400" width="320" height="240" rx="8" fill="#e6f0fb" stroke="#3d4144" stroke-width="2"/>
+<text x="490.0" y="489.0" class="t">ESP32-WROOM</text>
+<text x="490.0" y="509.0" class="s">Microcontroller</text>
+<text x="490.0" y="526.0" class="s"></text>
+<text x="490.0" y="543.0" class="s">Drive speed calibrated per motor</text>
+<text x="490.0" y="560.0" class="s">in code (PWM duty)</text>
+<text x="498" y="682" class="w" text-anchor="start" fill="#222">GND</text>
+<path d="M650,444 L860,444" fill="none" stroke="#e07a00" stroke-width="3" stroke-linejoin="round"/>
+<text x="745" y="436" class="w" text-anchor="middle" fill="#e07a00">PWM signal</text>
+<path d="M840,430 L860,430" fill="none" stroke="#c2185b" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<path d="M1080,444 L1110,444" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="860" y="420" width="220" height="48" rx="8" fill="#eef7ee" stroke="#3d4144" stroke-width="2"/>
+<text x="970.0" y="440.0" class="t">MG90 micro servo</text>
+<text x="970.0" y="460.0" class="s">End effector</text>
+<path d="M650,514 L860,514" fill="none" stroke="#2a9d4b" stroke-width="3" stroke-linejoin="round"/>
+<text x="745" y="506" class="w" text-anchor="middle" fill="#2a9d4b">TRIG / ECHO</text>
+<path d="M840,500 L860,500" fill="none" stroke="#c2185b" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<path d="M1080,514 L1110,514" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="860" y="490" width="220" height="48" rx="8" fill="#eef7ee" stroke="#3d4144" stroke-width="2"/>
+<text x="970.0" y="510.0" class="t">Ultrasonic sensor</text>
+<text x="970.0" y="530.0" class="s">Distance</text>
+<path d="M650,584 L860,584" fill="none" stroke="#7b3fb0" stroke-width="3" stroke-linejoin="round"/>
+<text x="745" y="576" class="w" text-anchor="middle" fill="#7b3fb0">GPIO (via resistor)</text>
+<path d="M1080,584 L1110,584" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="860" y="560" width="220" height="48" rx="8" fill="#eef7ee" stroke="#3d4144" stroke-width="2"/>
+<text x="970.0" y="580.0" class="t">LED</text>
+<text x="970.0" y="600.0" class="s">Indicator</text>
+<path d="M650,644 L860,644" fill="none" stroke="#1d6fb8" stroke-width="3" stroke-linejoin="round"/>
+<text x="745" y="636" class="w" text-anchor="middle" fill="#1d6fb8">SDA / SCL (I²C)</text>
+<path d="M840,630 L860,630" fill="none" stroke="#c2185b" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<path d="M1080,644 L1110,644" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="860" y="620" width="220" height="48" rx="8" fill="#eef7ee" stroke="#3d4144" stroke-width="2"/>
+<text x="970.0" y="640.0" class="t">MPU-6050 (GY-521)</text>
+<text x="970.0" y="660.0" class="s">IMU</text>
+<text x="570.0" y="725" class="n">Signal names shown, not GPIO numbers. Dots mark connections; lines that cross without a dot are not connected.</text>
+<path d="M40,430 L80,430" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round"/>
+<text x="90" y="435" class="w" text-anchor="start" fill="#333">7.2 V battery</text>
+<path d="M40,452 L80,452" fill="none" stroke="#c2185b" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
+<text x="90" y="457" class="w" text-anchor="start" fill="#333">5 V</text>
+<path d="M40,474 L80,474" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<text x="90" y="479" class="w" text-anchor="start" fill="#333">Ground</text>
+<path d="M40,496 L80,496" fill="none" stroke="#1d6fb8" stroke-width="3" stroke-linejoin="round"/>
+<text x="90" y="501" class="w" text-anchor="start" fill="#333">Signal</text>
+<circle cx="520" cy="140" r="5" fill="#d62828"/>
+<circle cx="790" cy="140" r="5" fill="#d62828"/>
+<circle cx="505" cy="156" r="5" fill="#222"/>
+<circle cx="775" cy="156" r="5" fill="#222"/>
+<circle cx="990" cy="156" r="5" fill="#222"/>
+<circle cx="790" cy="370" r="5" fill="#c2185b"/>
+<circle cx="840" cy="430" r="5" fill="#c2185b"/>
+<circle cx="1110" cy="444" r="5" fill="#222"/>
+<circle cx="840" cy="500" r="5" fill="#c2185b"/>
+<circle cx="1110" cy="514" r="5" fill="#222"/>
+<circle cx="1110" cy="584" r="5" fill="#222"/>
+<circle cx="840" cy="630" r="5" fill="#c2185b"/>
+<circle cx="1110" cy="644" r="5" fill="#222"/>
 </svg>
