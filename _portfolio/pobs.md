@@ -28,7 +28,9 @@ The vehicle is designed to be **positively buoyant**: when its position estimate
 
 ![Animation of the modular internal tray sliding out of the POBS chassis](/images/pobs/POBSInternalsGif5.gif)
 
-The electronics and internal hardware sit on a **modular tray that slides out** of the central bay as one unit. Instead of disassembling the hull to reach a component, the whole internal stack can be pulled out, worked on at the bench, and slid back in. This makes iteration much faster while the electrical and software teams are still changing the layout.
+- The electronics and internal hardware sit on a **modular tray that slides out** of the central bay as one unit.
+- Instead of disassembling the hull to reach a component, the whole internal skeleton can be pulled out, worked on, and slid back in. This makes iteration much faster while electrical and software teams manage the layout.
+- A line of 3d-printed polycarbonate rings is placed along the interior walls of the tube to split the tube into smaller sections, increasing the max stress that the pressure vessel can handle
 
 ## Chassis Wing: Section View
 
@@ -37,14 +39,14 @@ The electronics and internal hardware sit on a **modular tray that slides out** 
 Each wing of the chassis is a 3D-printed part with a **thin outer skin stiffened by an internal grid of ribs**:
 
 - The **cross-braced rib pattern** carries loads across the wing while leaving most of the volume hollow, keeping the part light and cutting print time and material
-- The ribs divide the wing into small pockets, so the thin skin is supported over short spans instead of one large unsupported panel
+- The shell is purposely left open to allow water to freely flow through it, preventing the shell from crushing under pressure
 - The **row of through holes along the outer edge** is used to mount modular attachments to the outside of the vehicle, such as the fins and the sonar mount
-- **Two long holes run through the part**, which mount it on **5/16" threaded rods**
+- **Two long holes run through the part**, allowing every shell component to be mounted along **4 5/16" threaded rods** which acts as the vehicles external skeleton
 
 ## Pressure Vessel
 
-- **7 L thin-wall polycarbonate** pressure vessel to house the electronics
-- Rated for **15 m depth**: wall geometry and seals were selected using **hoop stress** and **end-cap load** calculations
+- **7 L thin-wall polycarbonate** pressure vessel to house the electronic
+- Rated for **10 m depth**: wall geometry and seals were selected using **hoop stress** and **end-cap load** calculations
 - Designed within a **$500 budget**
 
 ## Hydrodynamics
