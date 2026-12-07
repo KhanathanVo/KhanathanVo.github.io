@@ -58,9 +58,6 @@ timeline: "January 2026 – Present"
   </div>
 </div>
 
-- Placeholder: add notes about the gear/sprocket reduction system here.
-- Placeholder: add more notes here.
-
 <div style="display:flex; gap:15px; align-items:flex-start;">
   <div style="flex:1.1516 1 0; min-width:0; text-align:center;">
     <img src="/images/blnc/gt2-pulley-cad.png" alt="CAD model of a 3D-printed GT2 timing belt pulley" style="display:block; width:100%; height:auto;">
