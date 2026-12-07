@@ -9,7 +9,7 @@ timeline: "September 2026 – November 2026"
 <img src="/images/side-projects/incubator-tournament/arena-cad.png" alt="Complete CAD model of the combat robot arena: a clear-walled box on a wooden base" style="display:block; width:100%; max-width:560px; margin:0 auto;">
 
 **Role:** Mechanical Incubator Instructor  
-**Tools:** Woodworking (table saw), aluminum extrusion framing, plywood and Lexan fabrication, combat robot design, mentoring
+**Tools:** Woodworking, aluminum extrusion framing, plywood and Lexan fabrication, combat robot design, mentoring
 
 ## Overview
 
