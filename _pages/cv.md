@@ -71,7 +71,7 @@ Work Experience
 ## Texas A&M University, College of Engineering
 *College Station, TX*
 
-**Peer Teacher** – ENGR 102, ENGR 216 · *August 2025 – Present*
+**Peer Teacher** – ENGR 102, ENGR 216 · *August 2025 – December 2026*
 * Instruct 100+ students in Python, guiding program design, debugging, and implementation strategies
 * Teach mechanics concepts (kinematics, statics, rotational dynamics) through interactive problem-solving, emphasizing free-body diagrams and force equilibrium
 * Provide one-on-one academic support, diagnosing learning barriers and coaching students to conceptual mastery
