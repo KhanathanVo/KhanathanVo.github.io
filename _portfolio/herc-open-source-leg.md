@@ -63,3 +63,9 @@ timeline: "May 2026 – December 2026"
 - The impedance controller makes the actuator behave like a virtual spring and damper.
 - I worked in a team of 2 to design a test fixture for the controller
 - The Raspberry PI 5 is connected to and controls the actuator using a USB-to-CAN adapter
+
+[![Wiring diagram: a laptop powers a Raspberry Pi 5 over USB-C, the Pi connects over USB to a USB-to-CAN adapter, which drives the AK80-9 actuator over CAN H and CAN L with a 120 ohm termination resistor at each end of the bus; a Kobalt 24 V battery powers the actuator](/images/herc/wiring-diagram.svg)](/images/herc/wiring-diagram.svg)
+<p align="center"><em>Wiring diagram (click to enlarge)</em></p>
+
+- The actuator is powered by a 24 V Kobalt battery, while the Raspberry Pi is powered over USB-C from a laptop
+- The CAN bus has a 120 Ω termination resistor at each end, across CAN H and CAN L, to prevent signal reflections
