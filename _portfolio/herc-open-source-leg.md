@@ -26,35 +26,27 @@ timeline: "May 2026 – December 2026"
     <em style="font-size:0.85em;">1. Ankle Electronics Cover</em>
   </div>
   <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/herc/ankle-cover.png" alt="CAD model of the ankle cover" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
-    <em style="font-size:0.85em;">2. Ankle Cover</em>
-  </div>
-  <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/herc/encoder-mount-2.png" alt="CAD model of the encoder mount (alternate)" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
-    <em style="font-size:0.85em;">3. Encoder Mount (Alternate)</em>
-  </div>
-</div>
-
-<div style="display:flex; gap:15px; margin-bottom:15px;">
-  <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/herc/encoder-mount.png" alt="CAD model of the encoder mount" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
-    <em style="font-size:0.85em;">4. Encoder Mount</em>
-  </div>
-  <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/herc/encoder-mount-knee.png" alt="CAD model of the knee encoder mount" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
-    <em style="font-size:0.85em;">5. Knee Encoder Mount</em>
-  </div>
-  <div style="flex:1 1 0; min-width:0; text-align:center;">
     <img src="/images/herc/knee-cover.png" alt="CAD model of the knee cover" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
-    <em style="font-size:0.85em;">6. Knee Cover</em>
+    <em style="font-size:0.85em;">2. Knee Cover</em>
+  </div>
+  <div style="flex:1 1 0; min-width:0; text-align:center;">
+    <img src="/images/herc/ankle-encoder-mount.png" alt="CAD model of the ankle encoder mount" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
+    <em style="font-size:0.85em;">3. Ankle Encoder Mount</em>
   </div>
 </div>
 
 <div style="display:flex; gap:15px; margin-bottom:15px;">
+  <div style="flex:1 1 0; min-width:0; text-align:center;">
+    <img src="/images/herc/knee-encoder-mount.png" alt="CAD model of the knee encoder mount" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
+    <em style="font-size:0.85em;">4. Knee Encoder Mount</em>
+  </div>
   <div style="flex:1 1 0; min-width:0; text-align:center;">
     <img src="/images/herc/magnet-holder.png" alt="CAD model of the magnet holder" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
-    <em style="font-size:0.85em;">7. Magnet Holder</em>
+    <em style="font-size:0.85em;">5. Magnet Holder</em>
   </div>
   <div style="flex:1 1 0; min-width:0;"></div>
-  <div style="flex:1 1 0; min-width:0;"></div>
 </div>
+
+- Many of the parts that were developed for the HOSL were designed with CNC machining in mind and had tapped holes. Due to limited budget and available parts, one of my jobs was to identify and adapt non-load-bearing parts from an aluminum construction into 3D printed parts
+- Due to the change in manufacturing methods and hardware, I also usually had to change hole patterns, part thickness, and design tolerances
+- Due to increasing space requirements in the ankle and knee, I also needed to increase the amount of available space inside the leg's shell by increasing the spacing between the leg and the cover. This was difficult as I also needed to try to maintain the outer aesthetic silhouette of the leg
