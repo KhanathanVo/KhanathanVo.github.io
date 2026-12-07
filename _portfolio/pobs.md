@@ -30,11 +30,11 @@ Currently, the project is in its early design phases; electronics, design, and m
 
 ![Section view of one of the POBS chassis wings, showing the internal rib structure](/images/pobs/pobs-wing-section.png)
 
-Each wing of the chassis is a 3D-printed part with a **thin outer skin stiffened by an internal grid of ribs**:
+Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thick) stiffened by an internal grid of ribs**:
 
 - The **cross-braced rib pattern** carries loads across the wing while leaving most of the volume hollow, keeping the part light and cutting print time and material
 - The shell is purposely left open to allow water to freely flow through it, preventing the shell from being crushed under external pressure
-- The **row of through holes along the outer edge** is used to mount modular attachments to the outside of the vehicle, such as the fins and the sonar mount
+- The **row of through holes along the outer edge** is used to mount modular attachments to the outside of the vehicle, such as the fins, a sonar mount, or ballast
 - **Two long holes run through the part**, allowing every shell component to be mounted along **4 5/16" threaded rods** which acts as the vehicles external skeleton
 
 ## Pressure Vessel
@@ -50,7 +50,7 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin stiffened
 - The end cap will be **machined from an aluminum pipe** and filled with an **aluminum round that is sealed using flexible marine epoxy**
 - It seals against the pressure vessel using a **double radial O-ring seal**
 - Multiple **WetLink penetrators** pass through the end cap to connect the internal electronics to the external thrusters and electronics
-- To help manage **thermal runaway** inside the vessel, the aluminum pipe is **thermally bridged to the internal electronics with heat pipes**. Since the end cap is in contact with the surrounding water, it acts as a heat sink and helps dissipate heat out of the vessel
+- To help manage **thermal runaway** inside the vessel, the aluminum pipe is **thermally bridged to the internal electronics (Raspberry Pi 5 & Battery Pack) with heat pipes**. Since the end cap is in contact with the surrounding water, it acts as a heat sink and helps dissipate heat out of the vessel
 
 ## Modular Internals
 
@@ -58,7 +58,7 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin stiffened
 
 - The electronics and internal hardware sit on a **modular tray that slides out** of the central bay as one unit.
 - Instead of disassembling the hull to reach a component, the whole internal skeleton can be pulled out, worked on, and slid back in. This makes iteration much faster while electrical and software teams manage the layout.
-- A line of 3d-printed polycarbonate rings is placed along the interior walls of the tube to split the tube into smaller sections, increasing the max stress that the pressure vessel can handle
+- A line of 3d-printed polycarbonate rings is placed along the interior walls of the tube to split the tube into smaller 10 cm sections, increasing the max stress that the pressure vessel can handle
 
 ## Future Plans
 
