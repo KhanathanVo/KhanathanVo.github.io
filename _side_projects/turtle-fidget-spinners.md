@@ -30,7 +30,7 @@ timeline: "October 2026"
 
 - I created the **first iteration** using an existing SVG of the TURTLE Robotics logo; however, it was large and slightly cumbersome to spin in hand
 - The **second iteration** was made smaller, but after the size decrease, it became apparent that the spinner was unbalanced and vibrated significantly while spinning
-- For the **third iteration**, I manually sketched out a new TURTLE Logo 2d profile that was actually symmetrical. It used **M5 nuts** that were embedded inside the print during a print pause as counterweights to balance the spinner. The version used in the photo used brass nuts and had Mini Logo skate bearings for an extremely smooth spinning experience. These were handed out to Development program winners
+- For the **third iteration**, I manually sketched out a new 2D profile of the TURTLE logo that was actually symmetrical. It used **M5 nuts** that were embedded inside the print during a print pause as counterweights to balance the spinner and increase angular momentum. The version used in the photo used brass nuts and had Mini Logo skate bearings for an extremely smooth spinning experience. These were handed out to Development program winners
 - A cheaper **fourth iteration** was developed afterwards to fill the demand for non-exclusive Turtle Spinners
 
 ## Mass Produced Spinners
