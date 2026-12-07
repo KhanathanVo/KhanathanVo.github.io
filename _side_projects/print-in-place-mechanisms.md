@@ -20,9 +20,13 @@ timeline: "October 2026"
 
 ## Overview
 
-- Placeholder: describe the print-in-place mechanisms here
+- There was a time when I was interested in creating print-in-place designs
+- These require somewhat tight tolerances to prevent play, while also needing loose enough tolerances to prevent parts from fusing
+- Both designs require no support material and are assembled as printed.
 
 ## ASME x TURTLE Pumpkin CAD Competition
+
+ - To compete in the TURTLE Robotics x ASME Pumpkin CAD Competition, I needed to design something cool using a provided pumpkin-shaped 3D model.
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:1.5em;">
   <div style="flex:0.51 1 0; min-width:0; text-align:center;">
@@ -46,7 +50,7 @@ timeline: "October 2026"
   </div>
 </div>
 
-- **Snap-fit joint:** a print-in-place joint with a snap fit that snaps together once assembled
-- **Roller bearing:** a print-in-place roller bearing
-- **Living hinge:** a living hinge that bends, then the end piece slots into a hole
-- **Cone joint:** another print-in-place joint, made from a positive and negative cone
+- **Snap-fit joint:** a print-in-place joint that snaps together once folded into place
+- **Roller bearing:** a print-in-place roller bearing that can roll immediately after printing
+- **Living hinge:** a living hinge that bends, the end piece slots into a hole to lock the assembly together
+- **Cone joint:** another print-in-place joint, made from a positive cone and a negative cone
