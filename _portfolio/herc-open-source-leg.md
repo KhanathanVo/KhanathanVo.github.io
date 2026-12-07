@@ -21,7 +21,7 @@ timeline: "May 2026 – December 2026"
 <video src="/images/herc/leg-test.mp4" poster="/images/herc/leg-test-poster.jpg" controls autoplay loop muted playsinline aria-label="The HOSL mounted on a bench test stand, swinging its knee and ankle under actuator control" style="display:block; width:100%; max-width:360px; margin:0 auto;"></video>
 <p align="center"><em>Actuator test of the HOSL</em></p>
 
-## Adapting Parts for 3D Printing
+## Electronics Mounting/Covers
 
 <div style="display:flex; gap:15px; margin-bottom:15px;">
   <div style="flex:1 1 0; min-width:0; text-align:center;">
@@ -50,13 +50,16 @@ timeline: "May 2026 – December 2026"
   <div style="flex:1 1 0; min-width:0;"></div>
 </div>
 
-- Many of the parts that were developed for the HOSL were designed with CNC machining in mind and had tapped holes. Due to limited budget and available parts, one of my jobs was to identify and adapt non-load-bearing parts from an aluminum construction into 3D printed parts
+- Many of the parts that were developed for the HOSL were designed with CNC machining in mind and had tapped holes. Due to limited budget and available parts, one of my jobs was to identify and adapt non-load-bearing parts from an aluminum construction into 3D-printed parts
 - Due to the change in manufacturing methods and hardware, I also usually had to change hole patterns, part thickness, and design tolerances
-- Due to increasing space requirements in the ankle and knee, I also needed to increase the amount of available space inside the leg's shell by increasing the spacing between the leg and the cover. This was difficult as I also needed to try to maintain the outer aesthetic silhouette of the leg
+- Increasing space requirements in the ankle and knee dictated an increase in the amount of available space in the leg's shell. The covers over the shell were lifted away from the cavity; this was difficult as I also needed to try to maintain the outer aesthetic silhouette of the leg
 
 ## Impedance Controller
 
 <video src="/images/herc/impedance-controller.mp4" poster="/images/herc/impedance-controller-poster.jpg" controls autoplay loop muted playsinline aria-label="The AK80-9 actuator with a 3D-printed arm being pushed by hand and springing back to its setpoint" style="display:block; width:100%; max-width:360px; margin:0 auto;"></video>
 <p align="center"><em>Impedance controller test on the AK80-9 actuator</em></p>
 
-- The impedance controller makes the actuator behave like a virtual spring and damper: when the arm is pushed away from its setpoint, the actuator applies a restoring torque based on how far and how fast it moved, then settles back to its resting position
+- This semester I started work on developing an impedance controller for the AK80-9 Actuators used on the HOSL
+- The impedance controller makes the actuator behave like a virtual spring and damper.
+- I worked in a team of 2 to design a test fixture for the controller
+- The Raspberry PI 5 is connected to and controls the actuator using a USB-to-CAN adapter
