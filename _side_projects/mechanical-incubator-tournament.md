@@ -32,10 +32,10 @@ timeline: "September 2026 – November 2026"
  - The arena sits atop a folding plywood base assembly. The base is used to raise the height of the arena up to enable a standing viewpoint during the tournament.
 
 <div style="display:flex; gap:15px; align-items:center;">
-  <div style="flex:0.75 1 0; min-width:0;">
+  <div style="flex:1 1 0; min-width:0;">
     <img src="/images/side-projects/incubator-tournament/arena-assembly.jpg" alt="Team members assembling the arena frame outdoors at night" style="display:block; width:100%; height:auto;">
   </div>
-  <div style="flex:0.75 1 0; min-width:0;">
+  <div style="flex:1 1 0; min-width:0;">
     <img src="/images/side-projects/incubator-tournament/arena-fabrication.jpg" alt="Cutting plywood arena parts on a table saw" style="display:block; width:100%; height:auto;">
   </div>
 </div>
