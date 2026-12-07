@@ -69,3 +69,20 @@ timeline: "May 2026 – December 2026"
 
 - The actuator is powered by a 24 V Kobalt battery, while the Raspberry Pi is powered over USB-C from a laptop
 - The CAN bus has a 120 Ω termination resistor at each end, across CAN H and CAN L, to prevent signal reflections
+
+### Mass-Spring-Damper Model
+
+<img src="/images/herc/mass-spring-damper.png" alt="Mass-spring-damper diagram: a mass m on a spring k and damper c, with displacement x" style="display:block; width:100%; max-width:360px; margin:0 auto;">
+<p align="center"><em>Mass-spring-damper system</em></p>
+
+- The equation of motion for a mass-spring-damper system, where $$m$$ is the mass, $$c$$ is the damping coefficient, $$k$$ is the spring stiffness, and $$F$$ is the applied force:
+
+$$m\ddot{x} + c\dot{x} + kx = F$$
+
+- The impedance controller applies this model to the rotating joint, commanding a torque $$\tau$$ based on the joint angle $$\theta$$, its equilibrium angle $$\theta_{eq}$$, and the joint velocity $$\dot{\theta}$$:
+
+$$\tau = k\left(\theta_{eq} - \theta\right) - c\,\dot{\theta}$$
+
+- The stiffness and damping set how the joint responds, through its natural frequency and damping ratio, where $$J$$ is the joint's moment of inertia:
+
+$$\omega_n = \sqrt{\frac{k}{J}} \qquad \zeta = \frac{c}{2\sqrt{kJ}}$$
