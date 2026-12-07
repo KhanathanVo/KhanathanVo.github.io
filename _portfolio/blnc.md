@@ -20,7 +20,7 @@ timeline: "January 2026 – Present"
 <img src="/images/blnc/blnc-assembly.jpg" alt="The finished BLNC mechanical assembly: white 3D-printed body on aluminum legs with wheels" style="display:block; width:100%; max-width:480px; margin:0 auto;">
 <p align="center"><em>Finished mechanical assembly</em></p>
 
-## Gearboxes
+## Power Transmission
 
 <div style="display:flex; gap:15px; align-items:flex-start;">
   <div style="flex:1.0 1 0; min-width:0; text-align:center;">
