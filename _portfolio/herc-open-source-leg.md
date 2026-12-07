@@ -9,7 +9,7 @@ timeline: "May 2026 – December 2026"
 <img src="/images/herc/open-source-leg.jpg" alt="The HERC open-source prosthetic leg mounted on a bench test stand" style="display:block; width:100%; max-width:480px; margin:0 auto;">
 
 **Role:** Undergraduate Researcher · Human-Empowering Robotics & Control (HERC) Lab  
-**Tools:** Onshape CAD, MATLAB, CAN bus, IMUs and force-sensitive resistors (FSRs), Plot Juggler
+**Tools:** Onshape CAD, MATLAB, CAN bus, IMUs and force-sensitive resistors (FSRs), Plot Juggler, Geometric Design & Tolerance (GD&T)
 
 ## Overview
 
