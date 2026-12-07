@@ -25,16 +25,20 @@ timeline: "January 2026 – Present"
 <div style="display:flex; gap:15px; align-items:flex-start;">
   <div style="flex:1.0 1 0; min-width:0; text-align:center;">
     <img src="/images/blnc/gearbox-cycloidal.png" alt="CAD model of a cycloidal gearbox" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <em style="font-size:0.85em;">CAD model of a cycloidal gearbox</em>
   </div>
   <div style="flex:0.9935 1 0; min-width:0; text-align:center;">
     <img src="/images/blnc/gearbox-planetary.png" alt="CAD model of a planetary gearbox" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <em style="font-size:0.85em;">CAD model of a planetary gearbox</em>
   </div>
   <div style="flex:0.7864 1 0; min-width:0; text-align:center;">
     <img src="/images/blnc/gearbox-gear-sprocket.png" alt="CAD model of a spur gear and sprocket gearbox" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <em style="font-size:0.85em;">CAD model of a spur gearbox</em>
   </div>
 </div>
 
-- Placeholder: add notes about the gearboxes here.
+- Multiple drivetrain reduction solutions were explored over the course of this project
+- Initial plans were to use either planetary gearboxes or cycloidal drives
+- However, it was decided to use a spur gear train that utilizes multiple different 20 DP gears to end in a 20:1 gear ratio
+- This is to facilitate the advancement of the project timeline to finish either this semester or next semester
+- So, spur gears were chosen due to their ease of assembly and iteration
