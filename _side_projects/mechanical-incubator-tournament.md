@@ -16,7 +16,7 @@ timeline: "September 2026 – November 2026"
 - This was TURTLE Robotic's first time trying out its Mechanical Incubator
 - An arena needed to be built and multiple PLANT class combat robots needed to be created in order to hold a competition
 
-## Arena Creation
+## Arena Fabrication
 
 <div style="display:flex; gap:15px; align-items:center;">
   <div style="flex:1.5644 1 0; min-width:0;">
@@ -30,6 +30,18 @@ timeline: "September 2026 – November 2026"
 
  - The actual arena that the combat robots battle inside consists of a frame made up of Aluminum Extrusions. The floor and ceiling are made from 1" Plywood Sheet; 1/4" Lexan sheet is used for the  exterior walls. 
  - The arena sits atop a folding plywood base assembly. The base is used to raise the height of the arena up to enable a standing viewpoint during the tournament.
+
+<div style="display:flex; gap:15px; align-items:center;">
+  <div style="flex:0.75 1 0; min-width:0;">
+    <img src="/images/side-projects/incubator-tournament/arena-assembly.jpg" alt="Team members assembling the arena frame outdoors at night" style="display:block; width:100%; height:auto;">
+  </div>
+  <div style="flex:0.75 1 0; min-width:0;">
+    <img src="/images/side-projects/incubator-tournament/arena-fabrication.jpg" alt="Cutting plywood arena parts on a table saw" style="display:block; width:100%; height:auto;">
+  </div>
+</div>
+<p align="center"><em>In progress assembly and fabrication of arena parts</em></p>
+
+ - Placeholder: add notes about the arena fabrication here.
 
 ## Competitor Robots
 
@@ -62,3 +74,5 @@ timeline: "September 2026 – November 2026"
     <em style="font-size:0.85em;">6. RobotAnts</em>
   </div>
 </div>
+
+ - Placeholder: add notes about the competitor robots here.
