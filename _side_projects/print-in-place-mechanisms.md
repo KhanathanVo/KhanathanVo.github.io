@@ -65,3 +65,11 @@ timeline: "October 2026"
 <p align="center"><em>Final PIP pumpkin tank placed next to the CAD Competition Trophy</em></p>
 
 - I won the competition vote and got this cool trophy
+
+## Print In Place Combat Robot
+
+<img src="/images/side-projects/print-in-place/pip-combat-robot.jpg" alt="A gray 3D-printed print-in-place combat robot model with a vertical spinner" style="display:block; width:100%; max-width:480px; margin:0 auto;">
+<p align="center"><em>A print in place combat robot model developed using the same techniques as the pumpkin</em></p>
+
+- This was created as a prototype trophy for our Mechanical Incubator Tournament Winners. They competed against each other using Plastic Antweight class combat robots
+- It uses living hinges to fold the frame down after printing, a snap-fitted joint to lock the frame together, and a cone hinge to allow the vertical spinner to spin freely
