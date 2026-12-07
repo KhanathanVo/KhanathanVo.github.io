@@ -28,6 +28,9 @@ timeline: "September 2026 – November 2026"
 </div>
 <p align="center"><em>Incubator Combat Robot Arena Split into 2 constituent Halves</em></p>
 
+ - The actual arena that the combat robots battle inside consists of a frame made up of Aluminum Extrusions. The floor and ceiling are made from 1" Plywood Sheet; 1/4" Lexan sheet is used for the  exterior walls. 
+ - The arena sits atop a folding plywood base assembly. The base is used to raise the height of the arena up to enable a standing viewpoint during the tournament.
+
 ## Competitor Robots
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:1em;">
