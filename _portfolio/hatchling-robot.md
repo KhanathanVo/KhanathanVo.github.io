@@ -76,6 +76,12 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 [![Wiring diagram of the Hatchling robot](/images/hatchling/hatchling-wiring-diagram.svg)](/images/hatchling/hatchling-wiring-diagram.svg)
 <p align="center"><em>Wiring diagram (click to enlarge)</em></p>
 
+**Software**
+
+- The robot was driven with a **custom controller** designed by the TURTLE development team at the time
+- The ESP32 uses the **NetController** library to receive inputs from the controller and drive the robot
+- Drivetrain speed is set with **PWM duty cycle** on each motor's enable pin, using the calibrated value for each wheel so the robot drives straight
+
 ## Results
 
 - **1st place out of 20 teams** in the Hatchling competition

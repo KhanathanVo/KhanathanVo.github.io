@@ -53,11 +53,11 @@
 <path d="M160,300 L160,330 L390,330 L390,400" fill="none" stroke="#1d6fb8" stroke-width="3" stroke-linejoin="round"/>
 <path d="M430,300 L430,400" fill="none" stroke="#1d6fb8" stroke-width="3" stroke-linejoin="round"/>
 <path d="M700,300 L700,340 L560,340 L560,400" fill="none" stroke="#1d6fb8" stroke-width="3" stroke-linejoin="round"/>
-<text x="60" y="350" class="w" text-anchor="start" fill="#1d6fb8">IN1–IN4 (direction)</text>
-<text x="60" y="366" class="w" text-anchor="start" fill="#e07a00">+ ENA/ENB (PWM)</text>
+<text x="170" y="350" class="w" text-anchor="start" fill="#1d6fb8">IN1–IN4</text>
+<text x="170" y="366" class="w" text-anchor="start" fill="#e07a00">+ ENA/ENB</text>
 <text x="440" y="358" class="w" text-anchor="start" fill="#1d6fb8">IN1–IN4</text>
 <text x="440" y="374" class="w" text-anchor="start" fill="#e07a00">+ ENA/ENB</text>
-<text x="598" y="332" class="w" text-anchor="start" fill="#1d6fb8">IN1–IN2 only</text>
+<text x="598" y="332" class="w" text-anchor="start" fill="#1d6fb8">IN1–IN4</text>
 <path d="M790,300 L790,370" fill="none" stroke="#c2185b" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
 <path d="M790,370 L620,370 L620,400" fill="none" stroke="#c2185b" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
 <text x="802" y="362" class="w" text-anchor="start" fill="#c2185b">5 V</text>
@@ -72,8 +72,11 @@
 <path d="M650,536 L860,536" fill="none" stroke="#2a9d4b" stroke-width="3" stroke-linejoin="round"/>
 <text x="745" y="529" class="w" text-anchor="middle" fill="#2a9d4b">TRIG / ECHO</text>
 <path d="M1080,536 L1110,536" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
-<path d="M650,616 L860,616" fill="none" stroke="#7b3fb0" stroke-width="3" stroke-linejoin="round"/>
-<text x="745" y="609" class="w" text-anchor="middle" fill="#7b3fb0">GPIO (via resistor)</text>
+<path d="M650,616 L740,616" fill="none" stroke="#7b3fb0" stroke-width="3" stroke-linejoin="round"/>
+<path d="M800,616 L860,616" fill="none" stroke="#7b3fb0" stroke-width="3" stroke-linejoin="round"/>
+<path d="M740,616 L745,608 L755,624 L765,608 L775,624 L785,608 L795,624 L800,616" fill="none" stroke="#7b3fb0" stroke-width="3" stroke-linejoin="round"/>
+<text x="770" y="602" class="w" text-anchor="middle" fill="#7b3fb0">220 Ω</text>
+<text x="695" y="609" class="w" text-anchor="middle" fill="#7b3fb0">GPIO</text>
 <path d="M1080,616 L1110,616" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
 <path d="M1080,60 L1095,60 L1095,432 L1080,432" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round"/>
 <path d="M650,510 L860,510" fill="none" stroke="#0f8b8d" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 5"/>
@@ -83,7 +86,7 @@
 <rect x="860" y="500" width="220" height="48" rx="8" fill="#eef7ee" stroke="#3d4144" stroke-width="2"/>
 <text x="970.0" y="529.0" class="t">Ultrasonic sensor</text>
 <rect x="860" y="580" width="220" height="48" rx="8" fill="#eef7ee" stroke="#3d4144" stroke-width="2"/>
-<text x="970.0" y="609.0" class="t">LED</text>
+<text x="970.0" y="609.0" class="t">Red LED</text>
 <text x="570.0" y="725" class="n">Signal names shown, not GPIO numbers. Dots mark connections; lines that cross without a dot are not connected.</text>
 <path d="M40,430 L80,430" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round"/>
 <text x="90" y="435" class="w" text-anchor="start" fill="#333">7.2 V battery / motor +</text>
