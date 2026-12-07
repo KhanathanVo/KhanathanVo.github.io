@@ -35,7 +35,7 @@ Relevant Experience
 
 **Design Lead** – Positive Operative Buoyancy Submersible (POBS) · *September 2026 – Present*
 * Design a 3D-printed AUV chassis to mount 6 T200 thrusters (4 vertical, 2 horizontal) for 5-DOF underwater control
-* Engineer a 7 L thin-wall polycarbonate pressure vessel designed for 15 m depth, using hoop stress and end-cap load calculations to select wall geometry and seals within a $500 budget
+* Engineer a 7 L thin-wall polycarbonate pressure vessel designed for 10 m depth, using hoop stress and end-cap load calculations to select wall geometry and seals within a $500 budget
 * Conduct CFD simulations with ANSYS Fluent to model and reduce hydrodynamic drag on chassis geometry
 
 **Development Director** – Hatchling Development Program, Mechanical Incubator · *May 2026 – Present*
