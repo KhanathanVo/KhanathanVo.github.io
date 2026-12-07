@@ -41,4 +41,8 @@ timeline: "January 2026 – Present"
 - Initial plans were to use either planetary gearboxes or cycloidal drives
 - However, it was decided to use a spur gear train that utilizes multiple different 20 DP gears to end in a 20:1 gear ratio
 - This is to facilitate the advancement of the project timeline to finish either this semester or next semester
+
+<img src="/images/blnc/gearbox-assembled.jpg" alt="The assembled spur gear train inside the 3D-printed gearbox housing" style="display:block; width:100%; max-width:480px; margin:0 auto;">
+<p align="center"><em>Assembled spur gear train</em></p>
+
 - So, spur gears were chosen due to their ease of assembly and iteration
