@@ -71,7 +71,7 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 - The drivetrain drivers have **PWM speed control enabled**. The speed of each drivetrain motor was **manually calibrated in code** to keep the speed between motors consistent
 - The arm driver has its **ENA pin bridged**, which turns off PWM control, this is disabled in order to increase the max current that the motor receives
 - An **MG90 micro servo** acts as the end effector
-- An **ultrasonic sensor** acts as a rearview camera on the robot that detects when cubes are nearby (this was made in order to receive bonus points durinig the tournament), and an **LED** is controlled by its readings
+- An **ultrasonic sensor** acts as a rearview camera on the robot that detects when cubes are nearby (this was made in order to receive bonus points during the tournament), and an **LED** is controlled by its readings
 
 [![Wiring diagram of the Hatchling robot](/images/hatchling/hatchling-wiring-diagram.svg)](/images/hatchling/hatchling-wiring-diagram.svg)
 <p align="center"><em>Wiring diagram (click to enlarge)</em></p>
@@ -86,7 +86,7 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 
 - **1st place out of 20 teams** in the Hatchling competition
 - Set the current program **stack height record of 6 cubes (15")**
-- While the max height that the robot can stack is 8 cubes, tournament time constraints and pressure from opponents reduced the maximum amount of cubes we were able to stack
+- While the max height that the robot can stack is 8 cubes, tournament time constraints and pressure from opponents reduced the maximum number of cubes we were able to stack
 
 <div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:flex-start; gap:1.5em;">
   <div style="flex:1 1 280px; text-align:center;">
