@@ -52,14 +52,14 @@ timeline: "October 2026"
   </div>
   <div style="flex:1.16 1 0; min-width:0; text-align:center;">
     <img src="/images/side-projects/print-in-place/cone-joint.png" alt="Section view of a print-in-place joint made from a positive and negative cone" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Cone joint</em>
+    <em style="font-size:0.85em;">Cone hinge</em>
   </div>
 </div>
 
 - **Snap-fit joint:** a print-in-place joint that snaps together once folded into place
 - **Roller bearing:** a print-in-place roller bearing that can roll immediately after printing
 - **Living hinge:** a living hinge that bends, the end piece slots into a hole to lock the assembly together
-- **Cone joint:** another print-in-place joint, made from a positive cone and a negative cone
+- **Cone hinge:** another print-in-place hinge, made from a positive cone and a negative cone
 
 ![The final print-in-place pumpkin tank next to the pumpkin CAD competition trophy](/images/side-projects/print-in-place/pumpkin-tank-trophy.jpg)
 <p align="center"><em>Final PIP pumpkin tank placed next to the CAD Competition Trophy</em></p>
