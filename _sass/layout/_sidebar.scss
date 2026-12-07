@@ -216,6 +216,25 @@
   @include breakpoint($large) {
     margin-top: 10px;
     margin-bottom: 20px;
+    line-height: 1.4;
+  }
+
+  /* Each bio line sits on its own line in the sidebar.
+     On phones only the first line shows, next to the name. */
+  .bio-line {
+    display: block;
+
+    @include breakpoint($large) {
+      margin-bottom: 0.5em;
+    }
+  }
+
+  .bio-extra {
+    display: none;
+
+    @include breakpoint($large) {
+      display: block;
+    }
   }
 }
 
