@@ -9,22 +9,24 @@ date: 2025-08-01
 
 **Role:** Team Lead · TURTLE Hatchling Development Program  
 **Timeline:** August 2025 – December 2025  
-**Tools:** CAD, 3D printing, laser cutting
+**Tools:** SolidWorks CAD, 3D printing, laser cutting, ESP32
 
 ## Overview
 
-The Hatchling Development Program is TURTLE's 10-week program that teaches new members core robotics and mechanical engineering skills. I led a team of 3 to design and build a robot that picks up foam cubes and stacks them as high as possible.
+The Hatchling Development Program is TURTLE's 10-week program that teaches new members core robotics and mechanical engineering skills. I led a team of 3 to design and build a robot that picks up foam cubes and stacks them as high as possible. This was my first SolidWorks design project and my opening entry into TURTLE Robotics.
 
 ## Design
 
-- **Mecanum wheels** for omnidirectional driving, so the robot can line up with the stack without turning
-- A **four-bar parallel lifting mechanism** that keeps the end of the arm level as it raises the cube
-- A **25:1 gear reduction** driving the arm, for precise control of the lift height
-- The structure is built from **3D-printed and laser-cut** parts
+- The goal of this year's Hatchling game was to design a robot that can collect foam cubes and deposit them into a team zone, while also stacking them to gain bonus points 
+- **Mecanum wheels** were created for omnidirectional driving, so the robot can line up with the stack without turning
+- A **four-bar parallel lifting mechanism** keeps the end of the arm level as it raises the cube
+- A **25:1 gear reduction** is used to allow cheap TT motors to drive the arm while also enabling precise control of the manipulator's height
 
 ## Holonomic Drivetrain
 
-The robot drives on four **custom mecanum wheels**. Each wheel has angled rollers around its rim, so by spinning the wheels in different combinations the robot can drive forward, turn, or **strafe sideways** without changing its heading. This made it much easier to line up with the stack.
+- The robot drives on four **custom mecanum wheels**. Each wheel pushes diagonally at a 45° angle, so by spinning the wheels in different combinations, the robot can drive forward, turn, or **strafe sideways** without changing its heading. This made it much easier to line up with the stack.
+- Each Mecanum wheel is printed in 3 parts: 2 nearly identical halves and a shaft adapter.
+- 8 3D-printed rollers are affixed around the circumference of the wheels to vector thrust. They have a PLA-printed core and a TPU outer shell. They were originally printed in two separate pieces, then assembled by hand. However, due to equipment improvements, the rollers are now printed together as a composite TPU/PLA structure using an IDEX 3D printer
 
 <table>
   <tr>
@@ -32,7 +34,7 @@ The robot drives on four **custom mecanum wheels**. Each wheel has angled roller
     <td width="50%"><img src="/images/hatchling/mecanum-wheel-prototype.jpg" alt="3D-printed mecanum wheel prototype"></td>
   </tr>
   <tr>
-    <td align="center"><em>Mecanum wheel CAD</em></td>
+    <td align="center"><em>Mecanum wheel CAD Screenshot</em></td>
     <td align="center"><em>3D-printed prototype</em></td>
   </tr>
 </table>
