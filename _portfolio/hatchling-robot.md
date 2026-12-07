@@ -15,12 +15,24 @@ date: 2025-08-01
 
 The Hatchling Development Program is TURTLE's 10-week program that teaches new members core robotics and mechanical engineering skills. I led a team of 3 to design and build a robot that picks up foam cubes and stacks them as high as possible. This was my first SolidWorks design project and my opening entry into TURTLE Robotics.
 
+<img src="/images/hatchling/hatchling-stacking.gif" alt="The robot picking up foam cubes and stacking them into a tower during testing" style="display:block; width:100%; max-width:560px; margin:0 auto;">
+<p align="center"><em>The robot stacking cubes in test conditions, up to a max height of 8 cubes</em></p>
+
 ## Design
 
 - The goal of this year's Hatchling game was to design a robot that can collect foam cubes and deposit them into a team zone, while also stacking them to gain bonus points 
 - **Mecanum wheels** were created for omnidirectional driving, so the robot can line up with the stack without turning
 - A **four-bar parallel lifting mechanism** keeps the end of the arm level as it raises the cube
 - A **25:1 gear reduction** is used to allow cheap TT motors to drive the arm while also enabling precise control of the manipulator's height
+
+## Four-Bar Lift and Gear Reduction
+
+![CAD render of the four-bar lift with its TT motor and 25:1 gear reduction](/images/hatchling/four-bar-lift-cad.png)
+
+- The arm is a **four-bar parallel linkage**: two parallel links connect the tower to the end of the arm, so the end stays level through the whole range of motion and the cube doesn't tip as it's lifted
+- A small TT motor drives the arm through a **25:1 gear reduction** to the large spur gear on the lower link
+- The reduction gives the cheap TT motor enough torque to lift the arm and a cube, and lets the driver set the manipulator's height precisely when lining up with the top of the stack
+- The links are cut out with triangular pockets to keep the arm light, which reduces the load on the motor
 
 ## Holonomic Drivetrain
 
@@ -50,8 +62,13 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 - **1st place out of 20 teams** in the Hatchling competition
 - Set the current program **stack height record of 6 cubes (15")**
 
-![Our team with the robot and the winner's trophy after the Hatchling competition](/images/hatchling/hatchling-win.jpg)
-<p align="center"><em>Our team after winning 1st place in the Hatchling competition</em></p>
-
-![Our team kneeling behind the record 6-cube stack, with the robot on the field](/images/hatchling/hatchling-stack-record.jpg)
-<p align="center"><em>Setting the program stack height record of 6 cubes (15")</em></p>
+<div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:flex-start; gap:1.5em;">
+  <div style="flex:1 1 280px; text-align:center;">
+    <img src="/images/hatchling/hatchling-win.jpg" alt="Our team with the robot and the winner's trophy after the Hatchling competition" style="display:block; width:100%; height:auto; margin:0 auto;">
+    <em style="font-size:0.85em;">Our team after winning 1st place in the Hatchling competition</em>
+  </div>
+  <div style="flex:1 1 280px; text-align:center;">
+    <img src="/images/hatchling/hatchling-stack-record.jpg" alt="Our team kneeling behind the record 6-cube stack, with the robot on the field" style="display:block; width:100%; height:auto; margin:0 auto;">
+    <em style="font-size:0.85em;">Setting the program stack height record of 6 cubes (15")</em>
+  </div>
+</div>
