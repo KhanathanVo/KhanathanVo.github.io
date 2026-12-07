@@ -13,12 +13,32 @@ date: 2026-09-01
 
 ## Overview
 
-POBS is an autonomous underwater vehicle (AUV) being developed by TURTLE. As Design Lead, I'm responsible for the vehicle's chassis, pressure vessel, and hydrodynamic design.
+POBS is a cost-effective, resilient, and energy-efficient autonomous underwater vehicle (AUV) being developed by TURTLE to create detailed maps of the bottom of bodies of water. As Design Lead, I'm responsible for the vehicle's chassis, pressure vessel, and hydrodynamic design.
+
+The vehicle is designed to be **positively buoyant**: when its position estimate drifts too far, it can rise to the surface, re-localize with GPS, and dive again.
 
 ## Chassis and Thruster Layout
 
 - 3D-printed AUV chassis that mounts **6 Blue Robotics T200 thrusters**: 4 vertical and 2 horizontal
-- The thruster arrangement gives **5-degree-of-freedom** underwater control
+- The thruster arrangement gives **5 independently actuated degrees of freedom**
+- The hull shape was developed with **surface modeling** and refined with CFD for better fluid-dynamic performance
+- The chassis doubles as a **modular test bed**: its shape leaves room to mount sensors and hardware along both the outer surface and the interior
+
+## Modular Internals
+
+![Top view of the POBS chassis showing the central internal bay](/images/pobs/pobs-internals-top.png)
+
+The electronics and internal hardware sit on a **modular tray that slides out** of the central bay as one unit. Instead of disassembling the hull to reach a component, the whole internal stack can be pulled out, worked on at the bench, and slid back in. This makes iteration much faster while the electrical and software teams are still changing the layout.
+
+## Chassis Wing: Section View
+
+![Section view of one of the POBS chassis wings, showing the internal rib structure](/images/pobs/pobs-wing-section.png)
+
+Each wing of the chassis is a 3D-printed part with a **thin outer skin stiffened by an internal grid of ribs**:
+
+- The **cross-braced rib pattern** carries loads across the wing while leaving most of the volume hollow, keeping the part light and cutting print time and material
+- The ribs divide the wing into small pockets, so the thin skin is supported over short spans instead of one large unsupported panel
+- The **row of holes along the inner edge** is where the wing fastens to the central spine of the chassis, so each wing can be printed, replaced, or revised on its own
 
 ## Pressure Vessel
 
@@ -29,3 +49,9 @@ POBS is an autonomous underwater vehicle (AUV) being developed by TURTLE. As Des
 ## Hydrodynamics
 
 - **CFD simulations in ANSYS Fluent** to model flow around the chassis and reduce hydrodynamic drag
+
+## Project Poster
+
+Team poster summarizing the mechanical, electrical, and software work on POBS. Click the image to open it at full size.
+
+[![POBS project poster](/images/pobs/pobs-poster.jpg)](/images/pobs/pobs-poster.jpg)
