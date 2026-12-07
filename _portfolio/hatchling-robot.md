@@ -66,7 +66,7 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
   </div>
 </div>
 
-- The robot is controlled by an **ESP32-WROOM** microcontroller mounted on a breadboard
+- The robot is controlled by an **ESP32-WROOM-32** microcontroller mounted on a breadboard
 - **3 L298N dual H-bridge motor drivers** run **5 TT motors**
 - The drivetrain drivers have **PWM speed control enabled**. The speed of each drivetrain motor was **manually calibrated in code** to keep the speed between motors consistent
 - The arm driver has its **ENA pin bridged**, which turns off PWM control, this is disabled in order to increase the max current that the motor receives
