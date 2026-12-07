@@ -30,7 +30,7 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 ![CAD render of the four-bar lift with its TT motor and 25:1 gear reduction](/images/hatchling/four-bar-lift-cad.png)
 
 - The arm is a **four-bar parallel linkage** that uses 2 parallel links to connect the tower to the end of the arm, so the end effector stays level through the whole range of motion and the cube doesn't tip as it's lifted
-- A small TT motor drives the arm through a **25:1 gear reduction** to the large spur gear on the lower link
+- A small TT motor drives the arm through a **25:1 gear reduction**
 - The reduction gives the cheap TT motor enough torque to lift the arm and a cube, and lets the driver (me) set the manipulator's height precisely when lining up with the top of the stack
 - The links are laser-cut out of plywood with triangular pockets to reduce the arm's weight, which reduces the load on the motor
 
