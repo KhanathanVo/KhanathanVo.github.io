@@ -27,3 +27,35 @@ timeline: "September 2026 – November 2026"
   </div>
 </div>
 <p align="center"><em>Incubator Combat Robot Arena Split into 2 constituent Halves</em></p>
+
+## Competitor Robots
+
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:1em;">
+  <div style="flex:1 1 0; min-width:0; text-align:center;">
+    <img src="/images/side-projects/incubator-tournament/robot-cleaners.jpg" alt="Cleaners, the #1 ranked combat robot" style="display:block; width:100%; aspect-ratio:4/3; object-fit:cover;">
+    <em style="font-size:0.85em;">1. Cleaners</em>
+  </div>
+  <div style="flex:1 1 0; min-width:0; text-align:center;">
+    <img src="/images/side-projects/incubator-tournament/robot-team-7.jpg" alt="Team 7, the #2 ranked combat robot" style="display:block; width:100%; aspect-ratio:4/3; object-fit:cover;">
+    <em style="font-size:0.85em;">2. Team 7</em>
+  </div>
+  <div style="flex:1 1 0; min-width:0; text-align:center;">
+    <img src="/images/side-projects/incubator-tournament/robot-schichachaelaryok.jpg" alt="Schichachaelaryok, the #3 ranked combat robot" style="display:block; width:100%; aspect-ratio:4/3; object-fit:cover;">
+    <em style="font-size:0.85em;">3. Schichachaelaryok</em>
+  </div>
+</div>
+
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:1em;">
+  <div style="flex:1 1 0; min-width:0; text-align:center;">
+    <img src="/images/side-projects/incubator-tournament/robot-bernoullis-equation.jpg" alt="Bernoulli’s Equation, the #4 ranked combat robot" style="display:block; width:100%; aspect-ratio:4/3; object-fit:cover;">
+    <em style="font-size:0.85em;">4. Bernoulli’s Equation</em>
+  </div>
+  <div style="flex:1 1 0; min-width:0; text-align:center;">
+    <img src="/images/side-projects/incubator-tournament/robot-farjkarl.jpg" alt="FARJKARL, the #5 ranked combat robot" style="display:block; width:100%; aspect-ratio:4/3; object-fit:cover;">
+    <em style="font-size:0.85em;">5. FARJKARL</em>
+  </div>
+  <div style="flex:1 1 0; min-width:0; text-align:center;">
+    <img src="/images/side-projects/incubator-tournament/robot-robotants.jpg" alt="RobotAnts, the #6 ranked combat robot" style="display:block; width:100%; aspect-ratio:4/3; object-fit:cover;">
+    <em style="font-size:0.85em;">6. RobotAnts</em>
+  </div>
+</div>
