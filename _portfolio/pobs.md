@@ -2,13 +2,13 @@
 title: "Positive Operative Buoyancy Submersible (POBS)"
 excerpt: "Design Lead for a 3D-printed autonomous underwater vehicle with 5-DOF thruster control, a 10 m-rated pressure vessel, and CFD-optimized chassis.<br/><img src='/images/pobs/pobs-cad-render.png' alt='CAD render of the POBS submersible' width='500'>"
 collection: portfolio
-date: 2026-09-01
+date: 2026-09-01 # sets the order on the Portfolio page (newest first)
+timeline: "September 2026 – Present"
 ---
 
 ![CAD render of the POBS submersible](/images/pobs/pobs-cad-render.png)
 
 **Role:** Design Lead · Texas A&M University Robotics Team & Leadership Experience (TURTLE)  
-**Timeline:** September 2026 – Present  
 **Tools:** SolidWorks CAD, ANSYS Fluent, 3D printing, Machining
 
 ## Overview
