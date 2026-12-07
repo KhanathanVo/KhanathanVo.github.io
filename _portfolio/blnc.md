@@ -14,7 +14,7 @@ timeline: "January 2026 – Present"
 ## Overview
 
 - BLNC is a wheeled double inverted pendulum robot designed to balance and transport 3 kg under dynamic conditions
-- Designed multiple high-torque (30 N·m) power transmission systems: a 10:1 cycloidal drive, a 16:1 gear and sprocket system, and a 20:1 gear train, fabricated via 3D printing and CNC-milled aluminum
+- Designed multiple high-torque (30 N·m) power transmission systems: a 10:1 cycloidal drive, a 24:1 gear and sprocket system, and a 20:1 gear train, fabricated via 3D printing and CNC-milled aluminum
 - Designed a pulley and belt system and a chain and sprocket system to transfer 30 N·m across a distance of 55 cm
 
 <img src="/images/blnc/blnc-assembly.jpg" alt="The finished BLNC mechanical assembly: white 3D-printed body on aluminum legs with wheels" style="display:block; width:100%; max-width:480px; margin:0 auto;">
@@ -46,3 +46,17 @@ timeline: "January 2026 – Present"
 <p align="center"><em>Assembled spur gear train</em></p>
 
 - So, spur gears were chosen due to their ease of assembly and iteration
+
+<div style="display:flex; gap:15px; align-items:center;">
+  <div style="flex:1.6 1 0; min-width:0; text-align:center;">
+    <img src="/images/blnc/gear-sprocket-cad.png" alt="CAD model of the hybrid gear and sprocket reduction system inside the robot body" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">CAD model of the hybrid gear/sprocket reduction system</em>
+  </div>
+  <div style="flex:1 1 0; min-width:0; text-align:center;">
+    <img src="/images/blnc/gear-sprocket-assembled.jpg" alt="The assembled hybrid gear and sprocket reduction system with its chain running down the robot body" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Assembled hybrid gear/sprocket reduction system</em>
+  </div>
+</div>
+
+- Placeholder: add notes about the gear/sprocket reduction system here.
+- Placeholder: add more notes here.
