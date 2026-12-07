@@ -14,7 +14,9 @@ timeline: "September 2026 – November 2026"
 ## Overview
 
 - This was TURTLE Robotic's first time trying out its Mechanical Incubator
+- More info about TURTLE's Development programs can be found at https://www.turtlerobotics.org/development-programs
 - An arena needed to be built and multiple PLANT class combat robots needed to be created in order to hold a competition
+- The final arena dimensions are 6' x 6' x 3' for the lone arena and then 6' x 6' x 5' for the entire assembly including the folding base
 
 ## Arena Fabrication
 
@@ -28,7 +30,7 @@ timeline: "September 2026 – November 2026"
 </div>
 <p align="center"><em>Incubator Combat Robot Arena Split into 2 constituent Halves</em></p>
 
- - The actual arena that the combat robots battle inside consists of a frame made up of Aluminum Extrusions. The floor and ceiling are made from 1" Plywood Sheet; 1/4" Lexan sheet is used for the  exterior walls. 
+ - The actual arena that the combat robots battle inside consists of a frame made up of 1" Aluminum Extrusions. The floor and ceiling are made from 3/4" Plywood Sheet; 1/4" Lexan sheet is used for the  exterior walls. 
  - The arena sits atop a folding plywood base assembly. The base is used to raise the height of the arena up to enable a standing viewpoint during the tournament.
 
 <div style="display:flex; gap:15px; align-items:center;">
@@ -41,7 +43,10 @@ timeline: "September 2026 – November 2026"
 </div>
 <p align="center"><em>In progress assembly and fabrication of arena parts</em></p>
 
- - Placeholder: add notes about the arena fabrication here.
+ - The fabrication of the arena was somewhat difficult for me, who has limited woodworking experience
+ - My main job in this project was designing methods to handle and process the extremely large and unwieldy 4' x 8' raw plywood and Lexan sheets
+ - These sheets were cut using a table saw, located in the Fischer Engineering Design Center, to a tolerance of ± 1/8"
+ - The folding base was pocketed using a jigsaw; this allowed handlers to grab the base and also reduced the weight to allow a small team of two to carry it around
 
 ## Competitor Robots
 
@@ -75,4 +80,9 @@ timeline: "September 2026 – November 2026"
   </div>
 </div>
 
- - Placeholder: add notes about the competitor robots here.
+ - We had a total of 6 teams complete their robots and compete in our first tournament
+ - This is smaller than our original projected 10 teams due to some teams merging and multiple competitors dropping out very early in the semester
+ - I'm super proud of everyone who completed a combat robot. Members of our incubator started the program with limited CAD proficiency and little to no project experience.
+ - By the end, everyone was able to complete a project to add to their resumes, while also having gained the ability to justify engineering decisions using analysis techniques and engineering intuition that we had hoped to develop with our Mechanical Incubator Program.
+ - My overall focus in the program as an instructor was contributing to the initial curriculum, where I designed some basic ANSYS simulations and taught an accelerated version of the Mechanical Engineering curriculum materials and manufacturing classes.
+ - Outside of my share of slide decks, I personally gave every team advice on their construction and contributed to their growth as engineers (I hope)    
