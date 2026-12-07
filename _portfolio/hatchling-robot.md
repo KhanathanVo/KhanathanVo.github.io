@@ -49,3 +49,9 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 
 - **1st place out of 20 teams** in the Hatchling competition
 - Set the current program **stack height record of 6 cubes (15")**
+
+![Our team with the robot and the winner's trophy after the Hatchling competition](/images/hatchling/hatchling-win.jpg)
+<p align="center"><em>Our team after winning 1st place in the Hatchling competition</em></p>
+
+![Our team kneeling behind the record 6-cube stack, with the robot on the field](/images/hatchling/hatchling-stack-record.jpg)
+<p align="center"><em>Setting the program stack height record of 6 cubes (15")</em></p>
