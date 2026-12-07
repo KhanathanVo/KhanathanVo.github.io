@@ -22,6 +22,27 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 - A **25:1 gear reduction** driving the arm, for precise control of the lift height
 - The structure is built from **3D-printed and laser-cut** parts
 
+## Holonomic Drivetrain
+
+The robot drives on four **custom mecanum wheels**. Each wheel has angled rollers around its rim, so by spinning the wheels in different combinations the robot can drive forward, turn, or **strafe sideways** without changing its heading. This made it much easier to line up with the stack.
+
+<table>
+  <tr>
+    <td width="50%"><img src="/images/hatchling/mecanum-wheel-cad.png" alt="CAD render of the mecanum wheel"></td>
+    <td width="50%"><img src="/images/hatchling/mecanum-wheel-prototype.jpg" alt="3D-printed mecanum wheel prototype"></td>
+  </tr>
+  <tr>
+    <td align="center"><em>Mecanum wheel CAD</em></td>
+    <td align="center"><em>3D-printed prototype</em></td>
+  </tr>
+</table>
+
+<video controls autoplay muted loop playsinline style="display:block; max-width:360px; width:100%; margin:0 auto;">
+  <source src="/images/hatchling/hatchling-strafing.mp4" type="video/mp4">
+  Your browser does not support embedded video. <a href="/images/hatchling/hatchling-strafing.mp4">Download the video</a>.
+</video>
+<p align="center"><em>The robot strafing sideways on its mecanum drivetrain</em></p>
+
 ## Results
 
 - **1st place out of 20 teams** in the Hatchling competition
