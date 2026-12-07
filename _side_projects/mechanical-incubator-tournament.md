@@ -9,12 +9,12 @@ timeline: "September 2026 – November 2026"
 <img src="/images/side-projects/incubator-tournament/arena-cad.png" alt="Complete CAD model of the combat robot arena: a clear-walled box on a wooden base" style="display:block; width:100%; max-width:560px; margin:0 auto;">
 
 **Role:** Mechanical Incubator Instructor  
-**Tools:** CAD, woodworking (table saw), aluminum extrusion framing, plywood and Lexan fabrication, combat robot design, mentoring
+**Tools:** Woodworking (table saw), aluminum extrusion framing, plywood and Lexan fabrication, combat robot design, mentoring
 
 ## Overview
 
 - This was TURTLE Robotic's first time trying out its Mechanical Incubator
-- More info about TURTLE's Development programs can be found at https://www.turtlerobotics.org/development-programs
+- More info about TURTLE's Development programs can be found at [turtlerobotics.org/development-programs](https://www.turtlerobotics.org/development-programs)
 - An arena needed to be built and multiple PLANT class combat robots needed to be created in order to hold a competition
 - The final arena dimensions are 6' x 6' x 3' for the lone arena and then 6' x 6' x 5' for the entire assembly including the folding base
 
