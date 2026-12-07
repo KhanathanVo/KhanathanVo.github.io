@@ -72,5 +72,5 @@ timeline: "January 2026 – Present"
   </div>
 </div>
 
-- Placeholder: add notes about the pulley and chain transmission here.
-- Placeholder: add more notes here.
+- Originally, a belt and pulley system was designed to transfer torque between the shoulder and the wheels on the ground
+- The design was adapted to a chain drive due to the adaptable length of chains; there was no closely sized pulley we could find, so the chain was a very attractive option
