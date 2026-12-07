@@ -24,20 +24,20 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 
 ## Holonomic Drivetrain
 
+<div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:flex-start; gap:1.5em; margin-bottom:1.5em;">
+  <div style="flex:0 1 auto; text-align:center;">
+    <img src="/images/hatchling/mecanum-wheel-cad.png" alt="CAD render of the mecanum wheel" style="display:block; height:260px; width:auto; max-width:100%; object-fit:contain; margin:0 auto;">
+    <em style="font-size:0.85em;">Mecanum wheel CAD Screenshot</em>
+  </div>
+  <div style="flex:0 1 auto; text-align:center;">
+    <img src="/images/hatchling/mecanum-wheel-prototype.jpg" alt="3D-printed mecanum wheel prototype" style="display:block; height:260px; width:auto; max-width:100%; object-fit:contain; margin:0 auto;">
+    <em style="font-size:0.85em;">3D-printed prototype</em>
+  </div>
+</div>
+
 - The robot drives on four **custom mecanum wheels**. Each wheel pushes diagonally at a 45° angle, so by spinning the wheels in different combinations, the robot can drive forward, turn, or **strafe sideways** without changing its heading. This made it much easier to line up with the stack.
 - Each Mecanum wheel is printed in 3 parts: 2 nearly identical halves and a shaft adapter.
 - 8 3D-printed rollers are affixed around the circumference of the wheels to vector thrust. They have a PLA-printed core and a TPU outer shell. They were originally printed in two separate pieces, then assembled by hand. However, due to equipment improvements, the rollers are now printed together as a composite TPU/PLA structure using an IDEX 3D printer
-
-<table>
-  <tr>
-    <td width="50%"><img src="/images/hatchling/mecanum-wheel-cad.png" alt="CAD render of the mecanum wheel"></td>
-    <td width="50%"><img src="/images/hatchling/mecanum-wheel-prototype.jpg" alt="3D-printed mecanum wheel prototype"></td>
-  </tr>
-  <tr>
-    <td align="center"><em>Mecanum wheel CAD Screenshot</em></td>
-    <td align="center"><em>3D-printed prototype</em></td>
-  </tr>
-</table>
 
 <video controls autoplay muted loop playsinline style="display:block; max-width:360px; width:100%; margin:0 auto;">
   <source src="/images/hatchling/hatchling-strafing.mp4" type="video/mp4">
