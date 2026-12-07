@@ -16,7 +16,7 @@ timeline: "October 2026"
 </div>
 
 **Role:** Team Lead  
-**Tools:** SolidWorks CAD, 3D printing, print-in-place design, clearance and tolerance design
+**Tools:** SolidWorks CAD, 3D printing, print-in-place design, Geometric Design & Tolerance (GD&T), Design For Manufacturing & Assembly (DFMA)
 
 ## Overview
 
