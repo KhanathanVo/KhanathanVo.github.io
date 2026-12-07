@@ -1,0 +1,21 @@
+---
+layout: archive
+title: "Side Projects"
+permalink: /side-projects/
+author_profile: true
+---
+
+{% include base_path %}
+
+{% comment %}
+Projects outside engineering. Add each one as a file in the _side_projects folder,
+set up the same way as the files in _portfolio (title, excerpt, date, timeline).
+{% endcomment %}
+
+{% if site.side_projects.size == 0 %}
+  <p>Coming soon.</p>
+{% endif %}
+
+{% for post in site.side_projects reversed %}
+  {% include archive-single.html %}
+{% endfor %}

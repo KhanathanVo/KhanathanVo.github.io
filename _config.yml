@@ -233,6 +233,9 @@ collections:
   portfolio:
     output: true
     permalink: /:collection/:path/
+  side_projects:
+    output: true
+    permalink: /side-projects/:path/
   talks:
     output: false # hidden for now; set to true to show
     permalink: /:collection/:path/
@@ -285,6 +288,14 @@ defaults:
       author_profile: true
       share: false
       comment: true
+  # _side_projects
+  - scope:
+      path: ""
+      type: side_projects
+    values:
+      layout: single
+      author_profile: true
+      share: false
   # _talks
   - scope:
       path: ""
