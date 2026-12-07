@@ -67,11 +67,11 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 </div>
 
 - The robot is controlled by an **ESP32-WROOM** microcontroller mounted on a breadboard
-- **3 L298N dual H-bridge motor drivers** run the **5 TT motors**: one driver for the two front wheels, one for the two rear wheels, and one for the arm
-- The drivetrain drivers have **PWM speed control enabled**. Each TT motor runs at a slightly different speed out of the box, so the speed of each drivetrain motor was **manually calibrated in code** to keep the controls consistent
-- The arm driver has its **ENA pin bridged**, which turns off PWM control, so the arm motor only needs direction signals
-- An **MG90 micro servo** on the end of the arm acts as the end effector
-- An **ultrasonic sensor** measures distance, and an **LED** is controlled by its readings
+- **3 L298N dual H-bridge motor drivers** run **5 TT motors**
+- The drivetrain drivers have **PWM speed control enabled**. The speed of each drivetrain motor was **manually calibrated in code** to keep the speed between motors consistent
+- The arm driver has its **ENA pin bridged**, which turns off PWM control, this is disabled in order to increase the max current that the motor receives
+- An **MG90 micro servo** acts as the end effector
+- An **ultrasonic sensor** acts as a rearview camera on the robot that detects when cubes are nearby (this was made in order to receive bonus points durinig the tournament), and an **LED** is controlled by its readings
 
 [![Wiring diagram of the Hatchling robot](/images/hatchling/hatchling-wiring-diagram.svg)](/images/hatchling/hatchling-wiring-diagram.svg)
 <p align="center"><em>Wiring diagram (click to enlarge)</em></p>
@@ -80,6 +80,7 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 
 - **1st place out of 20 teams** in the Hatchling competition
 - Set the current program **stack height record of 6 cubes (15")**
+- While the max height that the robot can stack is 8 cubes, tournament time constraints and pressure from opponents reduced the maximum amount of cubes we were able to stack
 
 <div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:flex-start; gap:1.5em;">
   <div style="flex:1 1 280px; text-align:center;">
