@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Howdy, I'm Khanh(athan) Vo, a Mechanical Engineering student at Texas A&M University (Class of 2028). I like designing robots
+Howdy, I'm Khanh(athan) Vo, a Mechanical Engineering student at Texas A&M University (Class of 2028). I like mechanically designing robots
 
 My main interest is **robotics and mechanical design**. I've worked on a variety of projects ranging from autonomous robots to prosthetics. I also enjoy teaching. As TURTLE's Development Director, I run multiple development programs and was also employed by TAMU as a peer teacher.
 
