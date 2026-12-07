@@ -21,7 +21,7 @@ The vehicle is designed to be **positively buoyant**: when its position estimate
 
 - 3D-printed AUV chassis that mounts **6 Blue Robotics T200 thrusters**: 4 vertical and 2 horizontal
 - The thruster arrangement gives **5 independently actuated degrees of freedom**
-- The hull shape was developed using **SolidWorks surface modeling tools** and is currently being refined using ANSYS CFD for better fluid-dynamic performance
+- The hull shape was developed using **SolidWorks surface modeling tools** and is currently being refined using **ANSYS Fluent CFD** for better fluid-dynamic performance
 - The chassis doubles as a **modular test bed**: its shape leaves room to mount sensors and hardware along both the outer surface and the interior
 
 ## 3D-Printed Shell: Section View
