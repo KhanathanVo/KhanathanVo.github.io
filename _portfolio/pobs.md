@@ -38,7 +38,8 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin stiffened
 
 - The **cross-braced rib pattern** carries loads across the wing while leaving most of the volume hollow, keeping the part light and cutting print time and material
 - The ribs divide the wing into small pockets, so the thin skin is supported over short spans instead of one large unsupported panel
-- The **row of holes along the inner edge** is where the wing fastens to the central spine of the chassis, so each wing can be printed, replaced, or revised on its own
+- The **row of through holes along the outer edge** is used to mount modular attachments to the outside of the vehicle, such as the fins and the sonar mount
+- **Two long holes run through the part**, which mount it on **5/16" threaded rods**
 
 ## Pressure Vessel
 
