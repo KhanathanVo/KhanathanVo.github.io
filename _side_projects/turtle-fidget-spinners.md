@@ -36,7 +36,14 @@ timeline: "October 2026"
 
 ## Mass Produced Spinners
 
-![A bucket of finished, numbered fidget spinners with a "Take one!" sign](/images/side-projects/turtle-spinners/spinners-bucket.jpg)
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:1em;">
+  <div style="flex:0.5625 1 0; min-width:0;">
+    <img src="/images/side-projects/turtle-spinners/spinner-spinning.gif" alt="A finished fidget spinner spinning on a table" style="display:block; width:100%; height:auto;">
+  </div>
+  <div style="flex:1.3333 1 0; min-width:0;">
+    <img src="/images/side-projects/turtle-spinners/spinners-bucket.jpg" alt="A bucket of finished, numbered fidget spinners with a &quot;Take one!&quot; sign" style="display:block; width:100%; height:auto;">
+  </div>
+</div>
 
 - After many requests, I created these mass-produced fidget spinners. These feature no embedded nuts; a hollow cavity is instead used to balance the spin. Additionally, they use cheaper generic bearings from Amazon
 - Out of the box, generic bearings usually do not spin freely, so each one is manually degreased
