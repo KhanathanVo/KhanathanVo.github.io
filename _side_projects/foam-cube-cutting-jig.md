@@ -49,7 +49,7 @@ timeline: "November 2026"
 - All materials used had to be found readily off the shelf. Due to time constraints, online shipping was not available. This is also why the glue is still not dry in the photo
 - The cubes were created by gluing 2 x 1.5" thick XPS wall insulation panels together with wood glue, then trimming each side using the guitar string
 - The guitar string is plain steel and was chosen as an alternative to Nichrome heating wire due to its availability at a local guitar center
-- At 14 inches in length, the wire has a resistance of slightly less than 1 Ohm. A DC power supply was used to direct 4 Amps through the wire at 6 volts.
+- At 14 inches in length, the wire has a resistance of slightly less than 1 Ohm. A DC power supply, current-limited to 4 Amps, was used to drive the wire at 3.2 volts.
 
 [![Wiring diagram of the hot wire cutter: a DC power supply connected across a 14 inch guitar string](/images/side-projects/foam-cube-jig/hot-wire-wiring-diagram.svg)](/images/side-projects/foam-cube-jig/hot-wire-wiring-diagram.svg)
 <p align="center"><em>Wiring diagram (click to enlarge)</em></p>
