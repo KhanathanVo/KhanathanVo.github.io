@@ -8,20 +8,24 @@
 #      Markdown formatted page while the second is generated using JSON.
 
 main:
-  - title: "Publications"
-    url: /publications/
+  # Hidden for now - remove the "#" on the next two lines to bring it back
+  # - title: "Publications"
+  #   url: /publications/
 
-  - title: "Talks"
-    url: /talks/    
+  # Hidden for now - remove the "#" on the next two lines to bring it back
+  # - title: "Talks"
+  #   url: /talks/
 
-  - title: "Teaching"
-    url: /teaching/    
+  # Hidden for now - remove the "#" on the next two lines to bring it back
+  # - title: "Teaching"
+  #   url: /teaching/
     
   - title: "Portfolio"
     url: /portfolio/
         
-  - title: "Blog Posts"
-    url: /year-archive/
+  # Hidden for now - remove the "#" on the next two lines to bring it back
+  # - title: "Blog Posts"
+  #   url: /year-archive/
     
   - title: "CV"
     url: /cv/
