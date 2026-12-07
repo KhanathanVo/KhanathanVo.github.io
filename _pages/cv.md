@@ -58,6 +58,13 @@ Relevant Experience
 * Designed mecanum wheels, a four-bar parallel lifting mechanism, and a 25:1 gear reduction for height control
 * Achieved 1st place out of 20 in the Hatchling competition, setting the current stack height record of 6 cubes (15")
 
+## Aggie Robotics
+*College Station, TX*
+
+**Intake Team Member** – "Whoop5" Competition Team · *August 2024 – April 2025*
+* Co-developed a dual-mode VEX U robot (Autonomous and Controlled) that competed at VURC States and VEX Worlds 2025
+* Designed and assembled 6 ramp-intake iterations in Fusion 360, combining 3D-printed parts, milled aluminum, and VEX hardware, capable of collecting plastic rings and depositing at a height of up to 25"
+
 Work Experience
 ======
 
@@ -68,6 +75,13 @@ Work Experience
 * Instruct 100+ students in Python, guiding program design, debugging, and implementation strategies
 * Teach mechanics concepts (kinematics, statics, rotational dynamics) through interactive problem-solving, emphasizing free-body diagrams and force equilibrium
 * Provide one-on-one academic support, diagnosing learning barriers and coaching students to conceptual mastery
+
+## DoorDash
+*Houston, TX*
+
+**Delivery Driver** – Independent Delivery Contractor · *May 2025 – August 2025*
+* Completed 297 deliveries with a 4.95/5 rating while maintaining consistent service standards and Platinum driver status
+* Achieved 100% order completion rate and 98% on-time/early delivery rate, demonstrating reliability and time management
 
 Skills
 ======
