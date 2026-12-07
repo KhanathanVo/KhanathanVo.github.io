@@ -24,14 +24,6 @@ The vehicle is designed to be **positively buoyant**: when its position estimate
 - The hull shape was developed with **surface modeling** and refined with CFD for better fluid-dynamic performance
 - The chassis doubles as a **modular test bed**: its shape leaves room to mount sensors and hardware along both the outer surface and the interior
 
-## Modular Internals
-
-![Animation of the modular internal tray sliding out of the POBS chassis](/images/pobs/POBSInternalsGif5.gif)
-
-- The electronics and internal hardware sit on a **modular tray that slides out** of the central bay as one unit.
-- Instead of disassembling the hull to reach a component, the whole internal skeleton can be pulled out, worked on, and slid back in. This makes iteration much faster while electrical and software teams manage the layout.
-- A line of 3d-printed polycarbonate rings is placed along the interior walls of the tube to split the tube into smaller sections, increasing the max stress that the pressure vessel can handle
-
 ## 3D-Printed Shell: Section View
 
 ![Section view of one of the POBS chassis wings, showing the internal rib structure](/images/pobs/pobs-wing-section.png)
@@ -48,6 +40,23 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin stiffened
 - **7 L thin-wall polycarbonate** pressure vessel to house the electronics
 - Rated for **10 m depth**: wall geometry and seals were selected using **hoop stress** and **end-cap load** calculations
 - Designed within a **$500 budget**
+
+## Modular Internals
+
+![Animation of the modular internal tray sliding out of the POBS chassis](/images/pobs/POBSInternalsGif5.gif)
+
+- The electronics and internal hardware sit on a **modular tray that slides out** of the central bay as one unit.
+- Instead of disassembling the hull to reach a component, the whole internal skeleton can be pulled out, worked on, and slid back in. This makes iteration much faster while electrical and software teams manage the layout.
+- A line of 3d-printed polycarbonate rings is placed along the interior walls of the tube to split the tube into smaller sections, increasing the max stress that the pressure vessel can handle
+
+## End Cap
+
+![CAD render of the POBS pressure vessel end cap](/images/pobs/pobs-endcap.png)
+
+- The end cap plug will be **machined from an aluminum pipe** and filled with an **aluminum round that is epoxied in**
+- It seals against the pressure vessel with a **double radial seal**
+- Multiple **WetLink penetrators** pass through the end cap to connect the internal electronics to the external thrusters and electronics
+- To help manage **thermal runaway** inside the vessel, the aluminum pipe is **thermally bridged to the internal electronics with heat pipes**. Since the end cap is in contact with the surrounding water, it acts as a heat sink and helps dissipate heat out of the vessel
 
 ## Hydrodynamics
 
