@@ -8,8 +8,8 @@ timeline: "November 2026"
 
 <img src="/images/side-projects/foam-cube-jig/foam-cube-jig-cad.png" alt="CAD render of the foam cube cutting jig" style="display:block; width:100%; max-width:560px; margin:0 auto;">
 
-**Role:** Placeholder  
-**Tools:** Placeholder
+**Role:** Team Lead · TURTLE Robotics    
+**Tools:** SolidWorks
 
 ## Overview
 
