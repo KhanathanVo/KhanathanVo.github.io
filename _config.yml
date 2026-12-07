@@ -28,8 +28,6 @@ author:
   pronouns         : # example: "she/her"  
   bio              : >-
     <span class="bio-line">B.S. Mechanical Engineering, Class of 2028</span>
-    <span class="bio-line bio-extra">Undergraduate Researcher, HERC Lab</span>
-    <span class="bio-line bio-extra">Development Director and POBS Design Lead, TURTLE Robotics</span>
     <span class="bio-line bio-extra">Interests: robotics, mechanical design, CAD</span>
   location         : "College Station, Texas"
   employer         : "Texas A&M University"
