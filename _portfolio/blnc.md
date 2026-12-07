@@ -60,3 +60,17 @@ timeline: "January 2026 – Present"
 
 - Placeholder: add notes about the gear/sprocket reduction system here.
 - Placeholder: add more notes here.
+
+<div style="display:flex; gap:15px; align-items:flex-start;">
+  <div style="flex:1.1516 1 0; min-width:0; text-align:center;">
+    <img src="/images/blnc/gt2-pulley-cad.png" alt="CAD model of a 3D-printed GT2 timing belt pulley" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">CAD of a 3D-Printed GT2 Pulley</em>
+  </div>
+  <div style="flex:0.75 1 0; min-width:0; text-align:center;">
+    <img src="/images/blnc/chain-transmission.jpg" alt="Roller chains running down the aluminum legs of the robot to the wheels" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Final Chain Transmission</em>
+  </div>
+</div>
+
+- Placeholder: add notes about the pulley and chain transmission here.
+- Placeholder: add more notes here.
