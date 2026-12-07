@@ -1,6 +1,6 @@
 ---
 title: "TURTLE Robotics Fidget Spinners"
-excerpt: "TURTLE Robotics branded fidget spinners.<br/><img src='/images/side-projects/turtle-spinners/spinner-cad.png' alt='CAD render of the TURTLE fidget spinner' width='400'>"
+excerpt: "TURTLE Robotics-branded fidget spinners.<br/><img src='/images/side-projects/turtle-spinners/spinner-cad.png' alt='CAD render of the TURTLE fidget spinner' width='400'>"
 collection: side_projects
 date: 2026-10-01 # sets the order on the Side Projects page (newest first)
 timeline: "October 2026"
@@ -11,11 +11,13 @@ timeline: "October 2026"
 **Role:** Team Lead · TURTLE Robotics  
 **Tools:** SolidWorks, SolidWorks Mass Properties, 3D printing
 
-- Placeholder: add notes about the CAD design here
-
 ## Overview
 
-TURTLE Robotics branded fidget spinners.
+ - TURTLE Robotics-branded fidget spinners that I developed recently. They were balanced using SolidWorks Mass Properties tools
+ - These Spinners were originally developed as a prize for the winners of TURTLE's Development program competitions. (Hatchling Tournament and Mechanical Incubator Tournament)
+ - However, they were quite popular with members, with many requests to create more.
+
+## In Progress Design Iterations
 
 ## Top View
 
@@ -24,14 +26,17 @@ TURTLE Robotics branded fidget spinners.
 ## Bottom View
 
 ![Bottom of three fidget spinner prototypes](/images/side-projects/turtle-spinners/spinners-bottom.jpg)
-<p align="center"><em>The three iterations of the design, from the first (left) to the third (right)</em></p>
+<p align="center"><em>The Turtle Spinners took multiple iterations to complete</em></p>
 
-- The **first iteration** was large and cumbersome to spin in hand
-- The **second iteration** was made smaller, but both the first and second iterations were unbalanced
-- The **third iteration** uses **brass nuts** as counterweights to balance the spinner
+- I created the **first iteration** using an existing SVG of the TURTLE Robotics logo; however, it was large and slightly cumbersome to spin in hand
+- The **second iteration** was made smaller, but after the size decrease, it became apparent that the spinner was unbalanced and vibrated significantly while spinning
+- The **third iteration** used **M5 nuts** that were embedded inside the print during a print pause as counterweights to balance the spinner. The version used in the photo used brass nuts and had Mini Logo skate bearings for an extremely smooth spinning experience. These were handed out to Development program winners
+- A cheaper **fourth iteration** was developed afterwards to fill the demand for non-exclusive Turtle Spinners
 
-## Finished Spinners
+## Mass Produced Spinners
 
 ![A bucket of finished, numbered fidget spinners with a "Take one!" sign](/images/side-projects/turtle-spinners/spinners-bucket.jpg)
 
-- Placeholder: add notes about the finished batch here
+- After many requests, I created these mass-produced fidget spinners. These feature no embedded nuts; a hollow cavity is instead used to balance the spin. Additionally, they use cheaper generic bearings from Amazon
+- Out of the box, generic bearings usually do not spin freely, so each one is manually degreased
+- Each spinner is uniquely numbered, based on its creation order; currently, 46 mass-produced spinners are in circulation, with a large demand for more
