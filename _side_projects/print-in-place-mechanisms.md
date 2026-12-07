@@ -28,6 +28,12 @@ timeline: "October 2026"
 
  - To compete in the TURTLE Robotics x ASME Pumpkin CAD Competition, I needed to design something cool using a provided pumpkin-shaped 3D model.
 
+![The first prototype of the print-in-place pumpkin tank next to the final version](/images/side-projects/print-in-place/pumpkin-tank-prototype-vs-final.jpg)
+<p align="center"><em>First prototype of the PIP pumpkin tank next to the final version</em></p>
+
+- The first prototype missed the living hinge and snap-fit joint that was used to hold the final version in place, thus this one was plastic welded together in order to keep its shape.
+- Additionally, the roller bearing was under-toleranced, allowing the head to break free from its constraints, causing all the rollers to fall out onto the floor
+
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:1.5em;">
   <div style="flex:0.51 1 0; min-width:0; text-align:center;">
     <img src="/images/side-projects/print-in-place/snap-fit-joint.png" alt="Section view of a print-in-place joint with a snap fit" style="display:block; width:100%; height:auto;">
@@ -54,3 +60,8 @@ timeline: "October 2026"
 - **Roller bearing:** a print-in-place roller bearing that can roll immediately after printing
 - **Living hinge:** a living hinge that bends, the end piece slots into a hole to lock the assembly together
 - **Cone joint:** another print-in-place joint, made from a positive cone and a negative cone
+
+![The final print-in-place pumpkin tank next to the pumpkin CAD competition trophy](/images/side-projects/print-in-place/pumpkin-tank-trophy.jpg)
+<p align="center"><em>Final PIP pumpkin tank placed next to the CAD Competition Trophy</em></p>
+
+- I won the competition vote and got this cool trophy
