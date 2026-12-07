@@ -45,7 +45,7 @@ Relevant Experience
 
 **Drivetrain Lead** – Self Balancing Rovers (BLNC) · *January 2026 – Present*
 * Fabricate a wheeled double inverted pendulum robot to balance and transport 3 kg under dynamic conditions
-* Design 3 high-torque (30 N·m) power transmission systems (10:1 cycloidal drive, 16:1 gear and sprocket system, and 20:1 gear train), fabricated via 3D printing and CNC-milled aluminum
+* Design multiple high-torque (30 N·m) power transmission systems (10:1 cycloidal drive, 16:1 gear and sprocket system, and 20:1 gear train), fabricated via 3D printing and CNC-milled aluminum
 * Design a pulley and belt system and a chain and sprocket system to transfer 30 N·m across a distance of 55 cm
 
 **Committee Member** – Lab Quality Committee · *January 2026 – Present*
