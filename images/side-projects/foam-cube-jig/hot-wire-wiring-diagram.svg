@@ -1,22 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" font-family="Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" width="900" height="290" font-family="Helvetica, Arial, sans-serif">
 <style>.t{font-size:16px;font-weight:700;text-anchor:middle;fill:#222}.s{font-size:13px;text-anchor:middle;fill:#444}.w{font-size:13px;font-weight:600}.term{font-size:20px;font-weight:700}.n{font-size:13px;fill:#555;font-style:italic}</style>
 <rect x="40" y="110" width="220" height="110" rx="8" fill="#ffe3e3" stroke="#3d4144" stroke-width="2"/>
 <text x="150.0" y="161.0" class="t">DC power supply</text>
-<text x="150.0" y="181.0" class="s">6 V · 4 A</text>
+<text x="150.0" y="181.0" class="s">3.2 V · current-limited to 4 A</text>
 <text x="268" y="133" class="term" text-anchor="start" fill="#d62828">+</text>
 <text x="268" y="193" class="term" text-anchor="start" fill="#222">–</text>
 <path d="M260,140 L340,140 L340,80 L380,80" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round"/>
 <path d="M380,80 L520,80 L530,68 L544,92 L558,68 L572,92 L586,68 L600,92 L614,68 L628,92 L640,80 L780,80" fill="none" stroke="#e07a00" stroke-width="4" stroke-linejoin="round"/>
 <circle cx="380" cy="80" r="6" fill="#fff" stroke="#3d4144" stroke-width="2"/>
 <circle cx="780" cy="80" r="6" fill="#fff" stroke="#3d4144" stroke-width="2"/>
-<text x="580" y="48" class="w" text-anchor="middle" fill="#e07a00">Hot wire: 14" plain steel guitar string</text>
+<text x="580" y="48" class="w" text-anchor="middle" fill="#e07a00">Hot wire</text>
 <text x="580" y="122" class="w" text-anchor="middle" fill="#e07a00">≈ 0.8 Ω</text>
 <path d="M780,80 L840,80 L840,270 L320,270 L320,200 L260,200" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
 <path d="M400,180 L440,180" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round"/>
 <text x="450" y="185" class="w" text-anchor="start" fill="#333">Power supply +</text>
 <path d="M400,202 L440,202" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
-<text x="450" y="207" class="w" text-anchor="start" fill="#333">Power supply –</text>
+<text x="450" y="207" class="w" text-anchor="start" fill="#333">GND –</text>
 <path d="M400,224 L440,224" fill="none" stroke="#e07a00" stroke-width="4" stroke-linejoin="round"/>
-<text x="450" y="229" class="w" text-anchor="start" fill="#333">Hot wire (heats up to cut foam)</text>
-<text x="450.0" y="315" class="n" text-anchor="middle" fill="#555">Current through the guitar string heats it, and the hot wire melts through the foam.</text>
+<text x="450" y="229" class="w" text-anchor="start" fill="#333">Hot wire</text>
 </svg>
