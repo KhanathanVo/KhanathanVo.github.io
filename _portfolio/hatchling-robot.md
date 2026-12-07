@@ -57,6 +57,25 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 </video>
 <p align="center"><em>The robot strafing sideways on its mecanum drivetrain</em></p>
 
+## Electronics and Software
+
+<div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:flex-start; gap:1.5em; margin-bottom:1.5em;">
+  <div style="flex:0 1 auto; text-align:center;">
+    <img src="/images/hatchling/hatchling-electronics.jpg" alt="Back of the robot showing the ESP32 on a breadboard, L298N motor drivers and TT motors" style="display:block; height:420px; width:auto; max-width:100%; object-fit:contain; margin:0 auto;">
+    <em style="font-size:0.85em;">Electronics mounted on the robot</em>
+  </div>
+</div>
+
+- The robot is controlled by an **ESP32-WROOM** microcontroller mounted on a breadboard
+- **3 L298N dual H-bridge motor drivers** run the **5 TT motors**: one driver for the two front wheels, one for the two rear wheels, and one for the arm
+- The drivetrain drivers have **PWM speed control enabled**. Each TT motor runs at a slightly different speed out of the box, so the speed of each drivetrain motor was **manually calibrated in code** to keep the controls consistent
+- The arm driver has its **ENA pin bridged**, which turns off PWM control, so the arm motor only needs direction signals
+- An **MG90 micro servo** on the end of the arm acts as the end effector
+- An **ultrasonic sensor** measures distance, and an **LED** is controlled by its readings
+
+[![Wiring diagram of the Hatchling robot](/images/hatchling/hatchling-wiring-diagram.svg)](/images/hatchling/hatchling-wiring-diagram.svg)
+<p align="center"><em>Wiring diagram (click to enlarge)</em></p>
+
 ## Results
 
 - **1st place out of 20 teams** in the Hatchling competition
