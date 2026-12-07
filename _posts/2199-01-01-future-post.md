@@ -1,4 +1,5 @@
 ---
+published: false # hidden for now; delete this line to show
 title: 'Future Blog Post'
 date: 2199-01-01
 permalink: /posts/2199/01/blog-post-4/

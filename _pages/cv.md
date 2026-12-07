@@ -41,6 +41,9 @@ Skills
   * Sub-skill 2.3
 * Skill 3
 
+{% comment %}
+Hidden for now: Publications, Talks and Teaching. Delete this line and the endcomment line below to show them again.
+
 Publications
 ======
   <ul>{% for post in site.publications reversed %}
@@ -58,7 +61,8 @@ Teaching
   <ul>{% for post in site.teaching reversed %}
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
-  
+{% endcomment %}
+
 Service and leadership
 ======
 * Currently signed in to 43 different slack teams
