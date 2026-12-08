@@ -58,7 +58,7 @@ timeline: "November 2026"
 ## Results
 
 ![Rows of foam cubes in different colors and sizes laid out on the floor](/images/side-projects/foam-cube-jig/variety-cubes.jpg)
-<p align="center"><em>variety of different foam cubes used in competition</em></p>
+<p align="center"><em>Variety of different foam cubes used in competition</em></p>
 
 - I was able to finish 66 cubes using 2 pieces of XPS wall insulation.
 - Each cube had strict manufacturing tolerances and had a side length of 2.45" ± 0.01"
