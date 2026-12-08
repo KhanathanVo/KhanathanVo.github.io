@@ -47,6 +47,29 @@ timeline: "January 2026 – Present"
 
 - So, spur gears were chosen due to their ease of assembly and iteration
 
+### Chassis Visual Design
+
+<img src="/images/blnc/shoulder.jpg" alt="The 3D-printed shoulder section of the BLNC chassis with its bearings and wiring" style="display:block; width:100%; max-width:480px; margin:0 auto;">
+<p align="center"><em>The shoulder</em></p>
+
+- The shoulder is part of the chassis/shell and was the first part I designed; most of the chassis takes its design and visual elements from it
+
+### Middle Chassis
+
+<div style="display:flex; gap:15px; align-items:flex-start;">
+  <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
+    <img src="/images/blnc/chassis-support-tube.jpg" alt="Aluminum square tube passing through the 3D-printed middle chassis" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Aluminum square tube running through the middle chassis</em>
+  </div>
+  <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
+    <img src="/images/blnc/chassis-sprocket-mount.jpg" alt="Machined aluminum sprocket bolted to the middle chassis with the drive chain" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Machined sprocket secured to the middle chassis</em>
+  </div>
+</div>
+
+- An aluminum square tube runs through the middle chassis to support it against bending
+- The machined sprocket is secured to the middle chassis, and the tube passes through it as a skeleton that also lets wires cross through the chassis
+
 <div style="display:flex; gap:15px; align-items:center;">
   <div style="flex:1.6 1 0; min-width:0; text-align:center;">
     <img src="/images/blnc/gear-sprocket-cad.png" alt="CAD model of the hybrid gear and sprocket reduction system inside the robot body" style="display:block; width:100%; height:auto;">
@@ -82,7 +105,16 @@ timeline: "January 2026 – Present"
 
 ### Safety Struts
 
-<!-- Add images of the safety struts here -->
+<div style="display:flex; gap:15px; align-items:flex-start;">
+  <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
+    <img src="/images/blnc/strut-detached.jpg" alt="A black safety strut on a table with a tennis ball on its foot" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Safety strut, detached</em>
+  </div>
+  <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
+    <img src="/images/blnc/strut-attached.jpg" alt="Safety struts mounted on the robot, with tennis balls on their feet" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Safety strut attached to BLNC</em>
+  </div>
+</div>
 
 - If the robot's software fails critically, a self-balancing robot can fall straight to the ground. Fixed safety struts keep BLNC from crashing all the way down and breaking
 - My part was defining the failure scenarios and use cases the struts had to handle, then checking that the finished struts actually did what they were supposed to
