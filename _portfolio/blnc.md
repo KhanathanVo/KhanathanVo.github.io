@@ -13,9 +13,9 @@ timeline: "January 2026 – Present"
 
 ## Overview
 
-- BLNC is a wheeled double inverted pendulum robot designed to balance and transport 3 kg under dynamic conditions
-- Designed multiple high-torque (30 N·m) power transmission systems: a 10:1 cycloidal drive, a 24.3:1 gear and sprocket system, and a 20:1 gear train, fabricated via 3D printing and CNC-milled aluminum
-- Constructed a chain and sprocket transmission system to transfer 30 N·m across 55 cm
+- BLNC is a wheeled **double inverted pendulum** robot designed to balance and transport **3 kg** under dynamic conditions
+- Designed multiple high-torque (30 N·m) power transmission systems: a **10:1 cycloidal drive**, a **24.3:1 gear and sprocket system**, and a **20:1 gear train**, fabricated via 3D printing and CNC-milled aluminum
+- Constructed a chain and sprocket transmission system to transfer **30 N·m across 55 cm**
 
 <img src="/images/portfolioImages/blnc/finalAssembly.jpg" alt="The finished BLNC mechanical assembly: white 3D-printed body on aluminum legs with wheels" style="display:block; width:100%; max-width:480px; margin:0 auto;">
 <p align="center"><em>Finished mechanical assembly</em></p>
@@ -39,7 +39,7 @@ timeline: "January 2026 – Present"
 
 - Multiple drivetrain reduction solutions were explored over the course of this project
 - Initial plans were to use either planetary gearboxes or cycloidal drives
-- However, it was decided to use a spur gear train that utilizes multiple different 20 DP gears to end in a 20:1 gear ratio
+- However, it was decided to use a **spur gear train** that utilizes multiple different 20 DP gears to end in a **20:1 gear ratio**
 - This is to facilitate the advancement of the project timeline to finish either this semester or next semester
 
 <img src="/images/portfolioImages/blnc/gearboxAssembled.jpg" alt="The assembled spur gear train inside the 3D-printed gearbox housing" style="display:block; width:100%; max-width:432px; margin:0 auto;">
@@ -67,7 +67,7 @@ timeline: "January 2026 – Present"
   </div>
 </div>
 
-- An aluminum square tube runs through the middle chassis to support it against bending
+- An **aluminum square tube** runs through the middle chassis to support it against bending
 - The machined sprocket is secured to the middle chassis, and the tube passes through it as a skeleton that also lets wires cross through the chassis
 
 <img src="/images/portfolioImages/blnc/gearSprocketCad.png" alt="CAD model of the hybrid gear and sprocket reduction system inside the robot body" style="display:block; width:100%; height:auto;">
@@ -76,8 +76,8 @@ timeline: "January 2026 – Present"
 <img src="/images/portfolioImages/blnc/gearSprocketAssembled.jpg" alt="The assembled hybrid gear and sprocket reduction system with its chain running down the robot body" style="display:block; width:100%; max-width:432px; margin:0 auto;">
 <p align="center"><em>Assembled hybrid gear/sprocket reduction system</em></p>
 
-- The middle chassis utilizes a 24.3:1 reduction ratio that uses a combination of a 4.25:1 gear ratio and a 5.7:1 sprocket reduction ratio
-- It needs lots of torque to be able to lift the long 40 cm arm that will need to carry up to 3kg on its end
+- The middle chassis utilizes a **24.3:1 reduction ratio** that uses a combination of a 4.25:1 gear ratio and a 5.7:1 sprocket reduction ratio
+- It needs lots of torque to be able to lift the long **40 cm arm** that will need to carry up to **3kg** on its end
 
 <div style="display:flex; gap:15px; align-items:flex-start; max-width:600px; margin:0 auto;">
   <div style="flex:1.1516 1 0; min-width:0; text-align:center;">
@@ -91,7 +91,7 @@ timeline: "January 2026 – Present"
 </div>
 
 - Originally, a belt and pulley system was designed to transfer torque between the shoulder and the wheels on the ground
-- The design was adapted to a chain drive due to the adaptable length of chains and their higher torque capability; there was no closely sized pulley we could find, so the chain was a very attractive option
+- The design was adapted to a **chain drive** due to the adaptable length of chains and their higher torque capability; there was no closely sized pulley we could find, so the chain was a very attractive option
 
 ## Non-Power Transmission
 
@@ -111,8 +111,8 @@ timeline: "January 2026 – Present"
   </div>
 </div>
 
-- If the robot's software fails critically, a self-balancing robot can plummet into the ground. Fixed safety struts keep BLNC from crashing and breaking on a small child
+- If the robot's software fails critically, a self-balancing robot can plummet into the ground. **Fixed safety struts** keep BLNC from crashing and breaking on a small child
 - I helped with defining failure scenarios and use cases the struts had to handle, then diagnosing whether the finished struts actually did what they were needed to do
-- We explored spring-loaded, pneumatic, and solenoid-actuated struts. All of those depend on software-controlled e-stops (which can't be relied on during a software or power failure) and required additional budget and systems that we did not have the time or money to include, so we chose passive, fixed legs
-- The struts were built and tested on the robot using hand validation (picking up the robot and throwing it by hand)
+- We explored spring-loaded, pneumatic, and solenoid-actuated struts. All of those depend on software-controlled e-stops (which can't be relied on during a software or power failure) and required additional budget and systems that we did not have the time or money to include, so we chose **passive, fixed legs**
+- The struts were built and tested on the robot using **hand validation** (picking up the robot and throwing it by hand)
 - In the future, after our balancing algorithm is completed, tested, and verified, the struts can be removed, and a test of the robot balancing on its own without training wheels will be recorded

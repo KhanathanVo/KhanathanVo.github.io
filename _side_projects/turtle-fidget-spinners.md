@@ -13,9 +13,9 @@ timeline: "October 2026"
 
 ## Overview
 
- - TURTLE Robotics-branded fidget spinners that I developed recently. They were balanced using SolidWorks Mass Properties tools
- - They feature chamfered edges to prevent discomfort when holding, are balanced to prevent wobbling, and are printed fully solid to increase spin time
- - These Spinners were originally developed as a prize for the winners of TURTLE's Development program competitions. (Hatchling Tournament and Mechanical Incubator Tournament)
+ - TURTLE Robotics-branded fidget spinners that I developed recently. They were balanced using **SolidWorks Mass Properties** tools
+ - They feature **chamfered edges** to prevent discomfort when holding, are balanced to prevent wobbling, and are **printed fully solid** to increase spin time
+ - These Spinners were originally developed as a **prize for the winners** of TURTLE's Development program competitions. (Hatchling Tournament and Mechanical Incubator Tournament)
  - However, they were quite popular with members, with many requests to create more.
 
 ## In Progress Design Iterations
@@ -45,6 +45,6 @@ timeline: "October 2026"
   </div>
 </div>
 
-- After many requests, I created these mass-produced fidget spinners. These feature no embedded nuts; a hollow cavity is instead used to balance the spin. Additionally, they use cheaper generic bearings from Amazon
-- Out of the box, generic bearings usually do not spin freely, so each one is manually degreased
-- Each spinner is uniquely numbered, based on its creation order; currently, 46 mass-produced spinners are in circulation, with a large demand for more
+- After many requests, I created these mass-produced fidget spinners. These feature no embedded nuts; a **hollow cavity** is instead used to balance the spin. Additionally, they use cheaper generic bearings from Amazon
+- Out of the box, generic bearings usually do not spin freely, so each one is **manually degreased**
+- Each spinner is uniquely numbered, based on its creation order; currently, **46 mass-produced spinners** are in circulation, with a large demand for more

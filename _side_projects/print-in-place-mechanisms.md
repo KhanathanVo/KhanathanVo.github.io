@@ -21,18 +21,18 @@ timeline: "October 2026"
 ## Overview
 
 - There was a time when I was interested in creating print-in-place designs
-- These require somewhat tight tolerances to prevent play, while also needing loose enough tolerances to prevent parts from fusing
-- Both designs require no support material and are assembled as printed.
+- These require somewhat **tight tolerances** to prevent play, while also needing **loose enough tolerances** to prevent parts from fusing
+- Both designs require **no support material** and are assembled as printed.
 
 ## ASME x TURTLE Pumpkin CAD Competition
 
- - To compete in the TURTLE Robotics x ASME Pumpkin CAD Competition, I needed to design something cool using a provided pumpkin-shaped 3D model.
+ - To compete in the **TURTLE Robotics x ASME Pumpkin CAD Competition**, I needed to design something cool using a provided pumpkin-shaped 3D model.
 
 ![The first prototype of the print-in-place pumpkin tank next to the final version](/images/sideProjectImages/printInPlaceMechanisms/pumpkinTankPrototypeVsFinal.jpg)
 <p align="center"><em>First prototype of the PIP pumpkin tank next to the final version</em></p>
 
-- The first prototype missed the living hinge and snap-fit joint that was used to hold the final version in place, thus this one was plastic welded together in order to keep its shape.
-- Additionally, the roller bearing was under-toleranced, allowing the head to break free from its constraints, causing all the rollers to fall out onto the floor
+- The first prototype missed the living hinge and snap-fit joint that was used to hold the final version in place, thus this one was **plastic welded** together in order to keep its shape.
+- Additionally, the roller bearing was **under-toleranced**, allowing the head to break free from its constraints, causing all the rollers to fall out onto the floor
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:1.5em;">
   <div style="flex:0.51 1 0; min-width:0; text-align:center;">
@@ -64,12 +64,12 @@ timeline: "October 2026"
 ![The final print-in-place pumpkin tank next to the pumpkin CAD competition trophy](/images/sideProjectImages/printInPlaceMechanisms/pumpkinTankTrophy.jpg)
 <p align="center"><em>Final PIP pumpkin tank placed next to the CAD Competition Trophy</em></p>
 
-- I won the competition vote and got this cool trophy
+- I **won the competition vote** and got this cool trophy
 
 ## Print In Place Combat Robot
 
 <img src="/images/sideProjectImages/printInPlaceMechanisms/combatRobot.jpg" alt="A gray 3D-printed print-in-place combat robot model with a vertical spinner" style="display:block; width:100%; max-width:480px; margin:0 auto;">
 <p align="center"><em>A print in place combat robot model developed using the same techniques as the pumpkin</em></p>
 
-- This was created as a prototype trophy for our Mechanical Incubator Tournament Winners. They competed against each other using Plastic Antweight class combat robots
-- It uses living hinges to fold the frame down after printing, a snap-fitted joint to lock the frame together, and a cone hinge to allow the vertical spinner to spin freely
+- This was created as a **prototype trophy** for our Mechanical Incubator Tournament Winners. They competed against each other using Plastic Antweight class combat robots
+- It uses **living hinges** to fold the frame down after printing, a **snap-fitted joint** to lock the frame together, and a **cone hinge** to allow the vertical spinner to spin freely
