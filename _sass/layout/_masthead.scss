@@ -76,3 +76,8 @@
   color: var(--global-text-color);
   border-bottom: 2px solid var(--global-text-color);
 }
+
+/* site name in the top menu uses the heading font */
+.masthead__menu-item--lg a {
+  font-family: $header-font-family;
+}

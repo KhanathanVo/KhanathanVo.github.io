@@ -4,6 +4,7 @@ excerpt: "Design Lead for a 3D-printed autonomous underwater vehicle with 5-DOF 
 collection: portfolio
 date: 2026-09-01 # sets the order on the Portfolio page (newest first)
 timeline: "September 2026 – Present"
+toc: true # shows the Contents list beside the text
 ---
 
 ![CAD render of the POBS submersible](/images/portfolioImages/pobs/cadRender/cadRender.png)

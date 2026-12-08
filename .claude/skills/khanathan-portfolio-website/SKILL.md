@@ -77,6 +77,11 @@ and usually ends with "merge". Explain results in plain language, without jargon
 | Equations (MathJax) | `_includes/footer/mathjax.html` |
 | Libraries + favicons in `<head>` | `_includes/head/libraries-and-site-icons.html` |
 | Image rules | `images/README.md` (read it before adding images) |
+| "Contents" list on long pages | `_includes/page-contents.html` (turned on with `toc: true`) |
+| 3D model viewer | `_includes/model-viewer.html` (references/layouts.md §12) |
+| WebP copies of images | `scripts/make-webp.py` (run by the deploy workflow) + `_plugins/webp-images.rb` |
+| Footer | `_includes/footer.html` (GitHub, LinkedIn, copyright only) |
+| Heading font | Space Grotesk, self-hosted in `assets/fonts/spaceGrotesk/` (`_sass/layout/_base.scss`) |
 | Colours (theme "default") | `_sass/theme/_default_light.scss` (`--global-bg-color` / `--global-footer-bg-color`) and `_sass/theme/_default_dark.scss` (`$background`); see "Colours" below |
 
 Page names (and so URLs) are lowercase-with-hyphens; links to list pages are `/side-projects/` and
@@ -112,6 +117,9 @@ timeline: "January 2026 – Present"
 - `date` only controls order (newest first). Use the project's **start** month; to push a page
   to the bottom, give it an older start date. `timeline` is the visible text: `Month YYYY – Month YYYY`
   or `– Present`, with an en dash. Take it from the CV when it's there.
+- Long pages (about 6 or more `##` sections) get `toc: true` in the front matter, under `timeline`:
+  a "Contents" list built from the `##`/`###` headings, stuck beside the text on wide screens and a
+  fold-out box under the title on phones. Currently on BLNC, Hatchling and POBS.
 - Two trailing spaces end the **Role:** line so **Tools:** starts on a new line.
 - **Tools** lists only what was really used on that project (Khanh had "CAD" and "table saw"
   removed from a project once). Spell out acronyms the first time on a page, e.g.
@@ -163,6 +171,12 @@ Khanh picked these colours; keep them unless asked.
   (`$background` for the page, the two header/footer variables below it).
   `--global-header-bg-color` is the site's own variable (used by `_masthead.scss` and
   `_navigation.scss`, falling back to the page colour for the template's other themes).
+- Light-mode borders/lines are teal-grey (`--global-border-color` `#9fc9c6`, `--global-dark-border-color`
+  `#7fa9a6`); the template's pale greys vanished on the aqua (e.g. the Previous/Next buttons).
+- **Accent colour** (top-menu underline, the line under `##` headings, the active "Contents" item):
+  `--global-accent-color`, light `#0f7c87`, dark `#4fd1d9`.
+- **Headings and the site name** use Space Grotesk (500/700, self-hosted woff2, SIL OFL licence in
+  the font folder); body text stays the system font.
 - Light-mode links are deep blue `#0b5d80` (visited too): the template's `#52adc8` is too faint on
   the pale aqua (2.4 : 1). Light-mode secondary text (footer, dates, sidebar notes) is `#5a6064`:
   the template's pale grey was nearly invisible (1.4 : 1).
@@ -193,6 +207,15 @@ Read `images/README.md`. In short:
   `scale=W:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=128:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=4:diff_mode=rectangle`.
   Phone videos become MP4, not GIF (Khanh prefers MP4; see references/layouts.md §7).
 - Keep everything an image uses (alt text, captions) free of usernames and personal data.
+- **Upload PNG/JPG only, never commit `.webp`.** On publish, `scripts/make-webp.py` makes WebP copies
+  and `_plugins/webp-images.rb` points `<img>` tags at them (only when the copy is ≥10% smaller);
+  links around images keep the PNG/JPG, so "click to enlarge" and saving from it give the original.
+  Favicons and `socialPreview.png` are skipped. To see the site exactly as published, run
+  `python3 scripts/make-webp.py` before the local build (the copies are gitignored).
+- **3D models** (`.glb`): folder named after the model with a `…Poster.png`, e.g.
+  `pobs/chassisModel/chassisModel.glb` + `chassisModelPoster.png`. Shrink with
+  `scripts/prep_model.sh in.glb <dest>.glb` (Draco); keep under 25 MB. Show with the include in
+  references/layouts.md §12, never in an excerpt.
 
 For HTML layouts (side by side, grids, videos, lightbox, equations, stacked images, excerpt forms)
 copy from `references/layouts.md`.

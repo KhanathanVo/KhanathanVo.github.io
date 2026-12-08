@@ -4,6 +4,7 @@ excerpt: "Drivetrain Lead for a wheeled double inverted pendulum robot designed 
 collection: portfolio
 date: 2026-01-01 # sets the order on the Portfolio page (newest first)
 timeline: "January 2026 – Present"
+toc: true # shows the Contents list beside the text
 ---
 
 <img src="/images/portfolioImages/blnc/cadIsometric/cadIsometric.png" alt="Isometric CAD model of the BLNC self-balancing rover" style="display:block; width:100%; max-width:560px; margin:0 auto;">

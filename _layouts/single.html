@@ -46,6 +46,8 @@ layout: default
         </header>
       {% endunless %}
 
+      {% if page.toc %}{% include page-contents.html %}{% endif %}
+
       <section class="page__content" itemprop="text">
         {{ content }}
 

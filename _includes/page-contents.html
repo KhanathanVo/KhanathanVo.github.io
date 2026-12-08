@@ -1,0 +1,44 @@
+{% comment %}
+  "Contents" list for long project pages. Turn it on with `toc: true` in a page's front matter.
+  The list is built in the browser from the page's ## and ### headings, so it never needs editing.
+  Wide screens: sticks in the empty column right of the text. Narrow screens: a fold-out box above the text.
+  Comments in the script are /* */ only: production HTML compression puts it on one line.
+{% endcomment %}
+<nav class="page-contents" aria-label="Contents">
+  <details class="page-contents__box">
+    <summary class="page-contents__title"><i class="fa fa-fw fa-list" aria-hidden="true"></i> Contents</summary>
+    <ul class="page-contents__list"></ul>
+  </details>
+</nav>
+<script>
+(function (nav) { document.addEventListener('DOMContentLoaded', function () {
+  var box = nav.querySelector('details');
+  var list = nav.querySelector('ul');
+  var heads = document.querySelectorAll('.page__content h2[id], .page__content h3[id]');
+  if (heads.length < 2) { nav.style.display = 'none'; return; }
+  var links = [];
+  heads.forEach(function (h) {
+    var li = document.createElement('li');
+    li.className = 'page-contents__' + h.tagName.toLowerCase();
+    var a = document.createElement('a');
+    a.href = '#' + h.id;
+    a.textContent = h.textContent.trim();
+    li.appendChild(a);
+    list.appendChild(li);
+    links.push(a);
+  });
+  /* open as a sidebar on wide screens, folded on narrow ones */
+  var wide = window.matchMedia('(min-width: 1280px)');
+  function fit() { box.open = wide.matches; }
+  fit();
+  if (wide.addEventListener) { wide.addEventListener('change', fit); }
+  /* highlight the section being read */
+  function mark() {
+    var current = 0;
+    heads.forEach(function (h, i) { if (h.getBoundingClientRect().top < 140) { current = i; } });
+    links.forEach(function (a, i) { a.classList.toggle('is-active', i === current); });
+  }
+  window.addEventListener('scroll', mark, { passive: true });
+  mark();
+}); })(document.currentScript.previousElementSibling);
+</script>

@@ -1,3 +1,20 @@
+/* Heading font: Space Grotesk (SIL Open Font License, assets/fonts/spaceGrotesk/LICENSE.txt), self-hosted */
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/spaceGrotesk/space-grotesk-latin-500-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/spaceGrotesk/space-grotesk-latin-700-normal.woff2") format("woff2");
+}
+
 /* ==========================================================================
    BASE ELEMENTS
    ========================================================================== */

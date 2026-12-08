@@ -1,0 +1,39 @@
+{% comment %}
+  Interactive 3D model (drag to rotate, scroll or pinch to zoom). Uses Google's <model-viewer>.
+
+  Use it in a project page (not in an excerpt):
+    {% include model-viewer.html src="/images/portfolioImages/pobs/chassisModel/chassisModel.glb"
+       poster="/images/portfolioImages/pobs/chassisModel/chassisModelPoster.png"
+       alt="3D model of the POBS chassis" %}
+    <p align="center"><em>3D model of the chassis (drag to rotate)</em></p>
+
+  Settings:
+    src          the .glb file (required)
+    alt          what the model shows (required, read by screen readers)
+    poster       picture shown until the model has loaded (optional, recommended: the CAD render)
+    height       height of the viewer, default 420px
+    max_width    widest it gets, default 100%
+    rotate       "false" turns off the slow automatic turning
+    orbit        starting camera angle, e.g. "45deg 70deg 105%" (optional)
+
+  The script is loaded once per page, however many models the page has.
+{% endcomment %}
+{% unless model_viewer_loaded %}
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
+  {% assign model_viewer_loaded = true %}
+{% endunless %}
+<model-viewer class="project-model"
+  src="{{ include.src }}"
+  alt="{{ include.alt | escape }}"
+  {% if include.poster %}poster="{{ include.poster }}"{% endif %}
+  {% if include.orbit %}camera-orbit="{{ include.orbit }}"{% endif %}
+  camera-controls
+  touch-action="pan-y"
+  {% unless include.rotate == "false" %}auto-rotate auto-rotate-delay="1500" rotation-per-second="20deg"{% endunless %}
+  interaction-prompt="auto"
+  shadow-intensity="0.8"
+  exposure="1"
+  loading="lazy"
+  style="height:{{ include.height | default: '420px' }}; max-width:{{ include.max_width | default: '100%' }};">
+  <div class="project-model__hint" slot="interaction-prompt" aria-hidden="true">Drag to rotate</div>
+</model-viewer>

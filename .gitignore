@@ -27,3 +27,6 @@ assets/js/main.min.js
 
 # Python bytecode caches
 __pycache__/
+
+# WebP copies are made by the deploy workflow (scripts/make-webp.py); upload PNG/JPG only
+images/**/*.webp
