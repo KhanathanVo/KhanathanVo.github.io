@@ -27,7 +27,7 @@ Currently, the project is in its early design phases; electronics, design, and m
     <em style="font-size:0.85em;">Original concept drawing by an earlier POBS team member</em>
   </div>
   <div style="flex:1.7817 1 0; min-width:0; text-align:center;">
-    <img src="/images/pobs/pobs-current-assembly.jpg" alt="Current POBS CAD assembly" style="display:block; width:100%; height:auto;">
+    <img src="/images/pobs/pobs-chassis.gif" alt="Animation of the current POBS CAD assembly rotating" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Current POBS assembly</em>
   </div>
 </div>
