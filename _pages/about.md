@@ -7,12 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-Howdy, I'm Khanh(athan) Vo, a Mechanical Engineering student at Texas A&M University (Class of 2028). I like mechanically designing robots
+Howdy, I'm Khanh(athan) Vo, a Mechanical Engineering student at Texas A&M University (Class of 2028) (A! A! A! Whoop!). I like designing mechanically complex or aesthetic robots
 
-My main interest is **robotics and mechanical design**. I've worked on a variety of projects ranging from autonomous robots to prosthetics. I also enjoy teaching. As TURTLE's Development Director, I run multiple development programs and was also employed by TAMU as a peer teacher.
+My main interest is **robotics and mechanical design**. I've worked on a variety of projects with topics ranging from balancing to underwater mapping to prosthetics. I also enjoy teaching. As TURTLE's Development Director, I run multiple development programs and was also employed by TAMU as a peer teacher.
 
-Day to day, I enjoy design in **SolidWorks, Fusion 360, and Onshape**.
+Day-to-day, I enjoy designing in **SolidWorks, Fusion 360, and Onshape**.
 
-Outside of engineering, you'll find me skating, running, or playing intramural volleyball.
+Outside of engineering, you can find me skating, running, or playing intramural volleyball.
 
 Check out my [Portfolio](/portfolio/) for project details, or see my [CV](/cv/) for my full experience.
+I have some fun projects listed in [Side Projects](/side_projects/) or some older projects listed in [Archived Projects](/archived_projects/)
