@@ -6,7 +6,7 @@
 <!-- Image hit testing: an image counts as "under the mouse" only where its pixels are not transparent -->
 <script>
 (function () {
-  // Returns a function (clientX, clientY) -> true if that point is on a visible pixel of img
+  /* Returns a function (clientX, clientY) -> true if that point is on a visible pixel of img */
   function hitTester(img) {
     var canvas = document.createElement('canvas'), ctx = null;
     function load() {
@@ -25,7 +25,7 @@
     };
   }
 
-  // Minecraft skin (Gaming History): fade the glow in while the mouse is over the skin
+  /* Minecraft skin (Gaming History): fade the glow in while the mouse is over the skin */
   document.querySelectorAll('.mc-stack').forEach(function (stack) {
     var skin = stack.querySelector('.mc-skin'), glow = stack.querySelector('.mc-glow');
     if (!skin || !glow) return;
@@ -34,7 +34,7 @@
     stack.addEventListener('mouseleave', function () { glow.style.opacity = '0'; });
   });
 
-  // Project lists: clicking a project's image (visible pixels only) opens the project
+  /* Project lists: clicking a project's image (visible pixels only) opens the project */
   document.querySelectorAll('.archive__item').forEach(function (item) {
     var link = item.querySelector('.archive__item-title a');
     var excerpt = item.querySelector('.archive__item-excerpt');
