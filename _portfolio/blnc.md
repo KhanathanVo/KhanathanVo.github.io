@@ -52,7 +52,7 @@ timeline: "January 2026 – Present"
 <img src="/images/blnc/shoulder.jpg" alt="The 3D-printed shoulder section of the BLNC chassis with its bearings and wiring" style="display:block; width:100%; max-width:480px; margin:0 auto;">
 <p align="center"><em>The shoulder</em></p>
 
-- The shoulder is part of the chassis/shell and was the first part I designed; most of the chassis takes its design and visual elements from it
+- The shoulder is part of the chassis and was the first part designed for this robot; most of the chassis takes its angular design and visual elements from it
 
 ### Middle Chassis
 
@@ -82,7 +82,7 @@ timeline: "January 2026 – Present"
 </div>
 
 - The middle chassis utilizes a 24.3:1 reduction ratio that uses a combination of a 4.25:1 gear ratio and a 5.7:1 sprocket reduction ratio
-- It needs lots of torque, in order to be able to lift the long arm that will need to carry 3kg on its end
+- It needs lots of torque to be able to lift the long 40 cm arm that will need to carry up to 3kg on its end
 
 <div style="display:flex; gap:15px; align-items:flex-start;">
   <div style="flex:1.1516 1 0; min-width:0; text-align:center;">
@@ -96,11 +96,11 @@ timeline: "January 2026 – Present"
 </div>
 
 - Originally, a belt and pulley system was designed to transfer torque between the shoulder and the wheels on the ground
-- The design was adapted to a chain drive due to the adaptable length of chains; there was no closely sized pulley we could find, so the chain was a very attractive option
+- The design was adapted to a chain drive due to the adaptable length of chains and their higher torque capability; there was no closely sized pulley we could find, so the chain was a very attractive option
 
 ## Non-Power Transmission
 
-- While my main role on this team was managing power transmission systems and the drivetrain, I also worked on a couple other components
+- While my main role on this team was managing mechanical power transmission systems and the drivetrain, I also helped with working on a couple of other components
 
 
 ### Safety Struts
@@ -116,7 +116,8 @@ timeline: "January 2026 – Present"
   </div>
 </div>
 
-- If the robot's software fails critically, a self-balancing robot can fall straight to the ground. Fixed safety struts keep BLNC from crashing all the way down and breaking
-- My part was defining the failure scenarios and use cases the struts had to handle, then checking that the finished struts actually did what they were supposed to
-- We explored spring-loaded, pneumatic and solenoid-actuated struts. All of those depend on software-controlled e-stops, which can't be relied on during a software or power failure, so we chose passive, fixed legs
-- The struts were built and tested on the robot
+- If the robot's software fails critically, a self-balancing robot can plummet into the ground. Fixed safety struts keep BLNC from crashing and breaking on a small child
+- I helped with defining failure scenarios and use cases the struts had to handle, then diagnosing whether the finished struts actually did what they were needed to do
+- We explored spring-loaded, pneumatic, and solenoid-actuated struts. All of those depend on software-controlled e-stops (which can't be relied on during a software or power failure) and required additional budget and systems that we did not have the time or money to include, so we chose passive, fixed legs
+- The struts were built and tested on the robot using hand validation (picking up the robot and throwing it by hand)
+- In the future, after our balancing algorithm is completed, tested, and verified, the struts can be removed, and a test of the robot balancing on its own without training wheels will be recorded
