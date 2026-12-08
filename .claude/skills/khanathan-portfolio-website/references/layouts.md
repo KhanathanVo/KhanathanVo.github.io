@@ -14,7 +14,7 @@ plain HTML inside the Markdown page; Kramdown passes them through untouched.
 8. Click-to-enlarge (lightbox) image, wiring diagrams, posters
 9. Equations
 10. Layered (stacked) images
-11. Excerpt (list page) image forms
+11. Excerpt (project selection area) image forms
 12. Interactive 3D model
 
 ---
@@ -150,9 +150,9 @@ Stack them in one positioned box with the image's aspect ratio; later images are
 ```
 
 In an excerpt, use `<span style='display:block; …'>` instead of `<div>` — a `<div>` in the middle
-of the excerpt line gets printed as text on the list page.
+of the excerpt line gets printed as text in the project selection area.
 
-## 11. Excerpt (list page) image forms
+## 11. Excerpt (project selection area) image forms
 
 Plain image (photos):
 
@@ -169,7 +169,7 @@ prints. Paste it as is; the percentages in the glow's style line it up with the 
 ## 12. Interactive 3D model
 
 Drag to rotate, scroll/pinch to zoom, turns slowly on its own. Project pages only (not excerpts:
-the list pages keep the CAD render with its glow). Prepare the file with `scripts/prep_model.sh`.
+the project selection area keeps the CAD render with its glow). Prepare the file with `scripts/prep_model.sh`.
 
 ```liquid
 {% include model-viewer.html src="/images/portfolioImages/pobs/chassisModel/chassisModel.glb"
