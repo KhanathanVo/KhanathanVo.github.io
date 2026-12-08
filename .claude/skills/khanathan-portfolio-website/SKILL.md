@@ -52,6 +52,8 @@ and usually ends with "merge". Explain results in plain language, without jargon
   the sidebar on purpose; never send it anywhere else.
 - Don't mention that any project was descoped.
 - The repo stays public (free GitHub Pages needs it).
+- Khanh sometimes edits the site by hand on GitHub and will mention it. When that happens, read
+  the change and update this skill (SKILL.md, references, scripts) so it matches the new way of doing things.
 
 ## Site structure
 
@@ -141,6 +143,39 @@ Read `images/README.md`. In short:
 
 For HTML layouts (side by side, grids, videos, lightbox, equations, stacked images, excerpt forms)
 copy from `references/layouts.md`.
+
+## Wiring diagrams
+
+Diagrams are hand-placed SVGs drawn with `scripts/wiring_diagram.py`, in the style of the Hatchling
+diagram (`images/portfolioImages/hatchlingRobot/wiringDiagram.svg`). Write a short generator script
+in your scratch folder that imports the module, places each part and wire with explicit
+coordinates, and saves `wiringDiagram.svg` (or `<thing>WiringDiagram.svg`) into the project's image
+folder. The module docstring has a worked example.
+
+1. **Gather the circuit first.** List every part (model, voltage, role) and every connection from
+   what Khanh says and what's already on the page (Tools, bullets, CV). If a needed piece is
+   missing and standard practice requires it (e.g. 120 Ω termination resistors at both ends of
+   a CAN bus), include it and tell Khanh why; if something is truly unknown, ask.
+2. **Layout:** power source and motors along the top, drivers below them, the controller in the
+   middle, sensors and other peripherals on the right, the legend at the bottom-left. Run buses
+   (supply, ground) as horizontal rails with short vertical drops to each part. Use only
+   horizontal and vertical wire runs, and route around boxes rather than through them.
+3. **Parts:** rounded boxes with a bold name and smaller sub-lines (model, rating, what it drives);
+   fill by kind of part (motor, power, driver, controller, peripheral - see `FILLS`).
+4. **Wires:** colour by what they carry and keep the meaning the same across diagrams: red =
+   battery / motor +, black = ground, blue = logic signals, orange = PWM, green = sensor signals,
+   purple = single GPIO output, dashed magenta = regulated 5 V, dashed teal = regulated 3.3 V,
+   gold / teal = CAN H / CAN L. Label wires in the wire's colour with signal names
+   ("IN1–IN4", "TRIG / ECHO", "7.2 V to VS"), not pin numbers.
+5. **Connections:** put a junction dot wherever wires actually join; wires that cross without a
+   dot are not connected. Draw resistors as zigzags with their value ("220 Ω").
+6. **Legend:** one sample line for each wire type used, at the bottom-left.
+7. **No caption or note text inside the SVG** - it's grey and hard to read. The caption goes on
+   the page, under the linked image: `Wiring diagram (click to enlarge)` (references/layouts.md §8).
+   Transparent background; `save()` trims the canvas to the content.
+8. **Check it:** render the SVG to PNG with Playwright (load it through a small HTML file with an
+   `<img>`; a bare SVG page can time out) and look for overlapping labels, wires running through
+   boxes, and missing dots. Then show it on the page and screenshot that.
 
 ## Interactions (list pages)
 

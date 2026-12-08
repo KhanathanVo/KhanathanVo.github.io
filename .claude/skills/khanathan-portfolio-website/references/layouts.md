@@ -118,8 +118,12 @@ Wrap the image in a link to itself; the theme's lightbox opens it.
 <p align="center"><em>Project poster (click to enlarge)</em></p>
 ```
 
-Wiring diagrams are hand-made SVGs (transparent background, legend, junction dots) linked the same
-way, captioned "Wiring diagram (click to enlarge)".
+Wiring diagrams (made as in SKILL.md, "Wiring diagrams") are linked the same way:
+
+```markdown
+[![Wiring diagram of the Hatchling robot](/images/portfolioImages/hatchlingRobot/wiringDiagram.svg)](/images/portfolioImages/hatchlingRobot/wiringDiagram.svg)
+<p align="center"><em>Wiring diagram (click to enlarge)</em></p>
+```
 
 ## 9. Equations
 
