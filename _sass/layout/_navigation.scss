@@ -175,7 +175,7 @@
 .greedy-nav {
   position: relative;
   min-width: 250px;
-  background: var(--global-bg-color);
+  background: var(--global-header-bg-color, var(--global-bg-color));
 
   a,
   #theme-toggle > button {
@@ -198,7 +198,7 @@
     padding: 0 0.5rem;
     border: 0;
     outline: none;
-    background-color: var(--global-bg-color);
+    background-color: var(--global-header-bg-color, var(--global-bg-color));
     color: var(--global-text-color);
     cursor: pointer;
     z-index: 100;
@@ -281,7 +281,7 @@
     padding: 5px;
     border: 1px solid var(--global-border-color);
     border-radius: $border-radius;
-    background: var(--global-bg-color);
+    background: var(--global-header-bg-color, var(--global-bg-color));
     box-shadow: 0 0 10px rgba(#000, 0.25);
 
     a {
