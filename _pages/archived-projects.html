@@ -1,0 +1,21 @@
+---
+layout: archive
+title: "Archived Projects"
+permalink: /archived-projects/
+author_profile: true
+---
+
+{% include base_path %}
+
+{% comment %}
+Past projects that are no longer active. Add each one as a file in the _archived_projects folder,
+set up the same way as the files in _portfolio (title, excerpt, date, timeline).
+{% endcomment %}
+
+{% if site.archived_projects.size == 0 %}
+  <p>Coming soon.</p>
+{% endif %}
+
+{% for post in site.archived_projects reversed %}
+  {% include archive-single.html %}
+{% endfor %}

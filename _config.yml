@@ -236,6 +236,9 @@ collections:
   side_projects:
     output: true
     permalink: /side-projects/:path/
+  archived_projects:
+    output: true
+    permalink: /archived-projects/:path/
   talks:
     output: false # hidden for now; set to true to show
     permalink: /:collection/:path/
@@ -292,6 +295,14 @@ defaults:
   - scope:
       path: ""
       type: side_projects
+    values:
+      layout: single
+      author_profile: true
+      share: false
+  # _archived_projects
+  - scope:
+      path: ""
+      type: archived_projects
     values:
       layout: single
       author_profile: true
