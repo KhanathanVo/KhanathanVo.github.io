@@ -14,8 +14,8 @@ timeline: "January 2026 – Present"
 ## Overview
 
 - BLNC is a wheeled double inverted pendulum robot designed to balance and transport 3 kg under dynamic conditions
-- Designed multiple high-torque (30 N·m) power transmission systems: a 10:1 cycloidal drive, a 24:1 gear and sprocket system, and a 20:1 gear train, fabricated via 3D printing and CNC-milled aluminum
-- Designed a pulley and belt system and a chain and sprocket system to transfer 30 N·m across a distance of 55 cm
+- Designed multiple high-torque (30 N·m) power transmission systems: a 10:1 cycloidal drive, a 24.3:1 gear and sprocket system, and a 20:1 gear train, fabricated via 3D printing and CNC-milled aluminum
+- Constructed a chain and sprocket transmission system to transfer 30 N·m across 55 cm
 
 <img src="/images/blnc/blnc-assembly.jpg" alt="The finished BLNC mechanical assembly: white 3D-printed body on aluminum legs with wheels" style="display:block; width:100%; max-width:480px; margin:0 auto;">
 <p align="center"><em>Finished mechanical assembly</em></p>
