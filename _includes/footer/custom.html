@@ -30,8 +30,10 @@
     var skin = stack.querySelector('.mc-skin'), glow = stack.querySelector('.mc-glow');
     if (!skin || !glow) return;
     var onSkin = hitTester(skin);
-    stack.addEventListener('mousemove', function (e) { glow.style.opacity = onSkin(e.clientX, e.clientY) ? '1' : '0'; });
-    stack.addEventListener('mouseleave', function () { glow.style.opacity = '0'; });
+    /* fade in over 0.5 s, fade out over 1 s */
+    function show(on) { glow.style.transition = on ? 'opacity 0.5s' : 'opacity 1s'; glow.style.opacity = on ? '1' : '0'; }
+    stack.addEventListener('mousemove', function (e) { show(onSkin(e.clientX, e.clientY)); });
+    stack.addEventListener('mouseleave', function () { show(false); });
   });
 
   /* Project lists: clicking a project's image (visible pixels only) opens the project */
