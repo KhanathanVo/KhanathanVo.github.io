@@ -30,3 +30,27 @@ portfolioImages/pobs/cadRender/cadRenderGlow.png  <- its glow (shown on hover)
 
 The Minecraft skin on Gaming History is the same idea with all four of its stacked layers in `sideProjectImages/gamingHistory/minecraftSkin/`.
 The hover and click behaviour is in `_includes/footer/project-image-interactions.html`.
+
+## WebP (faster pages)
+
+Upload **PNG or JPG** only. When the site is published, `scripts/make-webp.py` makes a smaller `.webp`
+copy of each one and `_plugins/webp-images.rb` shows the copy on the page. Links around images
+(click to enlarge, right-click → save on the enlarged view) still give the original PNG/JPG.
+The `.webp` copies are never committed (`.gitignore`). A copy is skipped when it wouldn't be
+clearly smaller, and favicons and `socialPreview.png` are always left as they are.
+
+## 3D models
+
+Interactive models (drag to rotate) are `.glb` files in the project's folder, in their own folder
+named after the model, with a poster image (the CAD render) shown while the model loads:
+
+```
+portfolioImages/pobs/chassisModel/chassisModel.glb        <- the model
+portfolioImages/pobs/chassisModel/chassisModelPoster.png  <- picture shown while it loads
+```
+
+Export `.glb` (binary glTF) from the CAD program (Onshape and recent SolidWorks can; otherwise
+export STEP/OBJ and convert in Blender), then shrink it before uploading:
+`npx @gltf-transform/cli optimize in.glb out.glb --compress draco --texture-compress webp`.
+Keep each model under 25 MB (GitHub's web-upload limit); smaller loads faster.
+Show it on a page with `_includes/model-viewer.html` (see the comment at the top of that file).

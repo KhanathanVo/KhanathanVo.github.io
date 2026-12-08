@@ -343,3 +343,78 @@
     }
   }
 }
+
+/*
+   "Contents" list on long project pages (_includes/page-contents.html)
+   ========================================================================== */
+
+.page-contents {
+  margin-bottom: 1.5em;
+  font-size: $type-size-6;
+
+  .page-contents__box {
+    border: 1px solid var(--global-border-color);
+    border-radius: $border-radius;
+    padding: 0.5em 1em;
+  }
+
+  .page-contents__title {
+    cursor: pointer;
+    font-family: $header-font-family;
+    font-weight: bold;
+  }
+
+  .page-contents__list {
+    margin: 0.5em 0 0;
+    padding: 0;
+    list-style: none;
+
+    li { margin: 0; }
+    .page-contents__h3 { padding-left: 1em; font-size: 0.9em; }
+
+    a {
+      display: block;
+      padding: 0.2em 0 0.2em 0.6em;
+      border-left: 2px solid transparent;
+      color: var(--global-text-color);
+      text-decoration: none;
+      line-height: 1.35;
+
+      &:hover { color: var(--global-link-color); }
+
+      &.is-active {
+        border-left-color: var(--global-accent-color, var(--global-link-color));
+        color: var(--global-link-color);
+        font-weight: bold;
+      }
+    }
+  }
+
+  /* wide screens: sit in the empty column right of the text and follow the reader down */
+  @include breakpoint($x-large) {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: calc(100% / 12 * 2);
+    margin: 0;
+    padding-left: 1.5em;
+
+    .page-contents__box {
+      position: sticky;
+      top: calc(#{$masthead-height} + 1.5em);
+      max-height: calc(100vh - #{$masthead-height} - 3em);
+      overflow-y: auto;
+      border: 0;
+      padding: 0;
+    }
+
+    .page-contents__title {
+      list-style: none;
+      pointer-events: none;
+      &::-webkit-details-marker { display: none; }
+    }
+  }
+}
+
+.page { position: relative; }

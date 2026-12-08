@@ -15,6 +15,7 @@ plain HTML inside the Markdown page; Kramdown passes them through untouched.
 9. Equations
 10. Layered (stacked) images
 11. Excerpt (list page) image forms
+12. Interactive 3D model
 
 ---
 
@@ -164,3 +165,21 @@ Two small images in a row: each `style='height:150px; width:auto; display:inline
 
 CAD render with a hover glow: the `<span class='glow-stack'>…</span>` that `scripts/make_glow.py`
 prints. Paste it as is; the percentages in the glow's style line it up with the render.
+
+## 12. Interactive 3D model
+
+Drag to rotate, scroll/pinch to zoom, turns slowly on its own. Project pages only (not excerpts:
+the list pages keep the CAD render with its glow). Prepare the file with `scripts/prep_model.sh`.
+
+```liquid
+{% include model-viewer.html src="/images/portfolioImages/pobs/chassisModel/chassisModel.glb"
+   poster="/images/portfolioImages/pobs/chassisModel/chassisModelPoster.png"
+   alt="3D model of the POBS chassis" %}
+<p align="center"><em>3D model of the chassis (drag to rotate)</em></p>
+```
+
+Optional settings: `height="300px"` (default 420px), `max_width="600px"`, `rotate="false"`,
+`orbit="45deg 70deg 105%"` (starting view). Several models on one page load the script once.
+Test locally by routing `**/model-viewer.min.js` to `node_modules/@google/model-viewer/dist/model-viewer.min.js`
+and, for Draco files, `**/draco/versioned/decoders/1.5.6/*` to `node_modules/three/examples/jsm/libs/draco/gltf/`;
+launch Chromium with `--use-gl=swiftshader --enable-unsafe-swiftshader` and wait for `modelViewer.loaded`.

@@ -38,6 +38,7 @@ $sidebar-screen-min-width   : 1024px;
 html[data-theme="dark"] {
     --global-base-color                 : #{$primary-color};
     --global-bg-color                   : #{$background};
+    --global-accent-color               : #4fd1d9; /* menu underline, section lines, active Contents item */
     --global-header-bg-color            : #203137; /* 20% darker than the page */
     --global-footer-bg-color            : #203137;
     --global-border-color               : #{$light-gray};

@@ -52,7 +52,7 @@
 
   h2 {
     padding-bottom: 0.5em;
-    border-bottom: 1px solid var(--global-border-color);
+    border-bottom: 2px solid var(--global-accent-color, var(--global-border-color));
   }
 
   p, li, dl {
@@ -440,4 +440,34 @@
   margin-bottom: 10px;
   font-size: $type-size-6;
   text-transform: uppercase;
+}
+
+/*
+   Interactive 3D models (_includes/model-viewer.html)
+   ========================================================================== */
+
+model-viewer.project-model {
+  display: block;
+  width: 100%;
+  margin: 0 auto 0.5em;
+  background-color: transparent;
+  --poster-color: transparent;
+  --progress-bar-color: var(--global-accent-color, var(--global-link-color));
+  border-radius: $border-radius;
+  cursor: grab;
+
+  &:active { cursor: grabbing; }
+
+  .project-model__hint {
+    position: absolute;
+    left: 50%;
+    bottom: 1em;
+    transform: translateX(-50%);
+    padding: 0.3em 0.8em;
+    border-radius: 1em;
+    background: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    font-size: $type-size-7;
+    pointer-events: none;
+  }
 }
