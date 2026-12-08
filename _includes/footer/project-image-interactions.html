@@ -1,9 +1,7 @@
-<!-- start custom footer snippets -->
-
-<!-- Support for MathJax -->
-<script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script>
-
-<!-- Image hit testing: an image counts as "under the mouse" only where its pixels are not transparent -->
+<!-- Image interactions for project images.
+     - Gaming History Minecraft skin: hovering the skin fades in its outline glow and shows the Bed Wars stats card at the cursor.
+     - Portfolio / Side Projects / Archived Projects lists: clicking a project image opens the project.
+     Only the visible (non-transparent) pixels of an image count as "under the mouse". -->
 <script>
 (function () {
   /* Returns a function (clientX, clientY) -> true if that point is on a visible pixel of img */
@@ -31,8 +29,14 @@
     if (!skin || !glow) return;
     var onSkin = hitTester(skin);
     /* fade in over 0.5 s, fade out over 1 s */
-    function show(on) { glow.style.transition = on ? 'opacity 0.5s' : 'opacity 1s'; glow.style.opacity = on ? '1' : '0'; }
-    stack.addEventListener('mousemove', function (e) { show(onSkin(e.clientX, e.clientY)); });
+    /* Bed Wars stats card: shown while over the skin, top-left corner pinned to the cursor */
+    var stats = stack.querySelector('.mc-stats');
+    if (stats) document.body.appendChild(stats); /* move to <body> so no other page element can cover it */
+    function show(on) { glow.style.transition = on ? 'opacity 0.5s' : 'opacity 1s'; glow.style.opacity = on ? '1' : '0'; if (stats) stats.style.display = on ? 'block' : 'none'; }
+    stack.addEventListener('mousemove', function (e) {
+      if (stats) { stats.style.left = e.clientX + 'px'; stats.style.top = e.clientY + 'px'; }
+      show(onSkin(e.clientX, e.clientY));
+    });
     stack.addEventListener('mouseleave', function () { show(false); });
   });
 
@@ -54,5 +58,3 @@
   });
 })();
 </script>
-
-<!-- end custom footer snippets -->
