@@ -30,7 +30,8 @@ $sidebar-screen-min-width   : 1024px;
 :root {
     --global-base-color                 : #{$primary-color};
     --global-bg-color                   : #d4fffc;
-    --global-footer-bg-color            : #d4fffc;
+    --global-header-bg-color            : #c3ebe8; /* 8% darker than the page */
+    --global-footer-bg-color            : #c3ebe8;
     --global-border-color               : #{$lighter-gray};
     --global-dark-border-color          : #bdc1c4;
     --global-code-background-color      : #fafafa;
@@ -42,7 +43,7 @@ $sidebar-screen-min-width   : 1024px;
     --global-masthead-link-color        : #{$dark-gray};
     --global-masthead-link-color-hover  : mix(#000, #{$gray}, 25%);    
     --global-text-color                 : #{$dark-gray};
-    --global-text-color-light           : #{$light-gray};
+    --global-text-color-light           : #5a6064; /* readable on the pale aqua background */
     --global-thead-color                : #{$lighter-gray};
 }
 
