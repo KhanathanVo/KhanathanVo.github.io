@@ -42,14 +42,14 @@ timeline: "January 2026 – Present"
 - However, it was decided to use a spur gear train that utilizes multiple different 20 DP gears to end in a 20:1 gear ratio
 - This is to facilitate the advancement of the project timeline to finish either this semester or next semester
 
-<img src="/images/blnc/gearbox-assembled.jpg" alt="The assembled spur gear train inside the 3D-printed gearbox housing" style="display:block; width:100%; max-width:480px; margin:0 auto;">
+<img src="/images/blnc/gearbox-assembled.jpg" alt="The assembled spur gear train inside the 3D-printed gearbox housing" style="display:block; width:100%; max-width:432px; margin:0 auto;">
 <p align="center"><em>Assembled spur gear train</em></p>
 
 - So, spur gears were chosen due to their ease of assembly and iteration
 
 ### Chassis Visual Design
 
-<img src="/images/blnc/shoulder.jpg" alt="The 3D-printed shoulder section of the BLNC chassis with its bearings and wiring" style="display:block; width:100%; max-width:480px; margin:0 auto;">
+<img src="/images/blnc/shoulder.jpg" alt="The 3D-printed shoulder section of the BLNC chassis with its bearings and wiring" style="display:block; width:100%; max-width:432px; margin:0 auto;">
 <p align="center"><em>The shoulder</em></p>
 
 - The shoulder is part of the chassis and was the first part designed for this robot; most of the chassis takes its angular design and visual elements from it
@@ -70,21 +70,16 @@ timeline: "January 2026 – Present"
 - An aluminum square tube runs through the middle chassis to support it against bending
 - The machined sprocket is secured to the middle chassis, and the tube passes through it as a skeleton that also lets wires cross through the chassis
 
-<div style="display:flex; gap:15px; align-items:center;">
-  <div style="flex:1.6 1 0; min-width:0; text-align:center;">
-    <img src="/images/blnc/gear-sprocket-cad.png" alt="CAD model of the hybrid gear and sprocket reduction system inside the robot body" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">CAD model of the hybrid gear/sprocket reduction system</em>
-  </div>
-  <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/blnc/gear-sprocket-assembled.jpg" alt="The assembled hybrid gear and sprocket reduction system with its chain running down the robot body" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Assembled hybrid gear/sprocket reduction system</em>
-  </div>
-</div>
+<img src="/images/blnc/gear-sprocket-cad.png" alt="CAD model of the hybrid gear and sprocket reduction system inside the robot body" style="display:block; width:100%; height:auto;">
+<p align="center"><em>CAD model of the hybrid gear/sprocket reduction system</em></p>
+
+<img src="/images/blnc/gear-sprocket-assembled.jpg" alt="The assembled hybrid gear and sprocket reduction system with its chain running down the robot body" style="display:block; width:100%; max-width:432px; margin:0 auto;">
+<p align="center"><em>Assembled hybrid gear/sprocket reduction system</em></p>
 
 - The middle chassis utilizes a 24.3:1 reduction ratio that uses a combination of a 4.25:1 gear ratio and a 5.7:1 sprocket reduction ratio
 - It needs lots of torque to be able to lift the long 40 cm arm that will need to carry up to 3kg on its end
 
-<div style="display:flex; gap:15px; align-items:flex-start;">
+<div style="display:flex; gap:15px; align-items:flex-start; max-width:600px; margin:0 auto;">
   <div style="flex:1.1516 1 0; min-width:0; text-align:center;">
     <img src="/images/blnc/gt2-pulley-cad.png" alt="CAD model of a 3D-printed GT2 timing belt pulley" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">CAD of a 3D-Printed GT2 Pulley</em>
