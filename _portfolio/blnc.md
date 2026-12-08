@@ -1,6 +1,6 @@
 ---
 title: "Self Balancing Rovers (BLNC)"
-excerpt: "Drivetrain Lead for a wheeled double inverted pendulum robot designed to balance and transport 3 kg under dynamic conditions.<br/><img src='/images/blnc/blnc-cad-iso.png' alt='Isometric CAD model of the BLNC self-balancing rover' width='500'>"
+excerpt: "Drivetrain Lead for a wheeled double inverted pendulum robot designed to balance and transport 3 kg under dynamic conditions.<br/><span class='glow-stack' style='display:inline-block; position:relative; line-height:0;'><img class='glow no-click' src='/images/blnc/blnc-cad-iso-glow.png' alt='' style='position:absolute; left:-1.895%; top:-2.16%; width:103.79%; height:104.32%; max-width:none; opacity:0; transition:opacity 0.5s; pointer-events:none;'><img class='glow-target' src='/images/blnc/blnc-cad-iso.png' alt='Isometric CAD model of the BLNC self-balancing rover' width='500' style='position:relative;'></span>"
 collection: portfolio
 date: 2026-01-01 # sets the order on the Portfolio page (newest first)
 timeline: "January 2026 – Present"

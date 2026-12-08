@@ -1,5 +1,6 @@
 <!-- Image interactions for project images.
      - Gaming History Minecraft skin: hovering the skin fades in its outline glow and shows the Bed Wars stats card at the cursor.
+     - CAD images on the project lists: hovering the model fades in the same kind of outline glow.
      - Portfolio / Side Projects / Archived Projects lists: clicking a project image opens the project.
      Only the visible (non-transparent) pixels of an image count as "under the mouse". -->
 <script>
@@ -23,13 +24,14 @@
     };
   }
 
-  /* Minecraft skin (Gaming History): fade the glow in while the mouse is over the skin */
-  document.querySelectorAll('.mc-stack').forEach(function (stack) {
-    var skin = stack.querySelector('.mc-skin'), glow = stack.querySelector('.mc-glow');
+  /* Hover glow: fade an outline glow in while the mouse is over an image's visible pixels.
+     Used by the Minecraft skin (Gaming History) and by the CAD images on the project lists. */
+  document.querySelectorAll('.mc-stack, .glow-stack').forEach(function (stack) {
+    var skin = stack.querySelector('.mc-skin, .glow-target'), glow = stack.querySelector('.mc-glow, .glow');
     if (!skin || !glow) return;
     var onSkin = hitTester(skin);
     /* fade in over 0.5 s, fade out over 1 s */
-    /* Bed Wars stats card: shown while over the skin, top-left corner pinned to the cursor */
+    /* Bed Wars stats card (Gaming History page only): shown while over the skin, beside the cursor */
     var stats = stack.querySelector('.mc-stats');
     if (stats) document.body.appendChild(stats); /* move to <body> so no other page element can cover it */
     function show(on) { glow.style.transition = on ? 'opacity 0.5s' : 'opacity 1s'; glow.style.opacity = on ? '1' : '0'; if (stats) stats.style.display = on ? 'block' : 'none'; }
