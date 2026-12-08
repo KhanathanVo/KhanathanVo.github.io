@@ -79,3 +79,12 @@ timeline: "January 2026 – Present"
 
 - While my main role on this team was managing power transmission systems and the drivetrain, I also worked on a couple other components
 
+
+### Safety Struts
+
+<!-- Add images of the safety struts here -->
+
+- If the robot's software fails critically, a self-balancing robot can fall straight to the ground. Fixed safety struts keep BLNC from crashing all the way down and breaking
+- My part was defining the failure scenarios and use cases the struts had to handle, then checking that the finished struts actually did what they were supposed to
+- We explored spring-loaded, pneumatic and solenoid-actuated struts. All of those depend on software-controlled e-stops, which can't be relied on during a software or power failure, so we chose passive, fixed legs
+- The struts were built and tested on the robot
