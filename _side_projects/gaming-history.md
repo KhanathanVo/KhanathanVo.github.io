@@ -26,7 +26,7 @@ timeline: "August 2020 – Present"
 <img src="/images/sideProjectImages/gamingHistory/fortniteRankHistory.png" alt="Fortnite rank history from Chapter 5 Season 1 (Silver 1) to Chapter 7 Season 3 (Diamond 1)" style="display:block; width:100%; max-width:360px; margin:0 auto;">
 <p align="center"><em>Fortnite Ranked history</em></p>
 
-- I reached Elite once.
+- I reached **Elite** once.
 - Fortnite ranked is actually really difficult
 
 ## VALORANT

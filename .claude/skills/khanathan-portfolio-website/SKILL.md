@@ -108,7 +108,27 @@ timeline: "January 2026 – Present"
   `Geometric Design & Tolerance (GD&T)`.
 - Sections are `##`; sub-sections `###`. When Khanh asks to "name it something appropriate", name the
   section after what the bullets describe (e.g. "Electronics Mounting/Covers").
-- Bullets: `- ` list items; **bold** the key specs, part names and numbers.
+- Bullets: `- ` list items; bold follows "Bold text" below.
+
+### Bold text
+
+Bold is for skimming: a reader who reads only the bold should get the specs and results.
+Add or move `**` only; never change the words around it.
+
+- **Bold:** key numbers with their unit (`**30 N·m across 55 cm**`, `**Factor of Safety of 9.08**`),
+  named parts and components (`**AK80-9 Actuators**`, `**WetLink penetrators**`), the main
+  technique or design feature (`**four-bar parallel linkage**`, `**heat pipes**`), and results
+  (`**1st place out of 20 teams**`).
+- **Keep it short:** each bold is a phrase of about 1–6 words, never a whole clause or sentence;
+  at most 3 per bullet (a list of specs like "**10:1 cycloidal drive**, a **24.3:1 gear…**" is fine).
+- **Leave plain:** bullets that only explain reasoning or story ("This is to facilitate…"),
+  placeholders, captions, headings, alt text, the excerpt, and the Role/Tools values (their labels
+  are already bold).
+- **Paragraphs** (Overview intros, About page): at most one or two bolds for the core idea.
+- **Term lists** may bold the term followed by a colon (`- **Snap-fit joint:** …`).
+- Don't fake a heading with a bold line; use `###` (Hatchling's "Software").
+- The CV keeps its own style: bold only for organisations, job titles and the Honors/Skills labels,
+  plain bullets.
 - Captions are short and descriptive, sentence case, in italics (see references/layouts.md §2).
   Number captions in a parts grid ("1. Knee Cover"). Say "(click to enlarge)" for lightbox images.
 - When Khanh says where things go ("after the 4th bullet", "underneath overview", "last"), place them

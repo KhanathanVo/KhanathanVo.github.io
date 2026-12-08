@@ -13,7 +13,7 @@ timeline: "August 2025 – December 2025"
 
 ## Overview
 
-The Hatchling Development Program is TURTLE's 10-week program that teaches new members core robotics and mechanical engineering skills. I led a team of 3 to design and build a robot that picks up foam cubes and stacks them as high as possible. This was my first SolidWorks design project and my opening entry into TURTLE Robotics.
+The Hatchling Development Program is TURTLE's 10-week program that teaches new members core robotics and mechanical engineering skills. I led a **team of 3** to design and build a robot that picks up foam cubes and stacks them as high as possible. This was my first SolidWorks design project and my opening entry into TURTLE Robotics.
 
 <img src="/images/portfolioImages/hatchlingRobot/stacking.gif" alt="The robot picking up foam cubes and stacking them into a tower during testing" style="display:block; width:100%; max-width:560px; margin:0 auto;">
 <p align="center"><em>The robot stacking cubes in test conditions, up to a max height of 8 cubes</em></p>
@@ -32,7 +32,7 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 - The arm is a **four-bar parallel linkage** that uses 2 parallel links to connect the tower to the end of the arm, so the end effector stays level through the whole range of motion and the cube doesn't tip as it's lifted
 - A small TT motor drives the arm through a **25:1 gear reduction**
 - The reduction gives the cheap TT motor enough torque to lift the arm and a cube, and lets the driver (me) set the manipulator's height precisely when lining up with the top of the stack
-- The links are laser-cut out of plywood with triangular pockets to reduce the arm's weight, which reduces the load on the motor
+- The links are laser-cut out of plywood with **triangular pockets** to reduce the arm's weight, which reduces the load on the motor
 
 ## Holonomic Drivetrain
 
@@ -49,7 +49,7 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 
 - The robot drives on four **custom mecanum wheels**. Each wheel pushes diagonally at a 45° angle, so by spinning the wheels in different combinations, the robot can drive forward, turn, or **strafe sideways** without changing its heading. This made it much easier to line up with the stack.
 - Each Mecanum wheel is printed in 3 parts: 2 nearly identical halves and a shaft adapter.
-- 8 3D-printed rollers are affixed around the circumference of the wheels to vector thrust. They have a PLA-printed core and a TPU outer shell. They were originally printed in two separate pieces, then assembled by hand. However, due to equipment improvements, the rollers are now printed together as a composite TPU/PLA structure using an IDEX 3D printer
+- 8 3D-printed rollers are affixed around the circumference of the wheels to vector thrust. They have a PLA-printed core and a TPU outer shell. They were originally printed in two separate pieces, then assembled by hand. However, due to equipment improvements, the rollers are now printed together as a **composite TPU/PLA structure** using an IDEX 3D printer
 
 <video controls autoplay muted loop playsinline style="display:block; max-width:360px; width:100%; margin:0 auto;">
   <source src="/images/portfolioImages/hatchlingRobot/strafing.mp4" type="video/mp4">
@@ -68,7 +68,7 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 
 - The robot is controlled by an **ESP32-WROOM-32** microcontroller mounted on a breadboard
 - **3 L298N dual H-bridge motor drivers** run **5 TT motors**
-- The drivetrain drivers have **PWM speed control enabled**. The speed of each drivetrain motor was **manually calibrated in code** to keep the speed between motors consistent
+- The drivetrain drivers have **PWM speed control** enabled. The speed of each drivetrain motor was manually calibrated in code to keep the speed between motors consistent
 - The arm driver has its **ENA pin bridged**, which turns off PWM control, this is disabled in order to increase the max current that the motor receives
 - An **MG90 micro servo** acts as the end effector
 - An **ultrasonic sensor** acts as a rearview camera on the robot that detects when cubes are nearby (this was made in order to receive bonus points during the tournament), and an **LED** is controlled by its readings
@@ -76,7 +76,7 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 [![Wiring diagram of the Hatchling robot](/images/portfolioImages/hatchlingRobot/wiringDiagram.svg)](/images/portfolioImages/hatchlingRobot/wiringDiagram.svg)
 <p align="center"><em>Wiring diagram (click to enlarge)</em></p>
 
-**Software**
+### Software
 
 - The robot was driven with a **custom controller** designed by the TURTLE development team at the time
 - The ESP32 uses the **NetController** library to receive inputs from the controller and drive the robot

@@ -11,6 +11,6 @@ timeline: "August 2024 – April 2025"
 
 ## Overview
 
-- Co-developed a dual-mode VEX U robot (Autonomous and Controlled) that competed at VURC States and VEX Worlds 2025
-- Designed and assembled 6 ramp-intake iterations in Fusion 360, combining 3D-printed parts, milled aluminum, and VEX hardware, capable of collecting plastic rings and depositing at a height of up to 25"
+- Co-developed a **dual-mode VEX U robot** (Autonomous and Controlled) that competed at VURC States and **VEX Worlds 2025**
+- Designed and assembled **6 ramp-intake iterations** in Fusion 360, combining 3D-printed parts, milled aluminum, and VEX hardware, capable of collecting plastic rings and depositing at a height of **up to 25"**
 - Placeholder bullet

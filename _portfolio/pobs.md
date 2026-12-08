@@ -13,7 +13,7 @@ timeline: "September 2026 – Present"
 
 ## Overview
 
-POBS is a cost-effective, resilient, and energy-efficient autonomous underwater vehicle (AUV) being developed by TURTLE to create detailed maps of the bottom of bodies of water. As Design Lead, I'm responsible for the vehicle's chassis, pressure vessel, and hydrodynamic design.
+POBS is a cost-effective, resilient, and energy-efficient **autonomous underwater vehicle (AUV)** being developed by TURTLE to create detailed maps of the bottom of bodies of water. As Design Lead, I'm responsible for the vehicle's chassis, pressure vessel, and hydrodynamic design.
 
 The vehicle is designed to be **positively buoyant**: when its position estimate drifts too far, it can rise to the surface, re-localize with GPS, and dive again.
 
@@ -32,7 +32,7 @@ Currently, the project is in its early design phases; electronics, design, and m
   </div>
 </div>
 
-- The original concept art was inspired by a stingray; I inherited this when I joined POBS and was given the option to take the mechanical team and use them to create whatever aesthetic vision I had in my head
+- The original concept art was inspired by a **stingray**; I inherited this when I joined POBS and was given the option to take the mechanical team and use them to create whatever aesthetic vision I had in my head
 - The pinched midsection adds some pressure drag to the vehicle due to the increased surface area. The widening angle is shallow, and the total surface area is not increased by a large amount, so I decided to keep it due to its aesthetic value.
 - Later wind tunnel testing and CFD simulation will be used to determine if the increase in drag is worth the aesthetic value  
 
@@ -47,27 +47,27 @@ Currently, the project is in its early design phases; electronics, design, and m
 
 ![Section view of one of the POBS chassis wings, showing the internal rib structure](/images/portfolioImages/pobs/wingSection.png)
 
-Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thick) stiffened by an internal grid of ribs**:
+Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thick)** stiffened by an **internal grid of ribs**:
 
 - The **cross-braced rib pattern** carries loads across the wing while leaving most of the volume hollow, keeping the part light and cutting print time and material
 - The shell is purposely left open to allow water to freely flow through it, preventing the shell from being crushed under external pressure
-- The **row of through holes along the outer edge** is used to mount modular attachments to the outside of the vehicle, such as the fins, a sonar mount, or ballast
-- **Two long holes run through the part**, allowing every shell component to be mounted along **4 5/16" threaded rods** which acts as the vehicles external skeleton
+- The row of **through holes** along the outer edge is used to mount modular attachments to the outside of the vehicle, such as the fins, a sonar mount, or ballast
+- Two long holes run through the part, allowing every shell component to be mounted along **4 5/16" threaded rods** which acts as the vehicles external skeleton
 
 ## Pressure Vessel
 
 - A **7 L thin-wall polycarbonate tube** was selected as the pressure vessel to house electronics and non-waterproof components
 - Wall thickness and internal stiffening rings were sized using **buckling** and **end-cap load** calculations to be rated for at least a **10 m depth**
-- A clear polycarbonate tube was chosen as the material for the pressure vessel due to its tighter internal tolerances (compared to an aluminum tube) and for its optical properties, allowing a downward-facing camera to be placed inside
+- A clear polycarbonate tube was chosen as the material for the pressure vessel due to its tighter internal tolerances (compared to an aluminum tube) and for its optical properties, allowing a **downward-facing camera** to be placed inside
   
 ## External Interface
 
 ![CAD render of the POBS pressure vessel end cap](/images/portfolioImages/pobs/endCap.png)
 
-- The end cap will be **machined from an aluminum pipe** and filled with an **aluminum round that is sealed using flexible marine epoxy**
+- The end cap will be machined from an **aluminum pipe** and filled with an aluminum round that is sealed using **flexible marine epoxy**
 - It seals against the pressure vessel using a **double radial O-ring seal**
 - Multiple **WetLink penetrators** pass through the end cap to connect the internal electronics to the external thrusters and electronics
-- To help manage **thermal runaway** inside the vessel, the aluminum pipe is **thermally bridged to the internal electronics (Raspberry Pi 5 & Battery Pack) with heat pipes**. Since the end cap is in contact with the surrounding water, it acts as a heat sink and helps dissipate heat out of the vessel
+- To help manage thermal runaway inside the vessel, the aluminum pipe is thermally bridged to the internal electronics (Raspberry Pi 5 & Battery Pack) with **heat pipes**. Since the end cap is in contact with the surrounding water, it acts as a heat sink and helps dissipate heat out of the vessel
 
 ## Modular Internals
 
@@ -75,7 +75,7 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
 
 - The electronics and internal hardware sit on a **modular tray that slides out** of the central bay as one unit.
 - Instead of disassembling the hull to reach a component, the whole internal skeleton can be pulled out, worked on, and slid back in. This makes iteration much faster while electrical and software teams manage the layout.
-- A line of 3d-printed polycarbonate rings (green) is placed along the interior walls of the tube as internal stiffening rings, splitting the tube into smaller 10 cm sections to increase its resistance to buckling. The current supported tube was calculated to have a **Factor of Safety of 9.08**
+- A line of 3d-printed polycarbonate rings (green) is placed along the interior walls of the tube as **internal stiffening rings**, splitting the tube into smaller 10 cm sections to increase its resistance to buckling. The current supported tube was calculated to have a **Factor of Safety of 9.08**
 
 ## Future Plans
 
