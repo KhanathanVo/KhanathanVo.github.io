@@ -14,7 +14,7 @@ timeline: "May 2026 – December 2026"
 ## Overview
 
 - The HERC Open-Source Leg is an above-knee prosthetic leg based on the Open Source Leg developed at the University of Michigan. My work focuses on sensor integration to aid in joint flexion data collection
-- Started an impedance controller for the robotic knee, controlling up to 22 N·m of peak torque from an AK80-9 actuator over CAN using current-based torque sensing
+- Began development of an impedance controller for the robotic knee to control up to 22 N·m of peak torque from an AK80-9 actuator over CAN using current-based torque sensing
 - Designed hardware test stands and experimental fixtures for controller validation and bench testing
 - Collected attitude and force data from a human leg over a 10-minute walking period using IMUs and FSRs, processed it in MATLAB, and streamed it live over UDP to Plot Juggler for real-time monitoring
 

@@ -57,7 +57,7 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
 ## Pressure Vessel
 
 - A **7 L thin-wall polycarbonate tube** was selected as the pressure vessel to house electronics and non-waterproof components
-- Wall geometry and seals were selected using **hoop stress** and **end-cap load** calculations to be rated for at least a **10 m depth**
+- Wall thickness and internal stiffening rings were sized using **buckling** and **end-cap load** calculations to be rated for at least a **10 m depth**
 - A clear polycarbonate tube was chosen as the material for the pressure vessel due to its tighter internal tolerances (compared to an aluminum tube) and for its optical properties, allowing a downward-facing camera to be placed inside
   
 ## External Interface
@@ -75,7 +75,7 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
 
 - The electronics and internal hardware sit on a **modular tray that slides out** of the central bay as one unit.
 - Instead of disassembling the hull to reach a component, the whole internal skeleton can be pulled out, worked on, and slid back in. This makes iteration much faster while electrical and software teams manage the layout.
-- A line of 3d-printed polycarbonate rings (green) is placed along the interior walls of the tube to split the tube into smaller 10 cm sections, increasing the max stress that the pressure vessel can handle. The current supported tube was calculated to have a **Factor of Safety of 9.08**
+- A line of 3d-printed polycarbonate rings (green) is placed along the interior walls of the tube as internal stiffening rings, splitting the tube into smaller 10 cm sections to increase its resistance to buckling. The current supported tube was calculated to have a **Factor of Safety of 9.08**
 
 ## Future Plans
 
