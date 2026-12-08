@@ -3,29 +3,54 @@
 <!-- Support for MathJax -->
 <script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script>
 
-<!-- Minecraft skin hover glow (Gaming History): fade the glow in while the mouse is over the skin's visible pixels -->
+<!-- Image hit testing: an image counts as "under the mouse" only where its pixels are not transparent -->
 <script>
-document.querySelectorAll('.mc-stack').forEach(function (stack) {
-  var skin = stack.querySelector('.mc-skin'), glow = stack.querySelector('.mc-glow');
-  if (!skin || !glow) return;
-  var canvas = document.createElement('canvas'), ctx = null;
-  function load() {
-    canvas.width = skin.naturalWidth; canvas.height = skin.naturalHeight;
-    ctx = canvas.getContext('2d', { willReadFrequently: true });
-    ctx.drawImage(skin, 0, 0);
+(function () {
+  // Returns a function (clientX, clientY) -> true if that point is on a visible pixel of img
+  function hitTester(img) {
+    var canvas = document.createElement('canvas'), ctx = null;
+    function load() {
+      canvas.width = img.naturalWidth; canvas.height = img.naturalHeight;
+      ctx = canvas.getContext('2d', { willReadFrequently: true });
+      ctx.drawImage(img, 0, 0);
+    }
+    if (img.complete && img.naturalWidth) load(); else img.addEventListener('load', load);
+    return function (cx, cy) {
+      if (!ctx) return false;
+      var r = img.getBoundingClientRect();
+      var x = Math.floor((cx - r.left) / r.width * canvas.width);
+      var y = Math.floor((cy - r.top) / r.height * canvas.height);
+      if (x < 0 || y < 0 || x >= canvas.width || y >= canvas.height) return false;
+      return ctx.getImageData(x, y, 1, 1).data[3] > 10;
+    };
   }
-  if (skin.complete && skin.naturalWidth) load(); else skin.addEventListener('load', load);
-  function show(on) { glow.style.opacity = on ? '1' : '0'; }
-  stack.addEventListener('mousemove', function (e) {
-    if (!ctx) return;
-    var r = skin.getBoundingClientRect();
-    var x = Math.floor((e.clientX - r.left) / r.width * canvas.width);
-    var y = Math.floor((e.clientY - r.top) / r.height * canvas.height);
-    var inside = x >= 0 && y >= 0 && x < canvas.width && y < canvas.height;
-    show(inside && ctx.getImageData(x, y, 1, 1).data[3] > 10);
+
+  // Minecraft skin (Gaming History): fade the glow in while the mouse is over the skin
+  document.querySelectorAll('.mc-stack').forEach(function (stack) {
+    var skin = stack.querySelector('.mc-skin'), glow = stack.querySelector('.mc-glow');
+    if (!skin || !glow) return;
+    var onSkin = hitTester(skin);
+    stack.addEventListener('mousemove', function (e) { glow.style.opacity = onSkin(e.clientX, e.clientY) ? '1' : '0'; });
+    stack.addEventListener('mouseleave', function () { glow.style.opacity = '0'; });
   });
-  stack.addEventListener('mouseleave', function () { show(false); });
-});
+
+  // Project lists: clicking a project's image (visible pixels only) opens the project
+  document.querySelectorAll('.archive__item').forEach(function (item) {
+    var link = item.querySelector('.archive__item-title a');
+    var excerpt = item.querySelector('.archive__item-excerpt');
+    if (!link || !excerpt) return;
+    var tests = [];
+    excerpt.querySelectorAll('img:not(.no-click)').forEach(function (img) { tests.push(hitTester(img)); });
+    if (!tests.length) return;
+    function onImage(e) { return tests.some(function (t) { return t(e.clientX, e.clientY); }); }
+    excerpt.addEventListener('mousemove', function (e) { excerpt.style.cursor = onImage(e) ? 'pointer' : ''; });
+    excerpt.addEventListener('mouseleave', function () { excerpt.style.cursor = ''; });
+    excerpt.addEventListener('click', function (e) {
+      if (e.target.closest('a') || !onImage(e)) return;
+      if (e.ctrlKey || e.metaKey) window.open(link.href, '_blank'); else window.location.href = link.href;
+    });
+  });
+})();
 </script>
 
 <!-- end custom footer snippets -->
