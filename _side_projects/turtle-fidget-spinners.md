@@ -1,12 +1,12 @@
 ---
 title: "TURTLE Robotics Fidget Spinners"
-excerpt: "TURTLE Robotics-branded fidget spinners.<br/><span class='glow-stack' style='display:inline-block; position:relative; line-height:0;'><img class='glow no-click' src='/images/side-projects/turtle-spinners/spinner-cad-glow.png' alt='' style='position:absolute; left:-2.311%; top:-2.55%; width:104.621%; height:105.099%; max-width:none; opacity:0; transition:opacity 0.5s; pointer-events:none;'><img class='glow-target' src='/images/side-projects/turtle-spinners/spinner-cad.png' alt='CAD render of the TURTLE fidget spinner' width='400' style='position:relative;'></span>"
+excerpt: "TURTLE Robotics-branded fidget spinners.<br/><span class='glow-stack' style='display:inline-block; position:relative; line-height:0;'><img class='glow no-click' src='/images/sideProjectImages/turtleFidgetSpinners/spinnerCad/spinnerCadGlow.png' alt='' style='position:absolute; left:-2.311%; top:-2.55%; width:104.621%; height:105.099%; max-width:none; opacity:0; transition:opacity 0.5s; pointer-events:none;'><img class='glow-target' src='/images/sideProjectImages/turtleFidgetSpinners/spinnerCad/spinnerCad.png' alt='CAD render of the TURTLE fidget spinner' width='400' style='position:relative;'></span>"
 collection: side_projects
 date: 2026-10-15 # sets the order on the Side Projects page (newest first)
 timeline: "October 2026"
 ---
 
-<img src="/images/side-projects/turtle-spinners/spinner-cad.png" alt="CAD render of the TURTLE fidget spinner" style="display:block; width:100%; max-width:560px; margin:0 auto;">
+<img src="/images/sideProjectImages/turtleFidgetSpinners/spinnerCad/spinnerCad.png" alt="CAD render of the TURTLE fidget spinner" style="display:block; width:100%; max-width:560px; margin:0 auto;">
 
 **Role:** Team Lead · TURTLE Robotics  
 **Tools:** SolidWorks, SolidWorks Mass Properties, 3D printing
@@ -22,11 +22,11 @@ timeline: "October 2026"
 
 ## Top View
 
-![Top of three fidget spinner prototypes, showing the yellow gear design](/images/side-projects/turtle-spinners/spinners-top.jpg)
+![Top of three fidget spinner prototypes, showing the yellow gear design](/images/sideProjectImages/turtleFidgetSpinners/spinnersTop.jpg)
 
 ## Bottom View
 
-![Bottom of three fidget spinner prototypes](/images/side-projects/turtle-spinners/spinners-bottom.jpg)
+![Bottom of three fidget spinner prototypes](/images/sideProjectImages/turtleFidgetSpinners/spinnersBottom.jpg)
 <p align="center"><em>The Turtle Spinners took multiple iterations to complete</em></p>
 
 - I created the **first iteration** using an existing SVG of the TURTLE Robotics logo; however, it was large and slightly cumbersome to spin in hand
@@ -38,10 +38,10 @@ timeline: "October 2026"
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:1em;">
   <div style="flex:0.5625 1 0; min-width:0;">
-    <img src="/images/side-projects/turtle-spinners/spinner-spinning.gif" alt="A finished fidget spinner spinning on a table" style="display:block; width:100%; height:auto;">
+    <img src="/images/sideProjectImages/turtleFidgetSpinners/spinnerSpinning.gif" alt="A finished fidget spinner spinning on a table" style="display:block; width:100%; height:auto;">
   </div>
   <div style="flex:1.3333 1 0; min-width:0;">
-    <img src="/images/side-projects/turtle-spinners/spinners-bucket.jpg" alt="A bucket of finished, numbered fidget spinners with a &quot;Take one!&quot; sign" style="display:block; width:100%; height:auto;">
+    <img src="/images/sideProjectImages/turtleFidgetSpinners/spinnersBucket.jpg" alt="A bucket of finished, numbered fidget spinners with a &quot;Take one!&quot; sign" style="display:block; width:100%; height:auto;">
   </div>
 </div>
 

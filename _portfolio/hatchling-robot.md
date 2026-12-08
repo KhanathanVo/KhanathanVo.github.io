@@ -1,12 +1,12 @@
 ---
 title: "Hatchling Development Program: Cube-Stacking Robot"
-excerpt: "Team Lead for a cube-stacking robot with mecanum drive and a four-bar lift. Won 1st place out of 20 teams and set the program's stack height record of 6 cubes (15\").<br/><span class='glow-stack' style='display:inline-block; position:relative; line-height:0;'><img class='glow no-click' src='/images/hatchling/hatchling-robot-cad-glow.png' alt='' style='position:absolute; left:-1.812%; top:-2.494%; width:103.624%; height:104.989%; max-width:none; opacity:0; transition:opacity 0.5s; pointer-events:none;'><img class='glow-target' src='/images/hatchling/hatchling-robot-cad.png' alt='CAD render of the Hatchling cube-stacking robot' width='500' style='position:relative;'></span>"
+excerpt: "Team Lead for a cube-stacking robot with mecanum drive and a four-bar lift. Won 1st place out of 20 teams and set the program's stack height record of 6 cubes (15\").<br/><span class='glow-stack' style='display:inline-block; position:relative; line-height:0;'><img class='glow no-click' src='/images/portfolioImages/hatchlingRobot/cadRender/cadRenderGlow.png' alt='' style='position:absolute; left:-1.812%; top:-2.494%; width:103.624%; height:104.989%; max-width:none; opacity:0; transition:opacity 0.5s; pointer-events:none;'><img class='glow-target' src='/images/portfolioImages/hatchlingRobot/cadRender/cadRender.png' alt='CAD render of the Hatchling cube-stacking robot' width='500' style='position:relative;'></span>"
 collection: portfolio
 date: 2025-08-01 # sets the order on the Portfolio page (newest first)
 timeline: "August 2025 – December 2025"
 ---
 
-![CAD render of the Hatchling cube-stacking robot](/images/hatchling/hatchling-robot-cad.png)
+![CAD render of the Hatchling cube-stacking robot](/images/portfolioImages/hatchlingRobot/cadRender/cadRender.png)
 
 **Role:** Team Lead · TURTLE Hatchling Development Program  
 **Tools:** SolidWorks CAD, 3D printing, laser cutting, ESP32
@@ -15,7 +15,7 @@ timeline: "August 2025 – December 2025"
 
 The Hatchling Development Program is TURTLE's 10-week program that teaches new members core robotics and mechanical engineering skills. I led a team of 3 to design and build a robot that picks up foam cubes and stacks them as high as possible. This was my first SolidWorks design project and my opening entry into TURTLE Robotics.
 
-<img src="/images/hatchling/hatchling-stacking.gif" alt="The robot picking up foam cubes and stacking them into a tower during testing" style="display:block; width:100%; max-width:560px; margin:0 auto;">
+<img src="/images/portfolioImages/hatchlingRobot/stacking.gif" alt="The robot picking up foam cubes and stacking them into a tower during testing" style="display:block; width:100%; max-width:560px; margin:0 auto;">
 <p align="center"><em>The robot stacking cubes in test conditions, up to a max height of 8 cubes</em></p>
 
 ## Design
@@ -27,7 +27,7 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 
 ## Four-Bar Lift and Gear Reduction
 
-![CAD render of the four-bar lift with its TT motor and 25:1 gear reduction](/images/hatchling/four-bar-lift-cad.png)
+![CAD render of the four-bar lift with its TT motor and 25:1 gear reduction](/images/portfolioImages/hatchlingRobot/fourBarLiftCad.png)
 
 - The arm is a **four-bar parallel linkage** that uses 2 parallel links to connect the tower to the end of the arm, so the end effector stays level through the whole range of motion and the cube doesn't tip as it's lifted
 - A small TT motor drives the arm through a **25:1 gear reduction**
@@ -38,11 +38,11 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 
 <div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:flex-start; gap:1.5em; margin-bottom:1.5em;">
   <div style="flex:0 1 auto; text-align:center;">
-    <img src="/images/hatchling/mecanum-wheel-cad.png" alt="CAD render of the mecanum wheel" style="display:block; height:260px; width:auto; max-width:100%; object-fit:contain; margin:0 auto;">
+    <img src="/images/portfolioImages/hatchlingRobot/mecanumWheelCad.png" alt="CAD render of the mecanum wheel" style="display:block; height:260px; width:auto; max-width:100%; object-fit:contain; margin:0 auto;">
     <em style="font-size:0.85em;">Mecanum wheel CAD Screenshot</em>
   </div>
   <div style="flex:0 1 auto; text-align:center;">
-    <img src="/images/hatchling/mecanum-wheel-prototype.jpg" alt="3D-printed mecanum wheel prototype" style="display:block; height:260px; width:auto; max-width:100%; object-fit:contain; margin:0 auto;">
+    <img src="/images/portfolioImages/hatchlingRobot/mecanumWheelPrototype.jpg" alt="3D-printed mecanum wheel prototype" style="display:block; height:260px; width:auto; max-width:100%; object-fit:contain; margin:0 auto;">
     <em style="font-size:0.85em;">3D-printed prototype</em>
   </div>
 </div>
@@ -52,8 +52,8 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 - 8 3D-printed rollers are affixed around the circumference of the wheels to vector thrust. They have a PLA-printed core and a TPU outer shell. They were originally printed in two separate pieces, then assembled by hand. However, due to equipment improvements, the rollers are now printed together as a composite TPU/PLA structure using an IDEX 3D printer
 
 <video controls autoplay muted loop playsinline style="display:block; max-width:360px; width:100%; margin:0 auto;">
-  <source src="/images/hatchling/hatchling-strafing.mp4" type="video/mp4">
-  Your browser does not support embedded video. <a href="/images/hatchling/hatchling-strafing.mp4">Download the video</a>.
+  <source src="/images/portfolioImages/hatchlingRobot/strafing.mp4" type="video/mp4">
+  Your browser does not support embedded video. <a href="/images/portfolioImages/hatchlingRobot/strafing.mp4">Download the video</a>.
 </video>
 <p align="center"><em>The robot strafing sideways on its mecanum drivetrain</em></p>
 
@@ -61,7 +61,7 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 
 <div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:flex-start; gap:1.5em; margin-bottom:1.5em;">
   <div style="flex:0 1 auto; text-align:center;">
-    <img src="/images/hatchling/hatchling-electronics.jpg" alt="Back of the robot showing the ESP32 on a breadboard, L298N motor drivers and TT motors" style="display:block; height:420px; width:auto; max-width:100%; object-fit:contain; margin:0 auto;">
+    <img src="/images/portfolioImages/hatchlingRobot/electronics.jpg" alt="Back of the robot showing the ESP32 on a breadboard, L298N motor drivers and TT motors" style="display:block; height:420px; width:auto; max-width:100%; object-fit:contain; margin:0 auto;">
     <em style="font-size:0.85em;">Electronics mounted on the robot</em>
   </div>
 </div>
@@ -73,7 +73,7 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 - An **MG90 micro servo** acts as the end effector
 - An **ultrasonic sensor** acts as a rearview camera on the robot that detects when cubes are nearby (this was made in order to receive bonus points during the tournament), and an **LED** is controlled by its readings
 
-[![Wiring diagram of the Hatchling robot](/images/hatchling/hatchling-wiring-diagram.svg)](/images/hatchling/hatchling-wiring-diagram.svg)
+[![Wiring diagram of the Hatchling robot](/images/portfolioImages/hatchlingRobot/wiringDiagram.svg)](/images/portfolioImages/hatchlingRobot/wiringDiagram.svg)
 <p align="center"><em>Wiring diagram (click to enlarge)</em></p>
 
 **Software**
@@ -90,11 +90,11 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
 
 <div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:flex-start; gap:1.5em;">
   <div style="flex:1 1 280px; text-align:center;">
-    <img src="/images/hatchling/hatchling-win.jpg" alt="Our team with the robot and the winner's trophy after the Hatchling competition" style="display:block; width:100%; height:auto; margin:0 auto;">
+    <img src="/images/portfolioImages/hatchlingRobot/tournamentWin.jpg" alt="Our team with the robot and the winner's trophy after the Hatchling competition" style="display:block; width:100%; height:auto; margin:0 auto;">
     <em style="font-size:0.85em;">Our team after winning 1st place in the Hatchling competition</em>
   </div>
   <div style="flex:1 1 280px; text-align:center;">
-    <img src="/images/hatchling/hatchling-stack-record.jpg" alt="Our team kneeling behind the record 6-cube stack, with the robot on the field" style="display:block; width:100%; height:auto; margin:0 auto;">
+    <img src="/images/portfolioImages/hatchlingRobot/stackRecord.jpg" alt="Our team kneeling behind the record 6-cube stack, with the robot on the field" style="display:block; width:100%; height:auto; margin:0 auto;">
     <em style="font-size:0.85em;">Setting the program stack height record of 6 cubes (15")</em>
   </div>
 </div>

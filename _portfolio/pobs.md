@@ -1,12 +1,12 @@
 ---
 title: "Positive Operative Buoyancy Submersible (POBS)"
-excerpt: "Design Lead for a 3D-printed autonomous underwater vehicle with 5-DOF thruster control, a 10 m-rated pressure vessel, and CFD-optimized chassis.<br/><span class='glow-stack' style='display:inline-block; position:relative; line-height:0;'><img class='glow no-click' src='/images/pobs/pobs-cad-render-glow.png' alt='' style='position:absolute; left:-1.871%; top:-3.726%; width:103.743%; height:107.452%; max-width:none; opacity:0; transition:opacity 0.5s; pointer-events:none;'><img class='glow-target' src='/images/pobs/pobs-cad-render.png' alt='CAD render of the POBS submersible' width='500' style='position:relative;'></span>"
+excerpt: "Design Lead for a 3D-printed autonomous underwater vehicle with 5-DOF thruster control, a 10 m-rated pressure vessel, and CFD-optimized chassis.<br/><span class='glow-stack' style='display:inline-block; position:relative; line-height:0;'><img class='glow no-click' src='/images/portfolioImages/pobs/cadRender/cadRenderGlow.png' alt='' style='position:absolute; left:-1.871%; top:-3.726%; width:103.743%; height:107.452%; max-width:none; opacity:0; transition:opacity 0.5s; pointer-events:none;'><img class='glow-target' src='/images/portfolioImages/pobs/cadRender/cadRender.png' alt='CAD render of the POBS submersible' width='500' style='position:relative;'></span>"
 collection: portfolio
 date: 2026-09-01 # sets the order on the Portfolio page (newest first)
 timeline: "September 2026 – Present"
 ---
 
-![CAD render of the POBS submersible](/images/pobs/pobs-cad-render.png)
+![CAD render of the POBS submersible](/images/portfolioImages/pobs/cadRender/cadRender.png)
 
 **Role:** Design Lead · Texas A&M University Robotics Team & Leadership Experience (TURTLE)  
 **Tools:** SolidWorks CAD, ANSYS Fluent, 3D printing, Machining
@@ -23,11 +23,11 @@ Currently, the project is in its early design phases; electronics, design, and m
 
 <div style="display:flex; gap:15px; align-items:flex-start;">
   <div style="flex:1.3003 1 0; min-width:0; text-align:center;">
-    <img src="/images/pobs/pobs-concept-drawing.png" alt="Original POBS conceptual design drawing with dimensioned views of the hull" style="display:block; width:100%; height:auto;">
+    <img src="/images/portfolioImages/pobs/conceptDrawing.png" alt="Original POBS conceptual design drawing with dimensioned views of the hull" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Original concept drawing by an earlier POBS team member</em>
   </div>
   <div style="flex:1.7817 1 0; min-width:0; text-align:center;">
-    <img src="/images/pobs/pobs-chassis.gif" alt="Animation of the current POBS CAD assembly rotating" style="display:block; width:100%; height:auto;">
+    <img src="/images/portfolioImages/pobs/chassisAssembly.gif" alt="Animation of the current POBS CAD assembly rotating" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Current POBS assembly</em>
   </div>
 </div>
@@ -45,7 +45,7 @@ Currently, the project is in its early design phases; electronics, design, and m
 
 ## 3D-Printed Shell: Section View
 
-![Section view of one of the POBS chassis wings, showing the internal rib structure](/images/pobs/pobs-wing-section.png)
+![Section view of one of the POBS chassis wings, showing the internal rib structure](/images/portfolioImages/pobs/wingSection.png)
 
 Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thick) stiffened by an internal grid of ribs**:
 
@@ -62,7 +62,7 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
   
 ## External Interface
 
-![CAD render of the POBS pressure vessel end cap](/images/pobs/pobs-endcap.png)
+![CAD render of the POBS pressure vessel end cap](/images/portfolioImages/pobs/endCap.png)
 
 - The end cap will be **machined from an aluminum pipe** and filled with an **aluminum round that is sealed using flexible marine epoxy**
 - It seals against the pressure vessel using a **double radial O-ring seal**
@@ -71,7 +71,7 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
 
 ## Modular Internals
 
-![Animation of the modular internal tray sliding out of the POBS chassis](/images/pobs/POBSInternalsGif5.gif)
+![Animation of the modular internal tray sliding out of the POBS chassis](/images/portfolioImages/pobs/internalTray.gif)
 
 - The electronics and internal hardware sit on a **modular tray that slides out** of the central bay as one unit.
 - Instead of disassembling the hull to reach a component, the whole internal skeleton can be pulled out, worked on, and slid back in. This makes iteration much faster while electrical and software teams manage the layout.
@@ -87,5 +87,5 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
 
 Team poster summarizing the mechanical, electrical, and software work on POBS.
 
-[![POBS project poster](/images/pobs/pobs-poster.jpg)](/images/pobs/pobs-poster.jpg)
+[![POBS project poster](/images/portfolioImages/pobs/projectPoster.jpg)](/images/portfolioImages/pobs/projectPoster.jpg)
 <p align="center"><em>Project poster (click to enlarge)</em></p>
