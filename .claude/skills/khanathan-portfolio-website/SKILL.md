@@ -68,6 +68,7 @@ and usually ends with "merge". Explain results in plain language, without jargon
 | Equations (MathJax) | `_includes/footer/mathjax.html` |
 | Libraries + favicons in `<head>` | `_includes/head/libraries-and-site-icons.html` |
 | Image rules | `images/README.md` (read it before adding images) |
+| Colours (theme "default") | `_sass/theme/_default_light.scss` (`--global-bg-color` / `--global-footer-bg-color`) and `_sass/theme/_default_dark.scss` (`$background`); see "Colours" below |
 
 Page names (and so URLs) are lowercase-with-hyphens; links to list pages are `/side-projects/` and
 `/archived-projects/` (hyphens, not underscores).
@@ -135,6 +136,17 @@ Add or move `**` only; never change the words around it.
   exactly there, and move sections when Khanh renames or reorders them.
 - New list pages: the page in `_pages/` loops over the collection `reversed`; when a collection
   is empty it shows "Coming soon."
+
+## Colours
+
+Khanh picked the background colours as a pair: the same blue, light and dark.
+
+- **Dark mode:** `#283d45`, a greyish blue (page, top menu and footer).
+- **Light mode:** `#94e0ff`, the same colour with all the black removed (page, top menu and footer).
+- Light-mode links are deep blue `#0b5d80` (also for visited links): the template's light blue
+  link (`#52adc8`) had a contrast of only 1.8 : 1 on `#94e0ff` and was nearly invisible.
+- When a background changes, check that text and links stay readable (aim for a contrast of at
+  least 4.5 : 1) and screenshot both modes (set `data-theme` on `<html>` in Playwright).
 
 ## Images
 
