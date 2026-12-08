@@ -84,7 +84,15 @@ and usually ends with "merge". Explain results in plain language, without jargon
 | Heading font | Space Grotesk, self-hosted in `assets/fonts/spaceGrotesk/` (`_sass/layout/_base.scss`) |
 | Colours (theme "default") | `_sass/theme/_default_light.scss` (`--global-bg-color` / `--global-footer-bg-color`) and `_sass/theme/_default_dark.scss` (`$background`); see "Colours" below |
 
-Page names (and so URLs) are lowercase-with-hyphens; links to list pages are `/side-projects/` and
+**Words Khanh uses:**
+- **Project selection area** (also "project selection pages" or "project selection tabs"): the three pages that list projects - Portfolio (`/portfolio/`),
+  Side Projects (`/side-projects/`) and Archived Projects (`/archived-projects/`), made by
+  `_pages/portfolio.html`, `_pages/side-projects.html` and `_pages/archived-projects.html`, which loop over a collection. Each project there shows its
+  title, timeline, excerpt line and main image (the "excerpt").
+- **Project page**: one project's own page (`_portfolio/pobs.md` → `/portfolio/pobs/`), what you
+  get after clicking a project in the project selection area.
+
+Page names (and so URLs) are lowercase-with-hyphens; links to the project selection area are `/side-projects/` and
 `/archived-projects/` (hyphens, not underscores).
 
 ## Project page format
@@ -151,7 +159,7 @@ Add or move `**` only; never change the words around it.
   Number captions in a parts grid ("1. Knee Cover"). Say "(click to enlarge)" for lightbox images.
 - When Khanh says where things go ("after the 4th bullet", "underneath overview", "last"), place them
   exactly there, and move sections when Khanh renames or reorders them.
-- New list pages: the page in `_pages/` loops over the collection `reversed`; when a collection
+- New project selection pages: the page in `_pages/` loops over the collection `reversed`; when a collection
   is empty it shows "Coming soon."
 
 ## Colours
@@ -253,16 +261,16 @@ folder. The module docstring has a worked example.
    `<img>`; a bare SVG page can time out) and look for overlapping labels, wires running through
    boxes, and missing dots. Then show it on the page and screenshot that.
 
-## Interactions (list pages)
+## Interactions (project selection area)
 
 `_includes/footer/project-image-interactions.html` does three things; keep them working when you
 touch images or excerpts:
 
-1. **Click to open:** on the Portfolio / Side Projects / Archived Projects lists, clicking a
+1. **Click to open:** in the project selection area, clicking a
    project's excerpt image opens the project - only on visible (non-transparent) pixels; the
    cursor becomes a pointer there. Images with class `no-click` are ignored.
-2. **Hover glow:** every CAD main image on the list pages has an outline glow that fades in over
-   0.5 s while the mouse is on the model and out over 1 s. Only on the list pages, not inside the
+2. **Hover glow:** every CAD main image in the project selection area has an outline glow that fades in over
+   0.5 s while the mouse is on the model and out over 1 s. Only in the project selection area, not on the
    project. To add one to a new CAD main image:
    `python3 .claude/skills/khanathan-portfolio-website/scripts/make_glow.py images/…/<name>/<name>.png --width 500 --alt "…"`
    (run from the repo root; `--height 150` for small inline images) and paste the printed
@@ -285,7 +293,7 @@ Lessons that cost a broken deploy:
 - Production build has no errors, and every `/images/…` path in the built site exists.
 - Screenshot each page you changed; check placement, sizes and captions against the request.
 - If you touched excerpts or the interactions script: test clicks, glows, and (for Gaming
-  History) the stats card in Playwright on the list page and the project page.
+  History) the stats card in Playwright in the project selection area and on the project page.
 - After a merge, the site's deploy run for the new master commit should finish with success.
   The workflow is called **"Deploy Academic Pages template site to Pages"** (`.github/workflows/jekyll.yml`),
   not just "Deploy" - match it by its file name and the commit, or a wait loop never ends:

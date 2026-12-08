@@ -21,7 +21,7 @@ All site images live here, sorted by where they are used.
 
 ## Hover-glow images
 
-A project's main image that glows on the Portfolio / Side Projects lists sits in its own folder, named after the image, together with its glow:
+A project's main image that glows in the project selection area (the Portfolio / Side Projects / Archived Projects pages) sits in its own folder, named after the image, together with its glow:
 
 ```
 portfolioImages/pobs/cadRender/cadRender.png      <- the main image
