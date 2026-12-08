@@ -1,6 +1,6 @@
 ---
 title: "Positive Operative Buoyancy Submersible (POBS)"
-excerpt: "Design Lead for a 3D-printed autonomous underwater vehicle with 5-DOF thruster control, a 10 m-rated pressure vessel, and CFD-optimized chassis.<br/><img src='/images/pobs/pobs-cad-render.png' alt='CAD render of the POBS submersible' width='500'>"
+excerpt: "Design Lead for a 3D-printed autonomous underwater vehicle with 5-DOF thruster control, a 10 m-rated pressure vessel, and CFD-optimized chassis.<br/><span class='glow-stack' style='display:inline-block; position:relative; line-height:0;'><img class='glow no-click' src='/images/pobs/pobs-cad-render-glow.png' alt='' style='position:absolute; left:-1.871%; top:-3.726%; width:103.743%; height:107.452%; max-width:none; opacity:0; transition:opacity 0.5s; pointer-events:none;'><img class='glow-target' src='/images/pobs/pobs-cad-render.png' alt='CAD render of the POBS submersible' width='500' style='position:relative;'></span>"
 collection: portfolio
 date: 2026-09-01 # sets the order on the Portfolio page (newest first)
 timeline: "September 2026 – Present"

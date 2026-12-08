@@ -1,6 +1,6 @@
 ---
 title: "Foam Cube Cutting Jig"
-excerpt: "A jig for cutting foam cubes.<br/><img src='/images/side-projects/foam-cube-jig/foam-cube-jig-cad.png' alt='CAD render of the foam cube cutting jig' width='400'>"
+excerpt: "A jig for cutting foam cubes.<br/><span class='glow-stack' style='display:inline-block; position:relative; line-height:0;'><img class='glow no-click' src='/images/side-projects/foam-cube-jig/foam-cube-jig-cad-glow.png' alt='' style='position:absolute; left:-2.29%; top:-4.706%; width:104.58%; height:109.412%; max-width:none; opacity:0; transition:opacity 0.5s; pointer-events:none;'><img class='glow-target' src='/images/side-projects/foam-cube-jig/foam-cube-jig-cad.png' alt='CAD render of the foam cube cutting jig' width='400' style='position:relative;'></span>"
 collection: side_projects
 date: 2026-11-01 # sets the order on the Side Projects page (newest first)
 timeline: "November 2026"

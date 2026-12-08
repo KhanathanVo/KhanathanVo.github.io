@@ -1,6 +1,6 @@
 ---
 title: "TURTLE Robotics Fidget Spinners"
-excerpt: "TURTLE Robotics-branded fidget spinners.<br/><img src='/images/side-projects/turtle-spinners/spinner-cad.png' alt='CAD render of the TURTLE fidget spinner' width='400'>"
+excerpt: "TURTLE Robotics-branded fidget spinners.<br/><span class='glow-stack' style='display:inline-block; position:relative; line-height:0;'><img class='glow no-click' src='/images/side-projects/turtle-spinners/spinner-cad-glow.png' alt='' style='position:absolute; left:-2.311%; top:-2.55%; width:104.621%; height:105.099%; max-width:none; opacity:0; transition:opacity 0.5s; pointer-events:none;'><img class='glow-target' src='/images/side-projects/turtle-spinners/spinner-cad.png' alt='CAD render of the TURTLE fidget spinner' width='400' style='position:relative;'></span>"
 collection: side_projects
 date: 2026-10-15 # sets the order on the Side Projects page (newest first)
 timeline: "October 2026"
