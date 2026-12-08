@@ -77,7 +77,7 @@ timeline: "January 2026 – Present"
 <p align="center"><em>Assembled hybrid gear/sprocket reduction system</em></p>
 
 - The middle chassis utilizes a **24.3:1 reduction ratio** that uses a combination of a 4.25:1 gear ratio and a 5.7:1 sprocket reduction ratio
-- It needs lots of torque to be able to lift the long **40 cm arm** that will need to carry up to **3kg** on its end
+- It needs lots of torque to be able to lift the long **40 cm arm** that will need to carry up to **3 kg** on its end
 
 <div style="display:flex; gap:15px; align-items:flex-start; max-width:600px; margin:0 auto;">
   <div style="flex:1.1516 1 0; min-width:0; text-align:center;">
