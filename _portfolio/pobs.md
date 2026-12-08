@@ -58,7 +58,7 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
 
 - The electronics and internal hardware sit on a **modular tray that slides out** of the central bay as one unit.
 - Instead of disassembling the hull to reach a component, the whole internal skeleton can be pulled out, worked on, and slid back in. This makes iteration much faster while electrical and software teams manage the layout.
-- A line of 3d-printed polycarbonate rings is placed along the interior walls of the tube to split the tube into smaller 10 cm sections, increasing the max stress that the pressure vessel can handle
+- A line of 3d-printed polycarbonate rings (green) is placed along the interior walls of the tube to split the tube into smaller 10 cm sections, increasing the max stress that the pressure vessel can handle. The current supported tube was calculated to have a **Factor of Safety of 9.08**
 
 ## Future Plans
 
