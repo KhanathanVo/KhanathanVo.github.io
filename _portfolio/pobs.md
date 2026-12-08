@@ -32,8 +32,9 @@ Currently, the project is in its early design phases; electronics, design, and m
   </div>
 </div>
 
-- Placeholder: add notes about the original concept here.
-- Placeholder: add notes about how the design has changed here.
+- The original concept art was inspired by a stingray; I inherited this when I joined POBS and was given the option to take the mechanical team and use them to create whatever aesthetic vision I had in my head
+- The pinched midsection adds some pressure drag to the vehicle due to the increased surface area. The widening angle is shallow, and the total surface area is not increased by a large amount, so I decided to keep it due to its aesthetic value.
+- Later wind tunnel testing and CFD simulation will be used to determine if the increase in drag is worth the aesthetic value  
 
 ## Chassis and Thruster Layout
 
