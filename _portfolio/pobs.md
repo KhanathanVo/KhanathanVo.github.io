@@ -19,6 +19,22 @@ The vehicle is designed to be **positively buoyant**: when its position estimate
 
 Currently, the project is in its early design phases; electronics, design, and manufacturing are still going through review
 
+## Concept Art
+
+<div style="display:flex; gap:15px; align-items:flex-start;">
+  <div style="flex:1.3003 1 0; min-width:0; text-align:center;">
+    <img src="/images/pobs/pobs-concept-drawing.png" alt="Original POBS conceptual design drawing with dimensioned views of the hull" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Original concept drawing by an earlier POBS team member</em>
+  </div>
+  <div style="flex:1.7817 1 0; min-width:0; text-align:center;">
+    <img src="/images/pobs/pobs-current-assembly.jpg" alt="Current POBS CAD assembly" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Current POBS assembly</em>
+  </div>
+</div>
+
+- Placeholder: add notes about the original concept here.
+- Placeholder: add notes about how the design has changed here.
+
 ## Chassis and Thruster Layout
 
 - 3D-printed AUV chassis that mounts **6 Blue Robotics T200 thrusters**: 4 vertical and 2 horizontal
