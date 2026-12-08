@@ -1,12 +1,12 @@
 ---
 title: "HERC Lab Open-Source Leg"
-excerpt: "Undergraduate Researcher developing a transfemoral prosthetic leg, focusing on sensor integration and an impedance controller for the robotic knee.<br/><img src='/images/herc/open-source-leg.jpg' alt='The HERC open-source prosthetic leg mounted on a bench test stand' style='height:300px; width:auto; display:inline-block'>"
+excerpt: "Undergraduate Researcher developing a transfemoral prosthetic leg, focusing on sensor integration and an impedance controller for the robotic knee.<br/><img src='/images/portfolioImages/hercOpenSourceLeg/openSourceLeg.jpg' alt='The HERC open-source prosthetic leg mounted on a bench test stand' style='height:300px; width:auto; display:inline-block'>"
 collection: portfolio
 date: 2026-05-01 # sets the order on the Portfolio page (newest first)
 timeline: "May 2026 – December 2026"
 ---
 
-<img src="/images/herc/open-source-leg.jpg" alt="The HERC open-source prosthetic leg mounted on a bench test stand" style="display:block; width:100%; max-width:480px; margin:0 auto;">
+<img src="/images/portfolioImages/hercOpenSourceLeg/openSourceLeg.jpg" alt="The HERC open-source prosthetic leg mounted on a bench test stand" style="display:block; width:100%; max-width:480px; margin:0 auto;">
 
 **Role:** Undergraduate Researcher · Human-Empowering Robotics & Control (HERC) Lab  
 **Tools:** Onshape CAD, MATLAB, CAN bus, IMUs and force-sensitive resistors (FSRs), Plot Juggler, Geometric Design & Tolerance (GD&T)
@@ -18,33 +18,33 @@ timeline: "May 2026 – December 2026"
 - Designed hardware test stands and experimental fixtures for controller validation and bench testing
 - Collected attitude and force data from a human leg over a 10-minute walking period using IMUs and FSRs, processed it in MATLAB, and streamed it live over UDP to Plot Juggler for real-time monitoring
 
-<video src="/images/herc/leg-test.mp4" poster="/images/herc/leg-test-poster.jpg" controls autoplay loop muted playsinline aria-label="The HOSL mounted on a bench test stand, swinging its knee and ankle under actuator control" style="display:block; width:100%; max-width:360px; margin:0 auto;"></video>
+<video src="/images/portfolioImages/hercOpenSourceLeg/legTest.mp4" poster="/images/portfolioImages/hercOpenSourceLeg/legTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="The HOSL mounted on a bench test stand, swinging its knee and ankle under actuator control" style="display:block; width:100%; max-width:360px; margin:0 auto;"></video>
 <p align="center"><em>Actuator test of the HOSL</em></p>
 
 ## Electronics Mounting/Covers
 
 <div style="display:flex; gap:15px; margin-bottom:15px;">
   <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/herc/ankle-electronics-cover.png" alt="CAD model of the ankle electronics cover" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
+    <img src="/images/portfolioImages/hercOpenSourceLeg/ankleElectronicsCover.png" alt="CAD model of the ankle electronics cover" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
     <em style="font-size:0.85em;">1. Ankle Electronics Cover</em>
   </div>
   <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/herc/knee-cover.png" alt="CAD model of the knee cover" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
+    <img src="/images/portfolioImages/hercOpenSourceLeg/kneeCover.png" alt="CAD model of the knee cover" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
     <em style="font-size:0.85em;">2. Knee Cover</em>
   </div>
   <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/herc/ankle-encoder-mount.png" alt="CAD model of the ankle encoder mount" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
+    <img src="/images/portfolioImages/hercOpenSourceLeg/ankleEncoderMount.png" alt="CAD model of the ankle encoder mount" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
     <em style="font-size:0.85em;">3. Ankle Encoder Mount</em>
   </div>
 </div>
 
 <div style="display:flex; gap:15px; margin-bottom:15px;">
   <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/herc/knee-encoder-mount.png" alt="CAD model of the knee encoder mount" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
+    <img src="/images/portfolioImages/hercOpenSourceLeg/kneeEncoderMount.png" alt="CAD model of the knee encoder mount" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
     <em style="font-size:0.85em;">4. Knee Encoder Mount</em>
   </div>
   <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/herc/magnet-holder.png" alt="CAD model of the magnet holder" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
+    <img src="/images/portfolioImages/hercOpenSourceLeg/magnetHolder.png" alt="CAD model of the magnet holder" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
     <em style="font-size:0.85em;">5. Magnet Holder</em>
   </div>
   <div style="flex:1 1 0; min-width:0;"></div>
@@ -56,7 +56,7 @@ timeline: "May 2026 – December 2026"
 
 ## Impedance Controller
 
-<video src="/images/herc/impedance-controller.mp4" poster="/images/herc/impedance-controller-poster.jpg" controls autoplay loop muted playsinline aria-label="The AK80-9 actuator with a 3D-printed arm being pushed by hand and springing back to its setpoint" style="display:block; width:100%; max-width:360px; margin:0 auto;"></video>
+<video src="/images/portfolioImages/hercOpenSourceLeg/impedanceController.mp4" poster="/images/portfolioImages/hercOpenSourceLeg/impedanceControllerThumbnail.jpg" controls autoplay loop muted playsinline aria-label="The AK80-9 actuator with a 3D-printed arm being pushed by hand and springing back to its setpoint" style="display:block; width:100%; max-width:360px; margin:0 auto;"></video>
 <p align="center"><em>Impedance controller test on the AK80-9 actuator</em></p>
 
 - This semester I started work on developing an impedance controller for the AK80-9 Actuators used on the HOSL
@@ -64,7 +64,7 @@ timeline: "May 2026 – December 2026"
 - I worked in a team of 2 to design a test fixture for the controller
 - The Raspberry PI 5 is connected to and controls the actuator using a USB-to-CAN adapter
 
-[![Wiring diagram: a laptop powers a Raspberry Pi 5 over USB-C, the Pi connects over USB to a USB-to-CAN adapter, which drives the AK80-9 actuator over CAN H and CAN L with a 120 ohm termination resistor at each end of the bus; a Kobalt 24 V battery powers the actuator](/images/herc/wiring-diagram.svg)](/images/herc/wiring-diagram.svg)
+[![Wiring diagram: a laptop powers a Raspberry Pi 5 over USB-C, the Pi connects over USB to a USB-to-CAN adapter, which drives the AK80-9 actuator over CAN H and CAN L with a 120 ohm termination resistor at each end of the bus; a Kobalt 24 V battery powers the actuator](/images/portfolioImages/hercOpenSourceLeg/wiringDiagram.svg)](/images/portfolioImages/hercOpenSourceLeg/wiringDiagram.svg)
 <p align="center"><em>Wiring diagram (click to enlarge)</em></p>
 
 - The actuator is powered by a 24 V Kobalt battery, while the Raspberry Pi is powered over USB-C from a laptop
@@ -72,7 +72,7 @@ timeline: "May 2026 – December 2026"
 
 ### Mass-Spring-Damper Model
 
-<img src="/images/herc/mass-spring-damper.png" alt="Mass-spring-damper diagram: a mass m on a spring k and damper c, with displacement x" style="display:block; width:100%; max-width:360px; margin:0 auto;">
+<img src="/images/portfolioImages/hercOpenSourceLeg/massSpringDamper.png" alt="Mass-spring-damper diagram: a mass m on a spring k and damper c, with displacement x" style="display:block; width:100%; max-width:360px; margin:0 auto;">
 <p align="center"><em>Mass-spring-damper system</em></p>
 
 - The equation of motion for a mass-spring-damper system, where $$m$$ is the mass, $$c$$ is the damping coefficient, $$k$$ is the spring stiffness, and $$F$$ is the applied force:
