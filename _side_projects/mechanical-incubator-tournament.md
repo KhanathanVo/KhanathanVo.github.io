@@ -105,8 +105,13 @@ timeline: "September 2026 – November 2026"
     <img src="/images/side-projects/incubator-tournament/ansys-safety-factor.png" alt="ANSYS safety factor simulation of a plate with a central hole" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Safety factor of a plate with a hole</em>
   </div>
-  <div style="flex:1.4339 1 0; min-width:0; text-align:center;">
+  <div style="flex:1.4310 1 0; min-width:0; text-align:center;">
     <img src="/images/side-projects/incubator-tournament/ansys-explicit-dynamics.jpg" alt="ANSYS explicit dynamics simulation of a car body hitting a wall" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Explicit dynamics: car crash into a wall</em>
   </div>
 </div>
+
+- Placeholder: add notes about the ANSYS simulations here.
+
+<img src="/images/side-projects/incubator-tournament/ansys-explicit-dynamics-bonus.jpg" alt="A just-for-fun ANSYS explicit dynamics simulation: a round meshed part swinging into a smiling face-shaped part" style="display:block; width:100%; max-width:480px; margin:0 auto;">
+<p align="center"><em>Bonus explicit dynamics simulation, just for fun</em></p>
