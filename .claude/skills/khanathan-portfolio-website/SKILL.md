@@ -85,7 +85,7 @@ and usually ends with "merge". Explain results in plain language, without jargon
 | Colours (theme "default") | `_sass/theme/_default_light.scss` (`--global-bg-color` / `--global-footer-bg-color`) and `_sass/theme/_default_dark.scss` (`$background`); see "Colours" below |
 
 **Words Khanh uses:**
-- **Project selection area**: the three pages that list projects - Portfolio (`/portfolio/`),
+- **Project selection area** (also "project selection pages" or "project selection tabs"): the three pages that list projects - Portfolio (`/portfolio/`),
   Side Projects (`/side-projects/`) and Archived Projects (`/archived-projects/`), made by
   `_pages/portfolio.html`, `_pages/side-projects.html` and `_pages/archived-projects.html`, which loop over a collection. Each project there shows its
   title, timeline, excerpt line and main image (the "excerpt").
