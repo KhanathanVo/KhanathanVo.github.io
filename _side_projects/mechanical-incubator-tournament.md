@@ -84,7 +84,6 @@ timeline: "September 2026 – November 2026"
  - This is smaller than our original projected 10 teams due to some teams merging and multiple competitors dropping out very early in the semester
  - I'm super proud of everyone who completed a combat robot. Members of our incubator started the program with limited CAD proficiency and little to no project experience.
  - By the end, everyone was able to complete a project to add to their resumes, while also having gained the ability to justify engineering decisions using analysis techniques and engineering intuition that we had hoped to develop with our Mechanical Incubator Program.
- - My overall focus in the program as an instructor was contributing to the initial curriculum, where I designed some basic ANSYS simulations and taught an accelerated version of the Mechanical Engineering curriculum materials and manufacturing classes.
  - Outside of my share of slide decks, I personally gave every team advice on their construction and contributed to their growth as engineers (I hope)    
 
 ## ANSYS Simulations
@@ -110,8 +109,8 @@ timeline: "September 2026 – November 2026"
     <em style="font-size:0.85em;">Explicit dynamics: car crash into a wall</em>
   </div>
 </div>
-
-- Placeholder: add notes about the ANSYS simulations here.
+ - My overall focus in the program as an instructor was contributing to the initial curriculum, where I designed some basic ANSYS simulations and taught an accelerated version of the Mechanical Engineering curriculum materials and manufacturing classes.
+ - These were designed with the intention to teach students the basics of model preparation and mesh generation and common pitfalls when working with ANSYS
 
 <img src="/images/side-projects/incubator-tournament/ansys-explicit-dynamics-bonus.gif" alt="A just-for-fun ANSYS explicit dynamics simulation: a round meshed part swinging into a smiling face-shaped part" style="display:block; width:100%; max-width:480px; margin:0 auto;">
-<p align="center"><em>Bonus explicit dynamics simulation, just for fun</em></p>
+<p align="center"><em>Explicit dynamics: Combat robot vertical spinner impacting a miniature polypropylene homunculus</em></p>
