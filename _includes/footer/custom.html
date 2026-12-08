@@ -3,4 +3,29 @@
 <!-- Support for MathJax -->
 <script id="MathJax-script" defer src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-mml-chtml.js"></script>
 
+<!-- Minecraft skin hover glow (Gaming History): fade the glow in while the mouse is over the skin's visible pixels -->
+<script>
+document.querySelectorAll('.mc-stack').forEach(function (stack) {
+  var skin = stack.querySelector('.mc-skin'), glow = stack.querySelector('.mc-glow');
+  if (!skin || !glow) return;
+  var canvas = document.createElement('canvas'), ctx = null;
+  function load() {
+    canvas.width = skin.naturalWidth; canvas.height = skin.naturalHeight;
+    ctx = canvas.getContext('2d', { willReadFrequently: true });
+    ctx.drawImage(skin, 0, 0);
+  }
+  if (skin.complete && skin.naturalWidth) load(); else skin.addEventListener('load', load);
+  function show(on) { glow.style.opacity = on ? '1' : '0'; }
+  stack.addEventListener('mousemove', function (e) {
+    if (!ctx) return;
+    var r = skin.getBoundingClientRect();
+    var x = Math.floor((e.clientX - r.left) / r.width * canvas.width);
+    var y = Math.floor((e.clientY - r.top) / r.height * canvas.height);
+    var inside = x >= 0 && y >= 0 && x < canvas.width && y < canvas.height;
+    show(inside && ctx.getImageData(x, y, 1, 1).data[3] > 10);
+  });
+  stack.addEventListener('mouseleave', function () { show(false); });
+});
+</script>
+
 <!-- end custom footer snippets -->
