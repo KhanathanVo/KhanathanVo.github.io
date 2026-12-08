@@ -36,9 +36,11 @@
     stack.addEventListener('mousemove', function (e) {
       show(onSkin(e.clientX, e.clientY));
       if (stats) {
-        /* top-left corner on the cursor, but stop at the top/bottom edge of the window */
-        var top = Math.max(0, Math.min(e.clientY, window.innerHeight - stats.offsetHeight));
-        stats.style.left = e.clientX + 'px'; stats.style.top = top + 'px';
+        /* like a Minecraft tooltip: 30 px right of the cursor, vertically centred on it,
+           but stopping at the top/bottom edge of the window */
+        var top = e.clientY - stats.offsetHeight / 2;
+        top = Math.max(0, Math.min(top, window.innerHeight - stats.offsetHeight));
+        stats.style.left = (e.clientX + 30) + 'px'; stats.style.top = top + 'px';
       }
     });
     stack.addEventListener('mouseleave', function () { show(false); });
