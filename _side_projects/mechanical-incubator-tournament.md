@@ -86,3 +86,27 @@ timeline: "September 2026 – November 2026"
  - By the end, everyone was able to complete a project to add to their resumes, while also having gained the ability to justify engineering decisions using analysis techniques and engineering intuition that we had hoped to develop with our Mechanical Incubator Program.
  - My overall focus in the program as an instructor was contributing to the initial curriculum, where I designed some basic ANSYS simulations and taught an accelerated version of the Mechanical Engineering curriculum materials and manufacturing classes.
  - Outside of my share of slide decks, I personally gave every team advice on their construction and contributed to their growth as engineers (I hope)    
+
+## ANSYS Simulations
+
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
+  <div style="flex:2.0034 1 0; min-width:0; text-align:center;">
+    <img src="/images/side-projects/incubator-tournament/ansys-static-structural.png" alt="ANSYS static structural simulation showing von Mises stress on an assembly" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Static structural: von Mises stress in an assembly</em>
+  </div>
+  <div style="flex:2.0074 1 0; min-width:0; text-align:center;">
+    <img src="/images/side-projects/incubator-tournament/ansys-fatigue-life.png" alt="ANSYS fatigue life simulation of a plate with a central hole" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Fatigue life of a plate with a hole</em>
+  </div>
+</div>
+
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
+  <div style="flex:1.4957 1 0; min-width:0; text-align:center;">
+    <img src="/images/side-projects/incubator-tournament/ansys-safety-factor.png" alt="ANSYS safety factor simulation of a plate with a central hole" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Safety factor of a plate with a hole</em>
+  </div>
+  <div style="flex:1.4339 1 0; min-width:0; text-align:center;">
+    <img src="/images/side-projects/incubator-tournament/ansys-explicit-dynamics.jpg" alt="ANSYS explicit dynamics simulation of a car body hitting a wall" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Explicit dynamics: car crash into a wall</em>
+  </div>
+</div>
