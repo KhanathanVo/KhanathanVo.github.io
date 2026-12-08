@@ -139,12 +139,13 @@ Add or move `**` only; never change the words around it.
 
 ## Colours
 
-Khanh picked the background colours as a pair: the same blue, light and dark.
+Khanh picked these background colours; keep them unless asked.
 
 - **Dark mode:** `#283d45`, a greyish blue (page, top menu and footer).
-- **Light mode:** `#94e0ff`, the same colour with all the black removed (page, top menu and footer).
+- **Light mode:** `#d4fffc`, a very pale aqua (page, top menu and footer). Khanh tried `#94e0ff`
+  first and found it too blue.
 - Light-mode links are deep blue `#0b5d80` (also for visited links): the template's light blue
-  link (`#52adc8`) had a contrast of only 1.8 : 1 on `#94e0ff` and was nearly invisible.
+  link (`#52adc8`) is too faint on the light backgrounds (2.4 : 1 on `#d4fffc`); `#0b5d80` gives 6.75 : 1.
 - When a background changes, check that text and links stay readable (aim for a contrast of at
   least 4.5 : 1) and screenshot both modes (set `data-theme` on `<html>` in Playwright).
 
