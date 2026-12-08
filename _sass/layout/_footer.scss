@@ -17,14 +17,9 @@
   /* keep footer in normal document flow so custom widgets do not overlap content */
   height: auto;
 
-  /* keep the footer on the bottom of the page */
-  position: fixed;
+  /* sit at the very bottom of the page (seen only after scrolling to the end), no fade-in */
+  position: absolute;
   bottom: 0;
-
-  -webkit-animation: intro 0.3s both;
-          animation: intro 0.3s both;
-  -webkit-animation-delay: 0.45s;
-          animation-delay: 0.45s;
   border-top: 1px solid var(--global-dark-border-color);
 
   footer {

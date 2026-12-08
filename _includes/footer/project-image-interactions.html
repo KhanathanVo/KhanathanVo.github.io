@@ -34,8 +34,12 @@
     if (stats) document.body.appendChild(stats); /* move to <body> so no other page element can cover it */
     function show(on) { glow.style.transition = on ? 'opacity 0.5s' : 'opacity 1s'; glow.style.opacity = on ? '1' : '0'; if (stats) stats.style.display = on ? 'block' : 'none'; }
     stack.addEventListener('mousemove', function (e) {
-      if (stats) { stats.style.left = e.clientX + 'px'; stats.style.top = e.clientY + 'px'; }
       show(onSkin(e.clientX, e.clientY));
+      if (stats) {
+        /* top-left corner on the cursor, but stop at the top/bottom edge of the window */
+        var top = Math.max(0, Math.min(e.clientY, window.innerHeight - stats.offsetHeight));
+        stats.style.left = e.clientX + 'px'; stats.style.top = top + 'px';
+      }
     });
     stack.addEventListener('mouseleave', function () { show(false); });
   });
