@@ -68,6 +68,7 @@ and usually ends with "merge". Explain results in plain language, without jargon
 | Equations (MathJax) | `_includes/footer/mathjax.html` |
 | Libraries + favicons in `<head>` | `_includes/head/libraries-and-site-icons.html` |
 | Image rules | `images/README.md` (read it before adding images) |
+| Colours (theme "default") | `_sass/theme/_default_light.scss`, `_sass/theme/_default_dark.scss` (`$background` sets the page and footer background; dark mode is Khanh's greyish blue `#283d45`) |
 
 Page names (and so URLs) are lowercase-with-hyphens; links to list pages are `/side-projects/` and
 `/archived-projects/` (hyphens, not underscores).
