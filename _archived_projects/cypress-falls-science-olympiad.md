@@ -21,8 +21,8 @@ timeline: "August 2022 – May 2024"
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
-    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourStateRun2024.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourStateRun2024Thumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourStateRun2024.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourStateRun2024Thumbnail.jpg" controls autoplay loop muted playsinline aria-label="Robot Tour run at the 2024 Texas state competition (2nd place)" style="display:block; width:100%; height:auto;"></video>
+    <em style="font-size:0.85em;">Robot Tour run at the 2024 Texas state competition (2nd place)</em>
   </div>
 </div>
 
@@ -31,12 +31,12 @@ timeline: "August 2022 – May 2024"
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.0343 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourVehicleCad/robotTourVehicleCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourVehicleCad/robotTourVehicleCad.png" alt="CAD model of the Robot Tour vehicle" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">CAD model of the Robot Tour vehicle</em>
   </div>
   <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourMecanumTest.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourMecanumTest.jpg" alt="Mecanum drive test build" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Mecanum drive test build</em>
   </div>
 </div>
 
@@ -45,8 +45,8 @@ timeline: "August 2022 – May 2024"
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:320px; margin-left:auto; margin-right:auto;">
   <div style="flex:0.5625 1 0; min-width:0; text-align:center;">
-    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourMagnetometerTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourMagnetometerTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourMagnetometerTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourMagnetometerTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Magnetometer and PID heading test" style="display:block; width:100%; height:auto;"></video>
+    <em style="font-size:0.85em;">Magnetometer and PID heading test</em>
   </div>
 </div>
 
@@ -57,12 +57,12 @@ timeline: "August 2022 – May 2024"
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.8024 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourVehiclePrototypeCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourVehiclePrototypeCad.png" alt="CAD model of the old Robot Tour prototype" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">CAD model of the old Robot Tour prototype</em>
   </div>
   <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourVehiclePrototype.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourVehiclePrototype.jpg" alt="Old Robot Tour prototype during wiring" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Old Robot Tour prototype during wiring</em>
   </div>
 </div>
 
@@ -75,8 +75,8 @@ timeline: "August 2022 – May 2024"
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
-    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerStateRun.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerStateRunThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerStateRun.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerStateRunThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Scrambler run at the 2023 Texas state competition (2nd place)" style="display:block; width:100%; height:auto;"></video>
+    <em style="font-size:0.85em;">Scrambler run at the 2023 Texas state competition (2nd place)</em>
   </div>
 </div>
 
@@ -85,19 +85,19 @@ timeline: "August 2022 – May 2024"
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:0.8123 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerLauncherCad/scramblerLauncherCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerLauncherCad/scramblerLauncherCad.png" alt="CAD model of the Scrambler launcher" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">CAD model of the Scrambler launcher</em>
   </div>
   <div style="flex:1.6940 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerLeverCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerLeverCad.png" alt="CAD model of the launcher's release lever" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">CAD model of the launcher's release lever</em>
   </div>
 </div>
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
   <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerLauncher.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerLauncher.jpg" alt="Assembled Scrambler launcher" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Assembled Scrambler launcher</em>
   </div>
 </div>
 
@@ -106,12 +106,12 @@ timeline: "August 2022 – May 2024"
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCar.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCar.jpg" alt="Scrambler car" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Scrambler car</em>
   </div>
   <div style="flex:1.6697 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCarCad/scramblerCarCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCarCad/scramblerCarCad.png" alt="CAD model of the Scrambler car" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">CAD model of the Scrambler car</em>
   </div>
 </div>
 
@@ -120,12 +120,12 @@ timeline: "August 2022 – May 2024"
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
-    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerRun2024.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerRun2024Thumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerRun2024.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerRun2024Thumbnail.jpg" controls autoplay loop muted playsinline aria-label="Run with the 2024 Scrambler build" style="display:block; width:100%; height:auto;"></video>
+    <em style="font-size:0.85em;">Run with the 2024 Scrambler build</em>
   </div>
   <div style="flex:0.5625 1 0; min-width:0; text-align:center;">
-    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCarBrakeTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCarBrakeTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCarBrakeTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCarBrakeTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Scrambler car brake test" style="display:block; width:100%; height:auto;"></video>
+    <em style="font-size:0.85em;">Scrambler car brake test</em>
   </div>
 </div>
 
@@ -136,12 +136,12 @@ timeline: "August 2022 – May 2024"
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/metalFrameCar.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/metalFrameCar.jpg" alt="2023 Scrambler car" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">2023 Scrambler car</em>
   </div>
   <div style="flex:0.5625 1 0; min-width:0; text-align:center;">
-    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerLaunchTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerLaunchTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerLaunchTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerLaunchTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="2023 launcher test" style="display:block; width:100%; height:auto;"></video>
+    <em style="font-size:0.85em;">2023 launcher test</em>
   </div>
 </div>
 
@@ -154,12 +154,12 @@ timeline: "August 2022 – May 2024"
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:560px; margin-left:auto; margin-right:auto;">
   <div style="flex:0.3333 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerJigCad/towerJigCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerJigCad/towerJigCad.png" alt="CAD model of the tower building jig" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">CAD model of the tower building jig</em>
   </div>
   <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerBuild.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerBuild.jpg" alt="Tower being built" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Tower being built</em>
   </div>
 </div>
 
@@ -168,12 +168,12 @@ timeline: "August 2022 – May 2024"
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
-    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Tower load test (3x speed)" style="display:block; width:100%; height:auto;"></video>
+    <em style="font-size:0.85em;">Tower load test (3x speed)</em>
   </div>
   <div style="flex:0.9531 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerBreaking.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerBreaking.jpg" alt="Tower breaking under load" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Tower breaking under load</em>
   </div>
 </div>
 
@@ -182,12 +182,12 @@ timeline: "August 2022 – May 2024"
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.3368 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/balsaStripperCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/balsaStripperCad.png" alt="CAD model of the balsa stripper" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">CAD model of the balsa stripper</em>
   </div>
   <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerOnScale.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerOnScale.jpg" alt="Finished tower weighing 7.04 g" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Finished tower weighing 7.04 g</em>
   </div>
 </div>
 
@@ -205,26 +205,26 @@ timeline: "August 2022 – May 2024"
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:2.2849 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/opticsSquareGuidesCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/opticsSquareGuidesCad.png" alt="Square placement guides for the Laser Shoot" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Square placement guides for the Laser Shoot</em>
   </div>
   <div style="flex:2.1720 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/opticsAngleGuidesCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/opticsAngleGuidesCad.png" alt="Angle guides for the Laser Shoot" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Angle guides for the Laser Shoot</em>
   </div>
 </div>
 
 - Placeholder bullet
 - Placeholder bullet
 
-### Wright Stuff 2021
+### Wright Stuff 2022
 
-- Wright Stuff challenges teams to build a rubber band-powered, free-flight model plane that stays in the air as long as possible indoors.
+- Wright Stuff challenges teams to build a rubber band-powered, free-flight model plane ahead of time and fly it indoors; the score is the longer of two official flight times.
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:320px; margin-left:auto; margin-right:auto;">
   <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/wrightStuffPlane.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/wrightStuffPlane.jpg" alt="Wright Stuff plane" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Wright Stuff plane</em>
   </div>
 </div>
 
@@ -235,12 +235,12 @@ timeline: "August 2022 – May 2024"
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:420px; margin-left:auto; margin-right:auto;">
   <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/cardboardBoat.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/cardboardBoat.jpg" alt="Cardboard boat" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Cardboard boat</em>
   </div>
   <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/boatPaddles.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/boatPaddles.jpg" alt="Paddles made from broom handles and swim flippers" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Paddles made from broom handles and swim flippers</em>
   </div>
 </div>
 
@@ -249,8 +249,8 @@ timeline: "August 2022 – May 2024"
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
   <div style="flex:1.7600 1 0; min-width:0; text-align:center;">
-    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/cardboardBoatTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/cardboardBoatTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
-    <em style="font-size:0.85em;">Placeholder caption</em>
+    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/cardboardBoatTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/cardboardBoatTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Cardboard boat test (8x speed)" style="display:block; width:100%; height:auto;"></video>
+    <em style="font-size:0.85em;">Cardboard boat test (8x speed)</em>
   </div>
 </div>
 
