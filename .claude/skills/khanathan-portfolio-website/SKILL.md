@@ -280,7 +280,7 @@ touch images or excerpts:
    only, shows the Bed Wars stats card 30 px right of the cursor, vertically centred on it,
    stopping at the window's top/bottom edge.
 4. **Gaming History click (project selection area only):** clicking the skin makes the running
-   avatar (`runPunchSprites.png`) run in from the right along the skin's feet and punch it (1 s on
+   avatar (`runPunchSprites.png`) run in from the right along the skin's feet to the middle of the skin and punch it (1 s on
    every screen). At 0.7 s (`RUN.deathAt`) the glow goes off at once and the skin dies like a
    Minecraft mob at double speed (`DEATH.speed`): red tint, falls backwards with a 30° lean,
    delayed knockback hop, then the smoke puff (`deathSmoke.png`); the project opens when the
