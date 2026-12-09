@@ -1,8 +1,8 @@
-# Minecraft animations (Gaming History)
+# Minecraft animations (project click animation)
 
-Everything used to make the click animation on the Side Projects page: clicking the Minecraft
-skin makes a running avatar run up and punch it, the skin dies like a Minecraft mob (red, falls
-backwards, knockback hop, puff of smoke), and then the Gaming History page opens.
+Everything used to make the click animation in the project lists: clicking the Gaming History
+Minecraft skin or any CAD image makes a running avatar run up and punch it, the image dies like a
+Minecraft mob (red, falls backwards, knockback hop, puff of smoke), and then the project opens.
 
 | File | What it does | Makes |
 |---|---|---|
@@ -13,9 +13,9 @@ backwards, knockback hop, puff of smoke), and then the Gaming History page opens
 
 The animation itself (run, punch, death timing) lives in
 `_includes/footer/project-image-interactions.html`: `RUN` / `RUN_DX` for the runner, `DEATH`
-(including `speed`) and `SMOKE` for the death. The Gaming History excerpt in
-`_side_projects/gaming-history.md` points at the two sprite sheets with `data-runner` and
-`data-smoke`.
+(including `speed`) and `SMOKE` for the death. It runs on every `.mc-stack` (the skin) and
+`.glow-stack` (CAD images) in an excerpt; the two sprite sheets are loaded from the folder in
+`SHEETS` in that script.
 
 ## Remaking the sprite sheets
 
@@ -42,6 +42,8 @@ JEKYLL_ENV=production bundle exec jekyll build -d /tmp/site
 (cd /tmp/site && python3 -m http.server 8765 &)
 node scripts/minecraftAnimations/record-click-preview.js http://localhost:8765/side-projects/ /tmp/laptop.mp4
 node scripts/minecraftAnimations/record-click-preview.js http://localhost:8765/side-projects/ /tmp/phone.mp4 --phone
+# a CAD image instead of the skin: --image N = the N-th CAD image on that page, from 1
+node scripts/minecraftAnimations/record-click-preview.js http://localhost:8765/portfolio/ /tmp/pobs.mp4 --image 1
 ```
 
 ## Requirements
