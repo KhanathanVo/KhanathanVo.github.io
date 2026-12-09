@@ -4,6 +4,7 @@ excerpt: "My high school Science Olympiad team at Cypress Falls.<br/><span style
 collection: archived_projects
 date: 2024-05-01 # sets the order on the Archived Projects page (newest first)
 timeline: "August 2022 – May 2024"
+toc: true # shows the Contents list beside the text
 ---
 
 **Role:** Team Captain, Builder  
@@ -11,10 +12,10 @@ timeline: "August 2022 – May 2024"
 
 ## Overview
 
-- Science Olympiad is an organization where teams of 15 (+2 subs) work together to compete in different science (duh) events in pairs
-- I don't talk about this that much these days, but I was actually captain of my high school's Science Olympiad Team.
-- We weren't the best team, but I was pretty good at the building events
-- I managed to place 3 times at the Texas SciOly State competition (Scrambler 2023 2nd, Robot Tour 2024 2nd, Optics 2024 4th)  
+- Science Olympiad is an organization where **teams of 15 (+2 subs)** work together to compete in different science (duh) events in pairs
+- I don't talk about this that much these days, but I was actually **captain** of my high school's Science Olympiad Team.
+- We weren't the best team, but I was pretty good at the **building events**
+- I managed to place 3 times at the Texas SciOly State competition (**Scrambler 2023 2nd**, **Robot Tour 2024 2nd**, **Optics 2024 4th**)  
 
 ## Robot Tour 2024
 
@@ -27,10 +28,10 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- This was at the Scioly Texas state competition in 2024 (2nd!)
-- My robot was pretty close to the target point (<10 cm) and ~1 second off the target time
-- This was actually really lucky, this thing had 1 encoder on each wheel that couldn’t actually accurately count the number of rotations
-- I just spent a looooong time manually calibrating this thing, and every time a battery was switched, or we moved locations, the vehicle was no longer able to drive straight
+- This was at the Scioly Texas state competition in 2024 **(2nd!)**
+- My robot was pretty close to the target point (**<10 cm**) and **~1 second off** the target time
+- This was actually really lucky, this thing had **1 encoder on each wheel** that couldn’t actually accurately count the number of rotations
+- I just spent a looooong time **manually calibrating** this thing, and every time a battery was switched, or we moved locations, the vehicle was no longer able to drive straight
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.0343 1 0; min-width:0; text-align:center;">
@@ -43,9 +44,9 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- The design is really simple, just 4 motor mounts with space for encoders. There are 2 tiers for extra electronics space
-- 4 motors are used because having 2 motors on each side averages the total revolutions between them, causing the average error to be slightly lower
-- I used mecanum drive because I was not able to get the robot to turn reliably, so these allow the robot to not need to turn. Unfortunately they do cause regular straight line motions to be less precise (more calibration!)
+- The design is really simple, just **4 motor mounts** with space for encoders. There are **2 tiers** for extra electronics space
+- **4 motors** are used because having 2 motors on each side **averages the total revolutions** between them, causing the average error to be slightly lower
+- I used **mecanum drive** because I was not able to get the robot to turn reliably, so these allow the robot to not need to turn. Unfortunately they do cause regular straight line motions to be less precise (more calibration!)
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:320px; margin-left:auto; margin-right:auto;">
   <div style="flex:0.5625 1 0; min-width:0; text-align:center;">
@@ -54,9 +55,9 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- I did some tests with a PID controller and a magnetometer to allow course correction
+- I did some tests with a **PID controller** and a **magnetometer** to allow course correction
 - I removed the magnetometer because of the variability between magnetic fields at different locations. The precision was too low to be useful as well
-- The PID loop was kept as it was useful in making sure the motors all spun a similar amount
+- The **PID loop** was kept as it was useful in making sure the motors all spun a similar amount
 
 ### Old Robot Tour Prototype
 
@@ -72,7 +73,7 @@ timeline: "August 2022 – May 2024"
 </div>
 
 - Not sure what I was doing here
-- A caster wheel was supposed to drag along the floor with minimal resistance but this thing was fully incapable of driving in a straight line
+- A **caster wheel** was supposed to drag along the floor with minimal resistance but this thing was **fully incapable of driving in a straight line**
 
 ## Scrambler 2024
 
@@ -85,8 +86,8 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- This was my run at the 2023 State competition (2nd!)
-- The launcher uses a spring to store the energy from the falling mass, then uses that spring to launch the car once all the gravitational potential energy is used
+- This was my run at the 2023 State competition **(2nd!)**
+- The launcher uses a **spring to store the energy** from the falling mass, then uses that spring to launch the car once all the gravitational potential energy is used
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:0.8123 1 0; min-width:0; text-align:center;">
@@ -106,10 +107,10 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- For the 2024 season I super over engineered the launcher
-- It features a 1:2 pulley system (mechanical disadvantage?). This allowed the mass to pull the spring back double the original distance
-- It also had long aluminum rails that bearings on the car rode on before being released. These guided the vehicle along until being released from the spring
-- A lever was used to hold onto the car before the mass released it by landing on it
+- For the 2024 season I **super over engineered the launcher**
+- It features a **1:2 pulley system** (mechanical disadvantage?). This allowed the mass to pull the spring back **double the original distance**
+- It also had **long aluminum rails** that bearings on the car rode on before being released. These guided the vehicle along until being released from the spring
+- A **lever** was used to hold onto the car before the mass released it by landing on it
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
@@ -122,9 +123,9 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- The car I used this year was fully 3d printed.
-- It used a threaded rod with a wingnut on it to precisely control the stopping distance. When the wingnut reaches the end of the rod, it tightens itself on the axle, causing the vehicle to stop.
-- The 2024 version of this event featured a bucket placed in the center of the track. To remedy this, The launcher was aimed slightly right and the wheels were slightly differently sized to cause the car to trace a large radius around the bucket
+- The car I used this year was **fully 3d printed**.
+- It used a **threaded rod with a wingnut** on it to precisely control the **stopping distance**. When the wingnut reaches the end of the rod, it tightens itself on the axle, causing the vehicle to stop.
+- The 2024 version of this event featured a **bucket** placed in the center of the track. To remedy this, The launcher was **aimed slightly right** and the **wheels were slightly differently sized** to cause the car to trace a large radius around the bucket
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
@@ -137,11 +138,11 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- My 2024 build had too much emphasis on the launcher
-- I spent hundreds of hours troubleshooting the car to make its stopping more precise
-- The car was honestly just a lot faster so getting a precise stop without bounces or a direction change was very difficult
-- The egg’s chances of survival were somewhat low on this build. Most of my eggs ended up broken
-- I still managed to get 7th at the state tournament this year
+- My 2024 build had **too much emphasis on the launcher**
+- I spent **hundreds of hours** troubleshooting the car to make its stopping more precise
+- The car was honestly just **a lot faster** so getting a precise stop without bounces or a direction change was very difficult
+- The egg’s chances of survival were somewhat low on this build. **Most of my eggs ended up broken**
+- I still managed to get **7th at the state tournament** this year
 
 
 ### Scrambler 2023 Build
@@ -157,11 +158,11 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- I got 2nd at the 2023 Texas competition with this build
-- It was way simpler
-- There was no alignment rails or complex pulley system to make the car faster
-- So, the brakes were much more precise
-- I kept a super detailed procedure for lining up the car, launcher and everything else because there was literally nothing keeping the car in place or aligned, so we had to make like 30 measurements before each run
+- I got **2nd at the 2023 Texas competition** with this build
+- It was **way simpler**
+- There was **no alignment rails or complex pulley system** to make the car faster
+- So, the brakes were **much more precise**
+- I kept a **super detailed procedure** for lining up the car, launcher and everything else because there was literally nothing keeping the car in place or aligned, so we had to make like **30 measurements** before each run
 
 ## Tower 2024
 
@@ -178,9 +179,9 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- I designed this jig to make a perfectly pyramidal tower shape every time. (super super difficult to make a square tower without one of these)
-- This cut iteration time down by 70%
-  
+- I designed this jig to make a **perfectly pyramidal tower shape** every time. (super super difficult to make a square tower without one of these)
+- This **cut iteration time down by 70%**
+
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
     <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Tower load test (3x speed)" style="display:block; width:100%; height:auto;"></video>
@@ -192,8 +193,8 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- Here is a testing video using our tower tester
-- This design could hold all 15 kg of sand at ~7 g of mass
+- Here is a testing video using our **tower tester**
+- This design could hold **all 15 kg of sand** at **~7 g of mass**
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.3368 1 0; min-width:0; text-align:center;">
@@ -206,7 +207,7 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
--  I designed this balsa stripper that used xacto blades to save money when buying wood because balsa sheets were cheaper than strips
+- I designed this **balsa stripper** that used **xacto blades** to save money when buying wood because balsa sheets were cheaper than strips
 
 ## Other
 
@@ -227,13 +228,13 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- Everyone (in Texas) was using paper guides for the optics laser maze when I joined
-- They all use 3D-printed guides now (#trendsetter). I designed these because it made lining up the lasers way faster and more accurate, since there was now a physical block that you could push the mirrors against
-- We ended up getting 4th during the 2024 Texas state competition. This was really good because we basically got every question wrong on the optics test but had a super high laser score
+- Everyone (in Texas) was using **paper guides** for the optics laser maze when I joined
+- They all use **3D-printed guides** now (#trendsetter). I designed these because it made lining up the lasers way faster and more accurate, since there was now a **physical block** that you could push the mirrors against
+- We ended up getting **4th during the 2024 Texas state competition**. This was really good because we basically got every question wrong on the optics test but had a **super high laser score**
 
 ### Wright Stuff 2022
 
-- Wright Stuff is an event where teams  build a rubber band-powered model plane and fly it indoors
+- Wright Stuff is an event where teams build a **rubber band-powered model plane** and fly it indoors
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:320px; margin-left:auto; margin-right:auto;">
   <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
@@ -245,9 +246,9 @@ timeline: "August 2022 – May 2024"
 - This was superrrr long ago, I can’t remember the context of why I made this blue thing and put it on my plane
 
 ### Cardboard Boat (Not Science Olympiad)
- 
- - I forgot what this was for, but I made this cardboard boat with some friends in high school and raced it
- - I didn't feel like this deserved its own project page
+
+- I forgot what this was for, but I made this **cardboard boat** with some friends in high school and raced it
+- I didn't feel like this deserved its own project page
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:420px; margin-left:auto; margin-right:auto;">
   <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
@@ -260,7 +261,7 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- We couldn’t use actual oars so we made some using swim flippers
+- We couldn’t use actual oars so we made some using **swim flippers**
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
   <div style="flex:1.7600 1 0; min-width:0; text-align:center;">
@@ -269,4 +270,4 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- The boat actually floated and was my first experience into maritime and subsea technologies
+- The boat **actually floated** and was my first experience into **maritime and subsea technologies**
