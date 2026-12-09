@@ -180,8 +180,9 @@ def main():
           'runEnd: %d, loopStart: 2, loopLen: %d }' % (w, h, cols, len(F), dy, by1 - by0,
                                                        by1 - centre_y, stop_left, stop_k, stride))
     print('RUN_DX = ' + json.dumps(dx).replace(' ', ''))
-    print('(stopLeft/runEnd are the frame where the body reaches furthest left; the page uses the\n'
-          ' next frame, runEnd 112 / stopLeft -38, which is 1 px different - either works)')
+    print('(runEnd is the frame where the body reaches furthest left; the page uses the next frame,\n'
+          ' runEnd 112 - either works. stopLeft is not used by the page any more: the runner now\n'
+          ' stops in front of the middle of the skin)')
 
 
 if __name__ == '__main__':

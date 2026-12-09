@@ -52,8 +52,8 @@
   });
 
   /* Gaming History (Side Projects list): clicking the skin makes the running Minecraft avatar
-     run in from the right edge of the window along the skin's feet, stop when its front (left)
-     edge reaches the skin's legs, turn and punch. The run and punch take 1 s on every screen:
+     run in from the right edge of the window along the skin's feet, stop in front of the middle
+     of the skin, turn and punch. The run and punch take 1 s on every screen:
      0.75 s of running and 0.25 s of turning and punching. 0.7 s after the click the skin starts
      to die (mcDeath below, at double speed) and the project opens once its smoke has cleared,
      about 2.2 s after the click. The frames come from a sprite sheet (runPunchSprites.png):
@@ -63,7 +63,6 @@
      so the avatar crosses the screen at the same speed its feet move in the render. */
   var RUN = { w: 157, h: 94, cols: 12, n: 126, dy: -50, bodyH: 51,
               feet: 25,                     /* feet are 25 sheet px below the body centre */
-              stopLeft: -38,                /* body's left edge when it stops (frame runEnd) */
               runEnd: 112, runMs: 750, totalMs: 1000,
               deathAt: 700,                 /* ms after the click when the skin starts to die */
               loopStart: 2, loopLen: 7 };   /* frames 2-8 are one running stride */
@@ -76,8 +75,9 @@
     var k = Math.ceil((RUN.loopStart - v) / RUN.loopLen), f = v + k * RUN.loopLen;
     return [f, RUN_DX[f] + k * (RUN_DX[RUN.loopStart] - RUN_DX[RUN.loopStart + RUN.loopLen])];
   }
-  /* [left, top, right, bottom, legsRight] of an image's visible pixels, as fractions of its
-     size; legsRight is the right edge of the bottom quarter only (the legs) */
+  /* [left, top, right, bottom, legsLeft, legsRight] of an image's visible pixels, as fractions
+     of its size; legsLeft/legsRight are the edges of the bottom quarter only (the legs), whose
+     middle is the middle of the body even when an arm or item sticks out to one side */
   function opaqueBox(img) {
     var c = document.createElement('canvas'), w = c.width = img.naturalWidth, h = c.height = img.naturalHeight;
     var ctx = c.getContext('2d'); ctx.drawImage(img, 0, 0);
@@ -85,12 +85,12 @@
     for (var y = 0; y < h; y += 2) for (var x = 0; x < w; x += 2) {
       if (d[(y * w + x) * 4 + 3] > 10) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
     }
-    if (x1 < x0) return [0, 0, 1, 1, 1];
-    var lx = x0;
+    if (x1 < x0) return [0, 0, 1, 1, 0, 1];
+    var lx0 = x1, lx1 = x0;
     for (y = Math.floor(y1 - (y1 - y0) / 4); y <= y1; y += 2) for (x = x0; x <= x1; x += 2) {
-      if (d[(y * w + x) * 4 + 3] > 10 && x > lx) lx = x;
+      if (d[(y * w + x) * 4 + 3] > 10) { if (x < lx0) lx0 = x; if (x > lx1) lx1 = x; }
     }
-    return [x0 / w, y0 / h, x1 / w, y1 / h, lx / w];
+    return [x0 / w, y0 / h, x1 / w, y1 / h, lx0 / w, lx1 / w];
   }
   /* Minecraft-style death for the Gaming History skin, timed like a pig dying in Minecraft:
      the skin flashes red, falls over backwards (away from the viewer) while leaning 30 deg to
@@ -210,9 +210,9 @@
     var box = opaqueBox(stack.querySelector('.mc-skin'));
     var skinH = r.height * (box[3] - box[1]);
     var s = 0.3 * skinH / RUN.bodyH;                      /* avatar is 0.3x the skin's height */
-    /* end position (body centre): feet level with the skin's feet, and front edge touching the
-       skin's legs at the moment it stops running */
-    var cx = r.left + r.width * box[4] - RUN.stopLeft * s, cy = r.top + r.height * box[3] - RUN.feet * s;
+    /* end position (body centre): feet level with the skin's feet, standing in front of the
+       middle of the skin (the middle of its legs) */
+    var cx = r.left + r.width * (box[4] + box[5]) / 2, cy = r.top + r.height * box[3] - RUN.feet * s;
     /* start on the last frame that is still fully off the right edge of the window */
     var W = window.innerWidth, f0 = 0;
     if (cx + runFrame(0)[1] * s > W) { while (f0 < RUN.n - 1 && cx + runFrame(f0 + 1)[1] * s > W) f0++; }

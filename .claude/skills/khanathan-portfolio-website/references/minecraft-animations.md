@@ -7,7 +7,7 @@ are in `scripts/minecraftAnimations/`; the animation code is in
 ## What it does (project selection area only, never on the project page)
 
 1. Click the skin: the running avatar runs in from the right edge along the skin's feet and
-   stops when its front edge reaches the skin's legs (0.75 s), then turns and punches (0.25 s).
+   stops in front of the middle of the skin (0.75 s), then turns and punches (0.25 s).
    The run always takes 1 s, on any screen; the avatar is 0.3x the skin's height.
 2. At 0.7 s (`RUN.deathAt`) the glow switches off at once and the skin dies at double speed
    (`DEATH.speed: 2`): red tint, falls backwards (perspective warp) with a 30 deg lean, one
@@ -20,6 +20,8 @@ opens a new tab with no animation; reduced-motion visitors skip it.
 ## Choices Khanh made (keep them unless asked)
 
 - Name tag removed from the runner, dust kept.
+- Runner stops in front of the **middle** of the skin (the middle of its legs, so the sword
+  doesn't pull it sideways), feet level with the skin's feet; not beside it.
 - Death falls **backwards** (away from the viewer), not sideways; the tilt and lean only ever
   turn one way (a back-and-forth tilt looked wrong). One hop only: the delayed knockback.
 - No shake on punch. Glow off immediately at the death start.
