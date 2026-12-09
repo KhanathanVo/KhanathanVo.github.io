@@ -215,6 +215,10 @@ Read `images/README.md`. In short:
   then shrink it with ffmpeg:
   `scale=W:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=128:stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=4:diff_mode=rectangle`.
   Phone videos become MP4, not GIF (Khanh prefers MP4; see references/layouts.md §7).
+- **Videos never keep their sound.** Every video Khanh uploads is saved with the audio removed
+  (`-an` in the ffmpeg command in references/layouts.md §7), even if Khanh doesn't mention it.
+  Check with `ffprobe` that the MP4 has no audio stream before committing. Slow-motion phone clips
+  (240 fps) are saved at 30 fps, real speed, unless Khanh asks for slow motion.
 - Keep everything an image uses (alt text, captions) free of usernames and personal data.
 - **Upload PNG/JPG only, never commit `.webp`.** On publish, `scripts/make-webp.py` makes WebP copies
   and `_plugins/webp-images.rb` points `<img>` tags at them (only when the copy is ≥10% smaller);
