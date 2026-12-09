@@ -308,13 +308,10 @@ Lessons that cost a broken deploy:
 - Screenshot each page you changed; check placement, sizes and captions against the request.
 - If you touched excerpts or the interactions script: test clicks, glows, and (for Gaming
   History) the stats card in Playwright in the project selection area and on the project page.
-- After a merge, the site's deploy run for the new master commit should finish with success.
-  The workflow is called **"Deploy Academic Pages template site to Pages"** (`.github/workflows/jekyll.yml`),
-  not just "Deploy" - match it by its file name and the commit, or a wait loop never ends:
-  ```bash
-  R=repos/KhanathanVo/KhanathanVo.github.io; M=$(git rev-parse origin/master)
-  until s=$(gh api "$R/actions/workflows/jekyll.yml/runs?head_sha=$M" --jq '.workflow_runs[0] | .status+" "+(.conclusion//"")'); [ "${s%% *}" = completed ]; do sleep 15; done; echo "$s"
-  ```
-  Run it in the background with a time limit (~10 min). Other workflows ("Cleanup bad PR",
-  "Close run created by LLM for testing") often show `startup_failure` on the same commit; they
-  are template housekeeping, not the site, so ignore them.
+- **Don't wait for the deploy after a merge.** Khanh checks the live site later. Once the
+  merge API returns `true`, report and end the turn: no wait loop on the deploy run. Only look at
+  it if Khanh asks or says the site didn't update. The workflow is called **"Deploy Academic Pages
+  template site to Pages"** (`.github/workflows/jekyll.yml`); check the run for the master commit with
+  `gh api "repos/KhanathanVo/KhanathanVo.github.io/actions/workflows/jekyll.yml/runs?head_sha=$(git rev-parse origin/master)" --jq '.workflow_runs[0] | .status+" "+(.conclusion//"")'`.
+  Other workflows ("Cleanup bad PR", "Close run created by LLM for testing") often show
+  `startup_failure` on the same commit; they are template housekeeping, not the site, so ignore them.
