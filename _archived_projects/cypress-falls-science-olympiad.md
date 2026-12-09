@@ -15,7 +15,9 @@ timeline: "August 2022 – May 2024"
 - We weren't the best team, but I was pretty good at the building events
 - I managed to place 3 times at the Texas SciOly State competition (Scrambler 2023 2nd, Robot Tour 2024 2nd, Optics 2024 4th)  
 
-## Robot Tour
+## Robot Tour 2024
+
+- Robot Tour challenges teams to build an autonomous robot that drives through a **2 m × 2 m grid** of wooden obstacles, picking up bonus points in gate zones, and stops as close as possible to a target point within a target time of **50–75 seconds**.
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
@@ -51,7 +53,7 @@ timeline: "August 2022 – May 2024"
 - Placeholder bullet
 - Placeholder bullet
 
-### Old Prototypes
+### Old Robot Tour Prototype
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.8024 1 0; min-width:0; text-align:center;">
@@ -67,7 +69,9 @@ timeline: "August 2022 – May 2024"
 - Placeholder bullet
 - Placeholder bullet
 
-## Scrambler
+## Scrambler 2024
+
+- Scrambler challenges teams to build a vehicle powered only by a **falling mass of 1.5 kg or less** that carries a raw egg down a straight track as fast as possible and stops as close as possible to a terminal barrier without breaking the egg.
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
@@ -114,7 +118,11 @@ timeline: "August 2022 – May 2024"
 - Placeholder bullet
 - Placeholder bullet
 
-<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:320px; margin-left:auto; margin-right:auto;">
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
+  <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
+    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerRun2024.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerRun2024Thumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
+    <em style="font-size:0.85em;">Placeholder caption</em>
+  </div>
   <div style="flex:0.5625 1 0; min-width:0; text-align:center;">
     <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCarBrakeTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCarBrakeTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
     <em style="font-size:0.85em;">Placeholder caption</em>
@@ -124,7 +132,7 @@ timeline: "August 2022 – May 2024"
 - Placeholder bullet
 - Placeholder bullet
 
-### Old Build
+### Scrambler 2023 Build
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
@@ -140,7 +148,9 @@ timeline: "August 2022 – May 2024"
 - Placeholder bullet
 - Placeholder bullet
 
-## Tower
+## Tower 2024
+
+- Towers challenges teams to build the lightest possible wooden tower that holds a loading block at least **60 cm** high and supports up to **15 kg** of sand; the score is the load held divided by the tower's mass.
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:560px; margin-left:auto; margin-right:auto;">
   <div style="flex:0.3333 1 0; min-width:0; text-align:center;">
@@ -189,6 +199,10 @@ timeline: "August 2022 – May 2024"
 - Placeholder bullet
 - Placeholder bullet
 
+### Optics 2024
+
+- Optics pairs a written test on light and optics with a Laser Shoot, where teams place mirrors on a board to bounce a fixed laser around a barrier and onto a target.
+
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:2.2849 1 0; min-width:0; text-align:center;">
     <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/opticsSquareGuidesCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
@@ -203,6 +217,10 @@ timeline: "August 2022 – May 2024"
 - Placeholder bullet
 - Placeholder bullet
 
+### Wright Stuff 2021
+
+- Wright Stuff challenges teams to build a rubber band-powered, free-flight model plane that stays in the air as long as possible indoors.
+
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:320px; margin-left:auto; margin-right:auto;">
   <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
     <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/wrightStuffPlane.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
@@ -212,6 +230,8 @@ timeline: "August 2022 – May 2024"
 
 - Placeholder bullet
 - Placeholder bullet
+
+### Cardboard Boat (Not Science Olympiad)
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:420px; margin-left:auto; margin-right:auto;">
   <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
