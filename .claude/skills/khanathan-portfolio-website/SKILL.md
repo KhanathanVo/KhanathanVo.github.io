@@ -206,6 +206,9 @@ Read `images/README.md`. In short:
   `pobs/cadRender/cadRender.png` + `pobs/cadRender/cadRenderGlow.png`.
 - Images pasted into chat are saved under the session's uploads folder; files Khanh uploads to
   the repo on GitHub arrive with a sync. Rename uploads to the convention and delete the original.
+- **Image folder READMEs:** every project image folder has a `README.md` that shows its images as a
+  grid on GitHub (Khanh browses them there). After adding, renaming or removing images, run
+  `python3 scripts/make-image-readmes.py` and commit the updated READMEs with the images.
 - **Always strip metadata** (GPS, camera info) - use `scripts/prep_image.py`:
   - photos: `--photo` (fixes rotation, fits in 1600 px, JPEG quality 85)
   - CAD renders: `--trim alpha` (transparent background) or `--trim white`, 25 px padding
