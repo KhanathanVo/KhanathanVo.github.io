@@ -169,11 +169,12 @@ Three-column grid of small CAD images (Cypress Falls Science Olympiad), drawn by
 render in the left and right columns (2 rows high), and two wide renders stacked in the middle,
 the bottom one pushed right. Glow-stacks from `make_glow.py --height 140`, then:
 - outer `<span style='display:flex; align-items:flex-end; gap:min(28px, 4vw); line-height:0;'>`
-- row height `h = min(115px, 18vw)` (shrinks on phones); tall renders use
-  `height:calc(2 * h + 12px)`, the middle ones `height:h`
+- row height `h = min(125px, 18.5vw)` (shrinks on phones); tall renders use
+  `height:calc(2.3 * h + 12px)`, the car `height:h`, the Robot Tour vehicle `height:calc(1.3 * h)`
+  (it looked too small at `h`)
 - middle column `<span style='display:flex; flex-direction:column; align-items:flex-start; gap:12px; line-height:0;'>`,
-  its bottom stack with `margin-left:calc(0.7 * h)`; the top stack (Scrambler car) with
-  `margin-left:calc(-1 * min(28px, 4vw) - 0.893 * h)`, which puts the middle of the car right above the
+  its bottom stack with `margin-left:calc(-0.01 * h)` (equal gaps: launcher to vehicle = vehicle to tower jig, Khanh's request); the top stack (Scrambler car) with
+  `margin-left:calc(-1 * min(28px, 4vw) - 0.901 * h - 0.35px)` (recompute if the tall height changes), which puts the middle of the car right above the
   launcher's right edge (Khanh's request), over the launcher's empty top-right corner without touching it
 Khanh found a big sideways offset between plain rows too much. Each image glows and gets the
 click animation on its own.
