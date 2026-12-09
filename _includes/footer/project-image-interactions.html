@@ -60,6 +60,7 @@
      about 2.2 s after the click. The frames come from a sprite sheet (runPunchSprites.png):
      157 x 94 px each, 12 per row, 126 frames, cut from the Running Punch render at 30 fps by
      scripts/minecraftAnimations/make-runner-sprites.py, which also prints RUN and RUN_DX.
+     Frames 114 onward are mirrored so the avatar punches facing left, the way the skin falls.
      RUN_DX[i] = left edge of frame i minus the avatar's final body centre, in sheet pixels,
      so the avatar crosses the screen at the same speed its feet move in the render. */
   var RUN = { w: 157, h: 94, cols: 12, n: 126, dy: -50, bodyH: 51,
