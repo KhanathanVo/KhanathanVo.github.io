@@ -280,10 +280,10 @@ touch images or excerpts:
    stopping at the window's top/bottom edge.
 4. **Gaming History click (project selection area only):** clicking the skin makes the running
    avatar (`runPunchSprites.png`) run in from the right along the skin's feet and punch it (1 s on
-   every screen). When the punch lands the glow goes off at once and the skin dies like a
-   Minecraft mob: red tint, falls backwards with a 30° lean, delayed knockback hop, then the smoke
-   puff (`deathSmoke.png`, made by `scripts/extract_death_smoke.py`); the project opens when the
-   smoke clears (~3.9 s). The Bed Wars card stays; the project page has no punch. The excerpt's
+   every screen). At 0.7 s (`RUN.deathAt`) the glow goes off at once and the skin dies like a
+   Minecraft mob at double speed (`DEATH.speed`): red tint, falls backwards with a 30° lean,
+   delayed knockback hop, then the smoke puff (`deathSmoke.png`, made by
+   `scripts/extract_death_smoke.py`); the project opens when the smoke clears (~2.2 s). The Bed Wars card stays; the project page has no punch. The excerpt's
    `.mc-stack` carries `data-runner` / `data-smoke`, and the shadow layer has class `mc-shadow`.
 
 Lessons that cost a broken deploy:
