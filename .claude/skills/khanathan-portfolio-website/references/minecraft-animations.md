@@ -8,7 +8,8 @@ are in `scripts/minecraftAnimations/`; the animation code is in
 
 1. Click the skin: the running avatar runs in from the right edge along the skin's feet and
    stops in front of the middle of the skin (0.75 s), then turns and punches (0.25 s).
-   The run always takes 1 s, on any screen; the avatar is 0.3x the skin's height.
+   The run always takes 1 s, on any screen; the avatar is always the same size
+   (`RUN.scale`, 0.79 screen px per sheet px), whatever it runs to.
 2. At 0.7 s (`RUN.deathAt`) the glow switches off at once and the skin dies at double speed
    (`DEATH.speed: 2`): red tint, falls backwards (perspective warp) with a 30 deg lean, one
    delayed-knockback hop, lands, then vanishes into the smoke puff.
@@ -16,8 +17,10 @@ are in `scripts/minecraftAnimations/`; the animation code is in
 
 It runs on the Gaming History skin (`.mc-stack`) and on every CAD image (`.glow-stack`) in the
 Portfolio and Side Projects lists; "skin" above means whichever was clicked. With two images
-(Print In-Place) the runner goes for the one clicked. For CAD images the runner is still 0.3x the
-model's visible height, and the smoke is sized by the wider of its height and width.
+(Print In-Place) the runner goes for the one clicked. The smoke is sized by the wider of the image's height and width.
+An image's stack can set `data-run-to='0.333'` to stop the runner 1/3 of the model's width from
+its left instead of at the middle (Hatchling has this). The runner and smoke stay locked to the
+image when the page scrolls.
 The Bed Wars profile card stays visible. The Back button stands the skin up again. Ctrl/Cmd-click
 opens a new tab with no animation; reduced-motion visitors skip it.
 
@@ -30,6 +33,8 @@ opens a new tab with no animation; reduced-motion visitors skip it.
   turn one way (a back-and-forth tilt looked wrong). One hop only: the delayed knockback.
 - No shake on punch. Glow off immediately at the death start.
 - Total click-to-page about 2.2 s.
+- Runner the same size on every image (Khanh: "keep the height of the runner static").
+- Hatchling: runner stops 1/3 from the model's left (`data-run-to`), not the middle.
 - Every CAD image gets the same run, punch and death (asked for after a ground-shadow idea under
   the CAD images was tried and dropped: "the shadows look bad").
 

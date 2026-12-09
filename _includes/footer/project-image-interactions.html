@@ -62,6 +62,7 @@
      RUN_DX[i] = left edge of frame i minus the avatar's final body centre, in sheet pixels,
      so the avatar crosses the screen at the same speed its feet move in the render. */
   var RUN = { w: 157, h: 94, cols: 12, n: 126, dy: -50, bodyH: 51,
+              scale: 0.79,                  /* sheet px -> screen px, the same on every image (0.3x the skin's height on a laptop) */
               feet: 25,                     /* feet are 25 sheet px below the body centre */
               runEnd: 112, runMs: 750, totalMs: 1000,
               deathAt: 700,                 /* ms after the click when the skin starts to die */
@@ -144,7 +145,7 @@
     c.className = 'no-click'; c.setAttribute('aria-hidden', 'true');
     c.style.cssText = 'position:absolute; top:0; left:0; width:100%; height:100%; max-width:none; opacity:0; pointer-events:none; transition:none;';
     skin.parentNode.insertBefore(c, skin.nextSibling);
-    var r = skin.getBoundingClientRect(), H = r.height * (box[3] - box[1]);
+    var r = skin.getBoundingClientRect(), H = r.height * (box[3] - box[1]), r0 = stack.getBoundingClientRect();
     var big = Math.max(H, r.width * (box[2] - box[0]));          /* smoke covers the wider of height and width */
     var ox = (box[0] + box[2]) / 2, oy = box[3];                /* feet, as fractions */
     var origin = ox * 100 + '% ' + oy * 100 + '%', anims = [];
@@ -197,6 +198,8 @@
         if (start === null) start = t;
         var i = Math.floor((t - start) / 1000 * M.fps * sp);
         if (i >= M.n) { sm.style.display = 'none'; done(); return; }
+        var now = stack.getBoundingClientRect();   /* follow the image when the page scrolls */
+        sm.style.transform = 'translate(' + (cx - M.cx * k + now.left - r0.left) + 'px,' + (cy - M.cy * k + now.top - r0.top) + 'px)';
         sm.style.backgroundPosition = -(i % M.cols) * M.w * k + 'px ' + -Math.floor(i / M.cols) * M.h * k + 'px';
         requestAnimationFrame(puff);
       }
@@ -211,10 +214,11 @@
     /* the skin's or model's visible pixels (the skin's image box also holds the profile card) */
     var box = opaqueBox(target);
     var skinH = r.height * (box[3] - box[1]);
-    var s = 0.3 * skinH / RUN.bodyH;                      /* avatar is 0.3x the skin's height */
+    var s = RUN.scale;                                    /* same avatar size on every image and screen */
     /* end position (body centre): feet level with the skin's feet, standing in front of the
        middle of the skin (the middle of its legs) */
-    var cx = r.left + r.width * (box[4] + box[5]) / 2, cy = r.top + r.height * box[3] - RUN.feet * s;
+    var to = parseFloat(stack.getAttribute('data-run-to'));   /* optional stop point, fraction of the image from its left */
+    var cx = r.left + r.width * (isNaN(to) ? (box[4] + box[5]) / 2 : box[0] + to * (box[2] - box[0])), cy = r.top + r.height * box[3] - RUN.feet * s;
     /* start on the last frame that is still fully off the right edge of the window */
     var W = window.innerWidth, f0 = 0;
     if (cx + runFrame(0)[1] * s > W) { while (f0 < RUN.n - 1 && cx + runFrame(f0 + 1)[1] * s > W) f0++; }
@@ -226,7 +230,7 @@
       'width:' + RUN.w * s + 'px; height:' + RUN.h * s + 'px;' +
       'background-image:url(' + sheet.src + '); background-size:' + RUN.cols * RUN.w * s + 'px auto;';
     document.body.appendChild(runner);
-    var start = null, shown = -1, hit = false;
+    var start = null, shown = -1, hit = false, sr = stack.getBoundingClientRect();
     function frame(t) {
       if (!runner) return;
       if (start === null) start = t;
@@ -237,14 +241,17 @@
       if (v !== shown) {
         shown = v;
         var fr = runFrame(v), i = fr[0];
-        runner.style.transform = 'translate(' + (cx + fr[1] * s) + 'px,' + (cy + RUN.dy * s) + 'px)';
+        runner._x = cx + fr[1] * s; runner._y = cy + RUN.dy * s;
         runner.style.backgroundPosition = -(i % RUN.cols) * RUN.w * s + 'px ' + -Math.floor(i / RUN.cols) * RUN.h * s + 'px';
       }
       if (!hit && el >= RUN.deathAt) {           /* the skin dies, then the page opens */
         hit = true;
         if (smoke && smoke.complete && smoke.naturalWidth) mcDeath(stack, smoke, go); else go();
       }
-      if (el < RUN.totalMs) requestAnimationFrame(frame);   /* then it stays on its last frame */
+      /* follow the image when the page scrolls (the runner is fixed to the window) */
+      var now = stack.getBoundingClientRect();
+      runner.style.transform = 'translate(' + (runner._x + now.left - sr.left) + 'px,' + (runner._y + now.top - sr.top) + 'px)';
+      requestAnimationFrame(frame);                       /* after 1 s it stays on its last frame */
     }
     requestAnimationFrame(frame);
   }

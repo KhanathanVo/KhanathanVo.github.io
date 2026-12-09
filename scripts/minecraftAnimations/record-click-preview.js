@@ -22,8 +22,9 @@ const fs = require('fs'), os = require('os'), path = require('path'), { execFile
 (async () => {
   const [url, out] = process.argv.slice(2);
   const phone = process.argv.includes('--phone');
+  const scroll = process.argv.includes('--scroll');   /* check the runner stays on the image while scrolling */
   const nth = process.argv.indexOf('--image') > 0 ? +process.argv[process.argv.indexOf('--image') + 1] : 0;
-  if (!url || !out) { console.log('usage: record-click-preview.js <list url> <out.mp4> [--phone] [--image N]'); process.exit(1); }
+  if (!url || !out) { console.log('usage: record-click-preview.js <list url> <out.mp4> [--phone] [--image N] [--scroll]'); process.exit(1); }
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'clickpreview-'));
   const browser = await chromium.launch();
   const ctx = await browser.newContext(phone ? { ...devices['iPhone 13'], viewport: { width: 390, height: 664 } }
@@ -69,6 +70,7 @@ const fs = require('fs'), os = require('os'), path = require('path'), { execFile
         const now = performance.now();
         window.__anims.forEach(a => { a.currentTime = Math.min(now - a.__t0, a.effect.getTiming().duration); });
       });
+      if (scroll && i >= 30 && i < 90) await page.evaluate(() => window.scrollBy(0, -3));   /* --scroll: scroll up 180 px during the run and death */
       await page.screenshot({ path: path.join(dir, String(i).padStart(4, '0') + '.png') });
       await page.clock.runFor(1000 / 60);
       if (await page.evaluate('location.pathname') !== startPath) break;
