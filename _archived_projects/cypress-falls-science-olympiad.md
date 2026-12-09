@@ -12,8 +12,8 @@ timeline: "August 2022 – May 2024"
 ## Overview
 
 - I don't talk about this that much these days, but I was actually captain of my high school's Science Olympiad Team.
-- We weren't the best team, but I was pretty good at building events
-- I managed to place 3 times at the Texas SciOly Statewide competition (Scrambler 2023 2nd, Robot Tour 2024 2nd, Optics 2024 4th)  
+- We weren't the best team, but I was pretty good at the building events
+- I managed to place 3 times at the Texas SciOly State competition (Scrambler 2023 2nd, Robot Tour 2024 2nd, Optics 2024 4th)  
 
 ## Robot Tour
 
