@@ -165,12 +165,16 @@ Two small images in a row: each `style='height:150px; width:auto; display:inline
 
 CAD render with a hover glow: the `<span class='glow-stack'>…</span>` that `scripts/make_glow.py`
 prints. Paste it as is; the percentages in the glow's style line it up with the render.
-2×2 grid of small CAD images (Cypress Falls Science Olympiad): two
-`<span style='display:block; line-height:0; …'>` rows, each holding two glow-stacks made with
-`make_glow.py --height 140`, with `height:min(140px, 20vw)` on the render so a phone row still fits.
-Both rows line up on the left (Khanh found a sideways offset between the rows too much); stacks get
-`vertical-align:bottom; margin-right:min(24px, 3vw);`. Each image glows and gets the click
-animation on its own.
+Three-column grid of small CAD images (Cypress Falls Science Olympiad), drawn by Khanh: a tall
+render in the left and right columns (2 rows high), and two wide renders stacked in the middle,
+the bottom one pushed right. Glow-stacks from `make_glow.py --height 140`, then:
+- outer `<span style='display:flex; align-items:flex-end; gap:min(28px, 4vw); line-height:0;'>`
+- row height `h = min(115px, 18vw)` (shrinks on phones); tall renders use
+  `height:calc(2 * h + 12px)`, the middle ones `height:h`
+- middle column `<span style='display:flex; flex-direction:column; align-items:flex-start; gap:12px; line-height:0;'>`,
+  its bottom stack with `margin-left:calc(0.7 * h)`
+Khanh found a big sideways offset between plain rows too much. Each image glows and gets the
+click animation on its own.
 
 ## 12. Interactive 3D model
 
