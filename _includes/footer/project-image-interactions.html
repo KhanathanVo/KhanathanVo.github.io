@@ -42,10 +42,11 @@
       show(onSkin(e.clientX, e.clientY));
       if (stats) {
         /* like a Minecraft tooltip: 30 px right of the cursor, vertically centred on it,
-           but stopping at the top/bottom edge of the window */
+           but stopping at the top/bottom and left/right edges of the window (scroll bar excluded) */
         var top = e.clientY - stats.offsetHeight / 2;
         top = Math.max(0, Math.min(top, window.innerHeight - stats.offsetHeight));
-        stats.style.left = (e.clientX + 30) + 'px'; stats.style.top = top + 'px';
+        var left = Math.max(0, Math.min(e.clientX + 30, document.documentElement.clientWidth - stats.offsetWidth));
+        stats.style.left = left + 'px'; stats.style.top = top + 'px';
       }
     });
     stack.addEventListener('mouseleave', function () { show(false); });
