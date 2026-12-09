@@ -6,10 +6,11 @@ date: 2024-05-01 # sets the order on the Archived Projects page (newest first)
 timeline: "August 2022 – May 2024"
 ---
 
-**Role:** Placeholder  
-**Tools:** Placeholder
+**Role:** Team Captain, Builder  
+**Tools:** Fusion 360 CAD, Woodworking, 3D Printing, Arduino 
 
 ## Overview
 
-- Placeholder bullet
-- Placeholder bullet
+- I don't talk about this that much these days, but I was actually captain of my high school's Science Olympiad Team.
+- We weren't the best team, but I was pretty good at building events
+- I managed to place 3 times at the Texas SciOly Statewide competition (Scrambler 2023 2nd, Robot Tour 2024 2nd, Optics 2024 4th)  
