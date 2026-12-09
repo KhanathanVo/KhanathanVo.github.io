@@ -1,0 +1,51 @@
+# Minecraft animations (Gaming History click)
+
+How the Side Projects click animation was built and how to change it. Scripts and their README
+are in `scripts/minecraftAnimations/`; the animation code is in
+`_includes/footer/project-image-interactions.html`.
+
+## What it does (project selection area only, never on the project page)
+
+1. Click the skin: the running avatar runs in from the right edge along the skin's feet and
+   stops when its front edge reaches the skin's legs (0.75 s), then turns and punches (0.25 s).
+   The run always takes 1 s, on any screen; the avatar is 0.3x the skin's height.
+2. At 0.7 s (`RUN.deathAt`) the glow switches off at once and the skin dies at double speed
+   (`DEATH.speed: 2`): red tint, falls backwards (perspective warp) with a 30 deg lean, one
+   delayed-knockback hop, lands, then vanishes into the smoke puff.
+3. The project opens when the smoke clears, about 2.2 s after the click.
+
+The Bed Wars profile card stays visible. The Back button stands the skin up again. Ctrl/Cmd-click
+opens a new tab with no animation; reduced-motion visitors skip it.
+
+## Choices Khanh made (keep them unless asked)
+
+- Name tag removed from the runner, dust kept.
+- Death falls **backwards** (away from the viewer), not sideways; the tilt and lean only ever
+  turn one way (a back-and-forth tilt looked wrong). One hop only: the delayed knockback.
+- No shake on punch. Glow off immediately at the death start.
+- Total click-to-page about 2.2 s.
+
+## Changing things
+
+| Want | Change |
+|---|---|
+| Death faster/slower | `DEATH.speed` (1 = the Pig Death clip's own speed) |
+| Death starts earlier/later | `RUN.deathAt` (ms after the click) |
+| Runner size | `0.3 * skinH / RUN.bodyH` in `runThenGo` |
+| Fall shape | the `DEATH` tracks: `[time ms, value, easing]`, at speed 1 |
+| A new runner or smoke video | rerun the scripts (see `scripts/minecraftAnimations/README.md`), paste the printed numbers |
+
+## Lessons
+
+- **Key out the background with a median plate** when the camera is fixed: it removes the wall,
+  sky, grass and shadow line in one go. A green-only key won't work when the "green screen" has
+  shading and sky.
+- **Time-based motion, not frame counting**: positions come from the render (`RUN_DX`), so the
+  feet don't slide; the run is stretched to 1 s and the first stride loops to start off-screen.
+- **Separate tracks for movement and tilt.** One easing for everything made the skin stall in
+  mid-air between key poses.
+- **Smoke at full 30 fps**; 15 fps visibly steps.
+- **Previews**: Playwright's video recorder is 25 fps and drops frames, which looks jerky. Use
+  `record-click-preview.js` (pauses the clock, steps 1/60 s). Its fake clock must be *paused*
+  (`clock.pauseAt`), otherwise it runs on in real time during slow screenshots.
+- Source videos stay out of the repo: the runner render shows a gaming username.

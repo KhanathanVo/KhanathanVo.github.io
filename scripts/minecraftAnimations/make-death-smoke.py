@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Cut the white death smoke out of a Minecraft mob-death clip filmed on a green floor.
 
-    python3 scripts/extract_death_smoke.py Pig_Death.mp4 /tmp/smoke/deathSmoke.png
+    python3 scripts/minecraftAnimations/make-death-smoke.py Pig_Death.mp4 /tmp/smoke/deathSmoke.png
 
 Makes two files (write them somewhere outside the repo first):
   deathSmoke.png   sprite sheet of the smoke on a transparent background; copy it to

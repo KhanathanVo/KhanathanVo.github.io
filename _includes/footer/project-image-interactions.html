@@ -57,7 +57,8 @@
      0.75 s of running and 0.25 s of turning and punching. 0.7 s after the click the skin starts
      to die (mcDeath below, at double speed) and the project opens once its smoke has cleared,
      about 2.2 s after the click. The frames come from a sprite sheet (runPunchSprites.png):
-     157 x 94 px each, 12 per row, 126 frames, cut from the Running Punch render at 30 fps.
+     157 x 94 px each, 12 per row, 126 frames, cut from the Running Punch render at 30 fps by
+     scripts/minecraftAnimations/make-runner-sprites.py, which also prints RUN and RUN_DX.
      RUN_DX[i] = left edge of frame i minus the avatar's final body centre, in sheet pixels,
      so the avatar crosses the screen at the same speed its feet move in the render. */
   var RUN = { w: 157, h: 94, cols: 12, n: 126, dy: -50, bodyH: 51,
@@ -102,7 +103,7 @@
        0.5-1.0 s   delayed knockback: one hop up and back (shrinking as it flies away from the
                    camera) while it keeps falling; lands on its back (78 deg) leaning 30 deg
        1.3 s       vanishes into smoke (deathSmoke.png, cut from the Pig Death clip by
-                   scripts/extract_death_smoke.py); done() runs when the smoke has cleared
+                   scripts/minecraftAnimations/make-death-smoke.py); done() runs when the smoke has cleared
      Each track: [time ms, value, easing to the next point]; x and y are fractions of the
      skin's height (negative = left / up).
      DEATH.speed plays all of it (the fall and the smoke) faster: 2 = twice as fast, so the skin

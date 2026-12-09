@@ -79,6 +79,7 @@ and usually ends with "merge". Explain results in plain language, without jargon
 | Image rules | `images/README.md` (read it before adding images) |
 | "Contents" list on long pages | `_includes/page-contents.html` (turned on with `toc: true`) |
 | 3D model viewer | `_includes/model-viewer.html` (references/layouts.md §12) |
+| Gaming History click animation | `scripts/minecraftAnimations/` + references/minecraft-animations.md |
 | WebP copies of images | `scripts/make-webp.py` (run by the deploy workflow) + `_plugins/webp-images.rb` |
 | Footer | `_includes/footer.html` (GitHub, LinkedIn, copyright only) |
 | Heading font | Space Grotesk, self-hosted in `assets/fonts/spaceGrotesk/` (`_sass/layout/_base.scss`) |
@@ -282,9 +283,12 @@ touch images or excerpts:
    avatar (`runPunchSprites.png`) run in from the right along the skin's feet and punch it (1 s on
    every screen). At 0.7 s (`RUN.deathAt`) the glow goes off at once and the skin dies like a
    Minecraft mob at double speed (`DEATH.speed`): red tint, falls backwards with a 30° lean,
-   delayed knockback hop, then the smoke puff (`deathSmoke.png`, made by
-   `scripts/extract_death_smoke.py`); the project opens when the smoke clears (~2.2 s). The Bed Wars card stays; the project page has no punch. The excerpt's
+   delayed knockback hop, then the smoke puff (`deathSmoke.png`); the project opens when the
+   smoke clears (~2.2 s). The Bed Wars card stays; the project page has no punch. The excerpt's
    `.mc-stack` carries `data-runner` / `data-smoke`, and the shadow layer has class `mc-shadow`.
+   The scripts that made the sprite sheets and records previews are in
+   `scripts/minecraftAnimations/`; how it works, Khanh's choices and how to change it:
+   references/minecraft-animations.md.
 
 Lessons that cost a broken deploy:
 - In inline scripts use `/* */` comments, never `//`: production HTML compression puts the
