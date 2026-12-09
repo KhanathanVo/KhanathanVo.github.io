@@ -2,6 +2,7 @@
      - Gaming History Minecraft skin: hovering the skin fades in its outline glow and shows the Bed Wars stats card at the cursor.
      - CAD images on the project lists: hovering the model fades in the same kind of outline glow.
      - Portfolio / Side Projects / Archived Projects lists: clicking a project image opens the project.
+       On Gaming History the Minecraft avatar first runs to the skin and punches it.
      Only the visible (non-transparent) pixels of an image count as "under the mouse". -->
 <script>
 (function () {
@@ -48,11 +49,73 @@
     stack.addEventListener('mouseleave', function () { show(false); });
   });
 
+  /* Gaming History (Side Projects list): clicking the skin makes the running Minecraft avatar
+     run in from the right edge of the window to the centre of the skin, punch it twice, and
+     then the project opens. The frames come from a sprite sheet (runPunchSprites.png):
+     157 x 94 px each, 12 per row, 126 frames, cut from the Running Punch render at 30 fps.
+     RUN_DX[i] = left edge of frame i minus the avatar's final body centre, in sheet pixels,
+     so the avatar crosses the screen at the same speed its feet move in the render. */
+  var RUN = { w: 157, h: 94, cols: 12, n: 126, dy: -50, punch: [116, 119], fps: 60 };
+  var RUN_DX = [1223,1223,1218,1208,1197,1185,1174,1163,1151,1140,1128,1117,1105,1093,1081,1070,1058,1046,1035,1023,1011,1000,988,977,965,954,942,930,918,906,894,882,870,858,846,833,821,808,795,783,770,757,744,732,719,707,694,682,670,658,646,634,622,610,598,586,575,563,551,539,526,514,502,489,477,464,452,439,426,413,401,388,375,363,350,338,325,313,301,289,277,265,253,242,230,218,207,195,184,172,161,150,138,127,115,103,91,79,67,55,43,31,19,7,-3,-13,-22,-30,-36,-40,-44,-45,-46,-45,-44,-42,-40,-38,-36,-34,-33,-32,-31,-31,-30,-30];
+  var runner = null;
+  /* [left, top, right, bottom] of an image's visible pixels, as fractions of its size */
+  function opaqueBox(img) {
+    var c = document.createElement('canvas'), w = c.width = img.naturalWidth, h = c.height = img.naturalHeight;
+    var ctx = c.getContext('2d'); ctx.drawImage(img, 0, 0);
+    var d = ctx.getImageData(0, 0, w, h).data, x0 = w, y0 = h, x1 = 0, y1 = 0;
+    for (var y = 0; y < h; y += 2) for (var x = 0; x < w; x += 2) {
+      if (d[(y * w + x) * 4 + 3] > 10) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+    }
+    return x1 < x0 ? [0, 0, 1, 1] : [x0 / w, y0 / h, x1 / w, y1 / h];
+  }
+  function runThenGo(stack, go) {
+    var sheet = stack._runSheet;
+    if (runner || !sheet || !sheet.complete || !sheet.naturalWidth ||
+        (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) { go(); return; }
+    var r = stack.getBoundingClientRect();
+    var s = Math.max(1, 2 * r.width / 300);              /* 2x on the 300 px wide skin */
+    /* aim at the centre of the skin's visible pixels (the image box also holds the profile card) */
+    var box = opaqueBox(stack.querySelector('.mc-skin'));
+    var cx = r.left + r.width * (box[0] + box[2]) / 2, cy = r.top + r.height * (box[1] + box[3]) / 2;
+    /* start on the last frame that is still fully off the right edge of the window */
+    var f0 = 0;
+    while (f0 < RUN.n - 1 && cx + RUN_DX[f0 + 1] * s > window.innerWidth) f0++;
+    runner = document.createElement('div');
+    runner.setAttribute('aria-hidden', 'true');
+    runner.style.cssText = 'position:fixed; left:0; top:0; z-index:2000; pointer-events:none; transition:none;' +
+      'image-rendering:pixelated; background-repeat:no-repeat;' +
+      'width:' + RUN.w * s + 'px; height:' + RUN.h * s + 'px;' +
+      'background-image:url(' + sheet.src + '); background-size:' + RUN.cols * RUN.w * s + 'px auto;';
+    document.body.appendChild(runner);
+    var start = null, shown = -1;
+    function frame(t) {
+      if (!runner) return;
+      if (start === null) start = t;
+      var i = Math.min(RUN.n - 1, f0 + Math.floor((t - start) / 1000 * RUN.fps));
+      if (i !== shown) {
+        shown = i;
+        runner.style.transform = 'translate(' + (cx + RUN_DX[i] * s) + 'px,' + (cy + RUN.dy * s) + 'px)';
+        runner.style.backgroundPosition = -(i % RUN.cols) * RUN.w * s + 'px ' + -Math.floor(i / RUN.cols) * RUN.h * s + 'px';
+        if (RUN.punch.indexOf(i) >= 0 && stack.animate) {
+          /* the skin jolts when a punch lands */
+          stack.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-6px) rotate(-1deg)' },
+                         { transform: 'translateX(4px)' }, { transform: 'translateX(0)' }], { duration: 160 });
+        }
+      }
+      if (i < RUN.n - 1) requestAnimationFrame(frame); else setTimeout(go, 120);
+    }
+    requestAnimationFrame(frame);
+  }
+  /* coming back with the browser's Back button: clear the avatar left from last time */
+  window.addEventListener('pageshow', function () { if (runner) { runner.remove(); runner = null; } });
+
   /* Project lists: clicking a project's image (visible pixels only) opens the project */
   document.querySelectorAll('.archive__item').forEach(function (item) {
     var link = item.querySelector('.archive__item-title a');
     var excerpt = item.querySelector('.archive__item-excerpt');
     if (!link || !excerpt) return;
+    var runStack = excerpt.querySelector('[data-runner]');
+    if (runStack) { runStack._runSheet = new Image(); runStack._runSheet.src = runStack.getAttribute('data-runner'); }
     var tests = [];
     excerpt.querySelectorAll('img:not(.no-click)').forEach(function (img) { tests.push(hitTester(img)); });
     if (!tests.length) return;
@@ -61,7 +124,9 @@
     excerpt.addEventListener('mouseleave', function () { excerpt.style.cursor = ''; });
     excerpt.addEventListener('click', function (e) {
       if (e.target.closest('a') || !onImage(e)) return;
-      if (e.ctrlKey || e.metaKey) window.open(link.href, '_blank'); else window.location.href = link.href;
+      if (e.ctrlKey || e.metaKey) { window.open(link.href, '_blank'); return; }
+      var go = function () { window.location.href = link.href; };
+      if (runStack) runThenGo(runStack, go); else go();
     });
   });
 })();
