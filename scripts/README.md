@@ -22,3 +22,9 @@ Requirements:
 
 The output is byte-reproducible for a given Pillow/font version and is committed
 to the repo, so the build itself does not need Pillow.
+
+## `minecraftAnimations/`
+
+Scripts for the Gaming History click animation on the Side Projects page (running avatar,
+punch, Minecraft-style death and smoke): `make-runner-sprites.py`, `make-death-smoke.py` and
+`record-click-preview.js`. See [`minecraftAnimations/README.md`](minecraftAnimations/README.md).
