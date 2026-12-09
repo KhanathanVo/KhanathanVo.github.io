@@ -2,7 +2,8 @@
      - Gaming History Minecraft skin: hovering the skin fades in its outline glow and shows the Bed Wars stats card at the cursor.
      - CAD images on the project lists: hovering the model fades in the same kind of outline glow.
      - Portfolio / Side Projects / Archived Projects lists: clicking a project image opens the project.
-       On Gaming History the Minecraft avatar first runs to the skin and punches it.
+       On Gaming History the Minecraft avatar first runs to the skin and punches it, and the skin
+       falls over and dies in a puff of smoke before the project opens.
      Only the visible (non-transparent) pixels of an image count as "under the mouse". -->
 <script>
 (function () {
@@ -37,6 +38,7 @@
     if (stats) document.body.appendChild(stats); /* move to <body> so no other page element can cover it */
     function show(on) { glow.style.transition = on ? 'opacity 0.5s' : 'opacity 1s'; glow.style.opacity = on ? '1' : '0'; if (stats) stats.style.display = on ? 'block' : 'none'; }
     stack.addEventListener('mousemove', function (e) {
+      if (stack._dying) return;                  /* no glow while the skin is dying */
       show(onSkin(e.clientX, e.clientY));
       if (stats) {
         /* like a Minecraft tooltip: 30 px right of the cursor, vertically centred on it,
@@ -51,8 +53,10 @@
 
   /* Gaming History (Side Projects list): clicking the skin makes the running Minecraft avatar
      run in from the right edge of the window along the skin's feet, stop when its front (left)
-     edge reaches the skin's legs, turn and punch, and then the project opens. The whole thing
-     takes 1 s on every screen: 0.75 s of running and 0.25 s of turning and punching. The frames come from a sprite sheet (runPunchSprites.png):
+     edge reaches the skin's legs, turn and punch. The run and punch take 1 s on every screen:
+     0.75 s of running and 0.25 s of turning and punching. When the first punch lands the skin
+     dies (mcDeath below) and the project opens once its smoke has cleared, about 3.9 s after
+     the click. The frames come from a sprite sheet (runPunchSprites.png):
      157 x 94 px each, 12 per row, 126 frames, cut from the Running Punch render at 30 fps.
      RUN_DX[i] = left edge of frame i minus the avatar's final body centre, in sheet pixels,
      so the avatar crosses the screen at the same speed its feet move in the render. */
@@ -60,6 +64,7 @@
               feet: 25,                     /* feet are 25 sheet px below the body centre */
               stopLeft: -38,                /* body's left edge when it stops (frame runEnd) */
               runEnd: 112, runMs: 750, totalMs: 1000,
+              hit: 116,                     /* frame where the first punch lands */
               loopStart: 2, loopLen: 7 };   /* frames 2-8 are one running stride */
   var RUN_DX = [1223,1223,1218,1208,1197,1185,1174,1163,1151,1140,1128,1117,1105,1093,1081,1070,1058,1046,1035,1023,1011,1000,988,977,965,954,942,930,918,906,894,882,870,858,846,833,821,808,795,783,770,757,744,732,719,707,694,682,670,658,646,634,622,610,598,586,575,563,551,539,526,514,502,489,477,464,452,439,426,413,401,388,375,363,350,338,325,313,301,289,277,265,253,242,230,218,207,195,184,172,161,150,138,127,115,103,91,79,67,55,43,31,19,7,-3,-13,-22,-30,-36,-40,-44,-45,-46,-45,-44,-42,-40,-38,-36,-34,-33,-32,-31,-31,-30,-30];
   var runner = null;
@@ -86,8 +91,112 @@
     }
     return [x0 / w, y0 / h, x1 / w, y1 / h, lx / w];
   }
+  /* Minecraft-style death for the Gaming History skin, timed like a pig dying in Minecraft:
+     the skin flashes red, falls over backwards (away from the viewer) while leaning 30 deg to
+     the side, is knocked up and back, then vanishes in a puff of smoke. A flat image can't
+     really turn in 3D, so the backward fall is a perspective warp: the picture tips back from
+     its feet like a playing card, its top getting shorter and narrower as it leans away.
+     The Bed Wars profile card above the skin is left alone.
+       0-0.27 s    turns red, stands still (the glow goes off at once)
+       0.27-0.5 s  falls about halfway back (40 deg) and starts to lean, where it stands
+       0.5-1.0 s   delayed knockback: one hop up and back (shrinking as it flies away from the
+                   camera) while it keeps falling; lands on its back (78 deg) leaning 30 deg
+       1.3 s       vanishes into smoke (deathSmoke.png, cut from the Pig Death clip by
+                   scripts/extract_death_smoke.py); done() runs when the smoke has cleared
+     Each track: [time ms, value, easing to the next point]; x and y are fractions of the
+     skin's height (negative = left / up).
+     SMOKE: frame size, frames, frames per row, fps, the mob's centre in a frame and its width
+     when it vanished (all in sheet pixels), from the .json the script writes. */
+  var SMOKE = { w: 220, h: 174, cols: 10, n: 52, fps: 30, cx: 107.1, cy: 153.4, mobW: 117.3 };
+  var DEATH = {
+    T: 1300,                                                    /* until the skin vanishes */
+    X: [[0, 0, 'linear'], [500, 0, 'ease-out'], [1000, -0.18, 'linear'], [1300, -0.18]],
+    Y: [[0, 0, 'linear'], [500, 0, 'ease-out'], [720, -0.32, 'ease-in'], [1000, -0.06, 'linear'], [1300, -0.06]],
+    S: [[0, 1, 'linear'], [500, 1, 'ease-out'], [1000, 0.52, 'linear'], [1300, 0.52]],
+    BACK: [[0, 0, 'linear'], [270, 0, 'ease-in'], [500, 40, 'ease-out'], [720, 48, 'ease-in'], [1000, 78, 'linear'], [1300, 78]],
+    LEAN: [[0, 0, 'linear'], [270, 0, 'ease-in'], [1000, -30, 'linear'], [1300, -30]]
+  };
+  function trackAt(list, t) {                                   /* value of a track at time t */
+    for (var i = 0; i < list.length - 1; i++) if (t <= list[i + 1][0]) {
+      var p = (t - list[i][0]) / (list[i + 1][0] - list[i][0]), e = list[i][2];
+      p = e === 'ease-in' ? p * p : e === 'ease-out' ? 1 - (1 - p) * (1 - p) : p;
+      return list[i][1] + (list[i + 1][1] - list[i][1]) * p;
+    }
+    return list[list.length - 1][1];
+  }
+  function mcDeath(stack, smoke, done) {
+    var skin = stack.querySelector('.mc-skin'), shadow = stack.querySelector('.mc-shadow');
+    var glow = stack.querySelector('.mc-glow'), D = DEATH, T = D.T;
+    stack._dying = true;
+    if (glow) { glow.style.transition = 'none'; glow.style.opacity = '0'; }   /* glow off at the punch */
+    var box = opaqueBox(skin);
+    /* red "hurt" copy of the skin, laid exactly over it */
+    var c = document.createElement('canvas'), w = c.width = skin.naturalWidth, h = c.height = skin.naturalHeight;
+    var ctx = c.getContext('2d'); ctx.drawImage(skin, 0, 0);
+    ctx.globalCompositeOperation = 'source-atop'; ctx.fillStyle = 'rgba(255,0,0,0.35)'; ctx.fillRect(0, 0, w, h);
+    c.className = 'no-click'; c.setAttribute('aria-hidden', 'true');
+    c.style.cssText = skin.style.cssText + ';opacity:0;pointer-events:none;transition:none;';
+    skin.parentNode.insertBefore(c, skin.nextSibling);
+    var r = stack.getBoundingClientRect(), H = r.height * (box[3] - box[1]);
+    var ox = (box[0] + box[2]) / 2, oy = box[3];                /* feet, as fractions */
+    var origin = ox * 100 + '% ' + oy * 100 + '%', anims = [];
+    /* positions sampled every 60th of a second */
+    var ts = [];
+    for (var t = 0; t < T; t += 1000 / 60) ts.push(t);
+    ts.push(T);
+    function animate(el, frames) { anims.push(el.animate(frames, { duration: T, fill: 'forwards' })); }
+    function fly(el, yMax) {                                    /* knocked up and back, shrinking */
+      el.style.transition = 'none'; el.style.transformOrigin = origin;
+      animate(el, ts.map(function (t) {
+        return { offset: t / T, translate: trackAt(D.X, t) * H + 'px ' + Math.max(trackAt(D.Y, t), yMax) * H + 'px',
+                 scale: String(trackAt(D.S, t)) };
+      }));
+    }
+    [skin, c].forEach(function (el) {
+      fly(el, -10);
+      animate(el, ts.map(function (t) {                         /* fall back + lean (perspective = 3 skin heights) */
+        return { offset: t / T, transform: 'perspective(' + 3 * H + 'px) rotateZ(' + trackAt(D.LEAN, t) + 'deg) rotateX(' + trackAt(D.BACK, t) + 'deg)' };
+      }));
+    });
+    animate(c, [{ opacity: 0 }, { opacity: 1, offset: 270 / T }, { opacity: 1 }]);
+    if (shadow) fly(shadow, -0.06);           /* the shadow stays on the ground, shrinking as the skin flies back */
+    var sm = null, timer;
+    stack._undoDeath = function () {          /* stand the skin back up (Back button) */
+      clearTimeout(timer); anims.forEach(function (a) { a.cancel(); });
+      [skin, shadow].forEach(function (el) { if (el) el.style.visibility = ''; });
+      c.remove(); if (sm) sm.remove();
+      if (glow) glow.style.transition = 'opacity 1s';
+      stack._dying = false; stack._undoDeath = null;
+    };
+    timer = setTimeout(function () {
+      [skin, c, shadow].forEach(function (el) { if (el) el.style.visibility = 'hidden'; });
+      /* centre of the fallen skin on screen: half its squashed height up from the feet, along the lean */
+      var L = H * trackAt(D.S, T), lean = trackAt(D.LEAN, T) * Math.PI / 180;
+      var up = L * Math.cos(trackAt(D.BACK, T) * Math.PI / 180) / 2;
+      var cx = r.left + ox * r.width + trackAt(D.X, T) * H + up * Math.sin(lean);
+      var cy = r.top + oy * r.height + trackAt(D.Y, T) * H - up * Math.cos(lean);
+      var M = SMOKE, k = L / M.mobW;
+      sm = document.createElement('div');
+      sm.setAttribute('aria-hidden', 'true');
+      sm.style.cssText = 'position:fixed; left:0; top:0; z-index:2000; pointer-events:none; transition:none;' +
+        'background-repeat:no-repeat; background-image:url(' + smoke.src + ');' +
+        'width:' + M.w * k + 'px; height:' + M.h * k + 'px; background-size:' + M.cols * M.w * k + 'px auto;' +
+        'transform:translate(' + (cx - M.cx * k) + 'px,' + (cy - M.cy * k) + 'px);';
+      document.body.appendChild(sm);
+      var start = null;
+      function puff(t) {
+        if (!sm) return;
+        if (start === null) start = t;
+        var i = Math.floor((t - start) / 1000 * M.fps);
+        if (i >= M.n) { sm.style.display = 'none'; done(); return; }
+        sm.style.backgroundPosition = -(i % M.cols) * M.w * k + 'px ' + -Math.floor(i / M.cols) * M.h * k + 'px';
+        requestAnimationFrame(puff);
+      }
+      requestAnimationFrame(puff);
+    }, T);
+  }
   function runThenGo(stack, go) {
-    var sheet = stack._runSheet;
+    var sheet = stack._runSheet, smoke = stack._smokeSheet;
     if (runner || !sheet || !sheet.complete || !sheet.naturalWidth ||
         (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) { go(); return; }
     var r = stack.getBoundingClientRect();
@@ -109,7 +218,7 @@
       'width:' + RUN.w * s + 'px; height:' + RUN.h * s + 'px;' +
       'background-image:url(' + sheet.src + '); background-size:' + RUN.cols * RUN.w * s + 'px auto;';
     document.body.appendChild(runner);
-    var start = null, shown = -1;
+    var start = null, shown = -1, hit = false;
     function frame(t) {
       if (!runner) return;
       if (start === null) start = t;
@@ -123,12 +232,20 @@
         runner.style.transform = 'translate(' + (cx + fr[1] * s) + 'px,' + (cy + RUN.dy * s) + 'px)';
         runner.style.backgroundPosition = -(i % RUN.cols) * RUN.w * s + 'px ' + -Math.floor(i / RUN.cols) * RUN.h * s + 'px';
       }
-      if (el < RUN.totalMs) requestAnimationFrame(frame); else go();
+      if (!hit && v >= RUN.hit) {                /* punch lands: the skin dies, then the page opens */
+        hit = true;
+        if (smoke && smoke.complete && smoke.naturalWidth) mcDeath(stack, smoke, go); else go();
+      }
+      if (el < RUN.totalMs) requestAnimationFrame(frame);   /* then it stays on its last frame */
     }
     requestAnimationFrame(frame);
   }
-  /* coming back with the browser's Back button: clear the avatar left from last time */
-  window.addEventListener('pageshow', function () { if (runner) { runner.remove(); runner = null; } });
+  /* coming back with the browser's Back button: clear the avatar and smoke left from last
+     time and stand the skin back up */
+  window.addEventListener('pageshow', function () {
+    if (runner) { runner.remove(); runner = null; }
+    document.querySelectorAll('.mc-stack').forEach(function (st) { if (st._undoDeath) st._undoDeath(); });
+  });
 
   /* Project lists: clicking a project's image (visible pixels only) opens the project */
   document.querySelectorAll('.archive__item').forEach(function (item) {
@@ -136,7 +253,10 @@
     var excerpt = item.querySelector('.archive__item-excerpt');
     if (!link || !excerpt) return;
     var runStack = excerpt.querySelector('[data-runner]');
-    if (runStack) { runStack._runSheet = new Image(); runStack._runSheet.src = runStack.getAttribute('data-runner'); }
+    if (runStack) {
+      runStack._runSheet = new Image(); runStack._runSheet.src = runStack.getAttribute('data-runner');
+      runStack._smokeSheet = new Image(); runStack._smokeSheet.src = runStack.getAttribute('data-smoke');
+    }
     var tests = [];
     excerpt.querySelectorAll('img:not(.no-click)').forEach(function (img) { tests.push(hitTester(img)); });
     if (!tests.length) return;
