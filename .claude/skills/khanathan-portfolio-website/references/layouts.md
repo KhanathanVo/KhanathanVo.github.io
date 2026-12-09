@@ -165,6 +165,12 @@ Two small images in a row: each `style='height:150px; width:auto; display:inline
 
 CAD render with a hover glow: the `<span class='glow-stack'>…</span>` that `scripts/make_glow.py`
 prints. Paste it as is; the percentages in the glow's style line it up with the render.
+Offset 2×2 grid of small CAD images (Cypress Falls Science Olympiad): two
+`<span style='display:block; line-height:0; …'>` rows, each holding two glow-stacks made with
+`make_glow.py --height 140`, with `height:min(140px, 20vw)` on the render so a phone row still fits.
+The bottom row is pushed right with `margin-left:min(70px, 8vw)`; stacks get
+`vertical-align:bottom; margin-right:min(24px, 3vw);`. Each image glows and gets the click
+animation on its own.
 
 ## 12. Interactive 3D model
 
