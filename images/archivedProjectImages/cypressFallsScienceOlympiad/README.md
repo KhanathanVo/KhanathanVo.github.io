@@ -41,19 +41,20 @@ All images in this folder (made by `scripts/make-image-readmes.py`; rerun it aft
 <tr>
 <td align="center" valign="bottom"><a href="towerOnScale.jpg"><img src="towerOnScale.jpg" height="220" alt="towerOnScale.jpg"></a><br><sub>towerOnScale.jpg</sub></td>
 <td align="center" valign="bottom"><a href="towerTestThumbnail.jpg"><img src="towerTestThumbnail.jpg" width="220" alt="towerTestThumbnail.jpg"></a><br><sub>towerTestThumbnail.jpg</sub></td>
-<td align="center" valign="bottom"><a href="robotTourVehicleCad/robotTourVehicleCad.png"><img src="robotTourVehicleCad/robotTourVehicleCad.png" width="220" alt="robotTourVehicleCad/robotTourVehicleCad.png"></a><br><sub>robotTourVehicleCad.png</sub></td>
+<td align="center" valign="bottom"><a href="wrightStuffPlane.jpg"><img src="wrightStuffPlane.jpg" height="220" alt="wrightStuffPlane.jpg"></a><br><sub>wrightStuffPlane.jpg</sub></td>
 </tr>
 <tr>
+<td align="center" valign="bottom"><a href="robotTourVehicleCad/robotTourVehicleCad.png"><img src="robotTourVehicleCad/robotTourVehicleCad.png" width="220" alt="robotTourVehicleCad/robotTourVehicleCad.png"></a><br><sub>robotTourVehicleCad.png</sub></td>
 <td align="center" valign="bottom"><a href="robotTourVehicleCad/robotTourVehicleCadGlow.png"><img src="robotTourVehicleCad/robotTourVehicleCadGlow.png" width="220" alt="robotTourVehicleCad/robotTourVehicleCadGlow.png"></a><br><sub>robotTourVehicleCadGlow.png</sub></td>
 <td align="center" valign="bottom"><a href="scramblerCarCad/scramblerCarCad.png"><img src="scramblerCarCad/scramblerCarCad.png" width="220" alt="scramblerCarCad/scramblerCarCad.png"></a><br><sub>scramblerCarCad.png</sub></td>
-<td align="center" valign="bottom"><a href="scramblerCarCad/scramblerCarCadGlow.png"><img src="scramblerCarCad/scramblerCarCadGlow.png" width="220" alt="scramblerCarCad/scramblerCarCadGlow.png"></a><br><sub>scramblerCarCadGlow.png</sub></td>
 </tr>
 <tr>
+<td align="center" valign="bottom"><a href="scramblerCarCad/scramblerCarCadGlow.png"><img src="scramblerCarCad/scramblerCarCadGlow.png" width="220" alt="scramblerCarCad/scramblerCarCadGlow.png"></a><br><sub>scramblerCarCadGlow.png</sub></td>
 <td align="center" valign="bottom"><a href="scramblerLauncherCad/scramblerLauncherCad.png"><img src="scramblerLauncherCad/scramblerLauncherCad.png" height="220" alt="scramblerLauncherCad/scramblerLauncherCad.png"></a><br><sub>scramblerLauncherCad.png</sub></td>
 <td align="center" valign="bottom"><a href="scramblerLauncherCad/scramblerLauncherCadGlow.png"><img src="scramblerLauncherCad/scramblerLauncherCadGlow.png" height="220" alt="scramblerLauncherCad/scramblerLauncherCadGlow.png"></a><br><sub>scramblerLauncherCadGlow.png</sub></td>
-<td align="center" valign="bottom"><a href="towerJigCad/towerJigCad.png"><img src="towerJigCad/towerJigCad.png" height="220" alt="towerJigCad/towerJigCad.png"></a><br><sub>towerJigCad.png</sub></td>
 </tr>
 <tr>
+<td align="center" valign="bottom"><a href="towerJigCad/towerJigCad.png"><img src="towerJigCad/towerJigCad.png" height="220" alt="towerJigCad/towerJigCad.png"></a><br><sub>towerJigCad.png</sub></td>
 <td align="center" valign="bottom"><a href="towerJigCad/towerJigCadGlow.png"><img src="towerJigCad/towerJigCadGlow.png" height="220" alt="towerJigCad/towerJigCadGlow.png"></a><br><sub>towerJigCadGlow.png</sub></td>
 </tr>
 </table>
