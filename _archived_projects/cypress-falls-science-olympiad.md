@@ -27,7 +27,7 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- This was at the Scioly Texas state competition in 2024
+- This was at the Scioly Texas state competition in 2024 (2nd!)
 - My robot was pretty close to the target point (<10 cm) and ~1 second off the target time
 - This was actually really lucky, this thing had 1 encoder on each wheel that couldn’t actually accurately count the number of rotations
 - I just spent a looooong time manually calibrating this thing, and every time a battery was switched, or we moved locations, the vehicle was no longer able to drive straight
@@ -81,12 +81,12 @@ timeline: "August 2022 – May 2024"
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
     <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerStateRun.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerStateRunThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Scrambler run at the 2023 Texas state competition (2nd place)" style="display:block; width:100%; height:auto;"></video>
-    <em style="font-size:0.85em;">Scrambler run at the 2023 Texas state competition (2nd place)</em>
+    <em style="font-size:0.85em;">Scrambler run at the 2023 Texas state competition</em>
   </div>
 </div>
 
-- Placeholder bullet
-- Placeholder bullet
+- This was my run at the 2023 State competition
+- The launcher uses a spring to store the energy from the falling mass, then uses that spring to launch the car once all the gravitational potential energy is used
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:0.8123 1 0; min-width:0; text-align:center;">
@@ -102,12 +102,14 @@ timeline: "August 2022 – May 2024"
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
   <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
     <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerLauncher.jpg" alt="Assembled Scrambler launcher" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Assembled Scrambler launcher</em>
+    <em style="font-size:0.85em;">Folded Scrambler launcher</em>
   </div>
 </div>
 
-- Placeholder bullet
-- Placeholder bullet
+- For the 2024 season I super over engineered the launcher
+- It features a 1:2 pulley system (mechanical disadvantage?). This allowed the mass to pull the spring back double the original distance
+- It also had long aluminum rails that bearings on the car rode on before being released. These guided the vehicle along until being released from the spring
+- A lever was used to hold onto the car before the mass released it
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
@@ -120,8 +122,8 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- Placeholder bullet
-- Placeholder bullet
+- The car I used this year was fully 3d printed.
+- It used a threaded rod with a wingnut on it to precisely control the stopping distance. As the 
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
