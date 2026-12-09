@@ -50,12 +50,16 @@
   });
 
   /* Gaming History (Side Projects list): clicking the skin makes the running Minecraft avatar
-     run in from the right edge of the window to a point a quarter of the way up from the bottom
-     of the skin, punch it twice, and then the project opens. The frames come from a sprite sheet (runPunchSprites.png):
+     run in from the right edge of the window along the skin's feet, stop when its front (left)
+     edge reaches the skin's legs, turn and punch, and then the project opens. The whole thing
+     takes 1 s on every screen: 0.75 s of running and 0.25 s of turning and punching. The frames come from a sprite sheet (runPunchSprites.png):
      157 x 94 px each, 12 per row, 126 frames, cut from the Running Punch render at 30 fps.
      RUN_DX[i] = left edge of frame i minus the avatar's final body centre, in sheet pixels,
      so the avatar crosses the screen at the same speed its feet move in the render. */
-  var RUN = { w: 157, h: 94, cols: 12, n: 126, dy: -50, bodyH: 51, fps: 60,
+  var RUN = { w: 157, h: 94, cols: 12, n: 126, dy: -50, bodyH: 51,
+              feet: 25,                     /* feet are 25 sheet px below the body centre */
+              stopLeft: -38,                /* body's left edge when it stops (frame runEnd) */
+              runEnd: 112, runMs: 750, totalMs: 1000,
               loopStart: 2, loopLen: 7 };   /* frames 2-8 are one running stride */
   var RUN_DX = [1223,1223,1218,1208,1197,1185,1174,1163,1151,1140,1128,1117,1105,1093,1081,1070,1058,1046,1035,1023,1011,1000,988,977,965,954,942,930,918,906,894,882,870,858,846,833,821,808,795,783,770,757,744,732,719,707,694,682,670,658,646,634,622,610,598,586,575,563,551,539,526,514,502,489,477,464,452,439,426,413,401,388,375,363,350,338,325,313,301,289,277,265,253,242,230,218,207,195,184,172,161,150,138,127,115,103,91,79,67,55,43,31,19,7,-3,-13,-22,-30,-36,-40,-44,-45,-46,-45,-44,-42,-40,-38,-36,-34,-33,-32,-31,-31,-30,-30];
   var runner = null;
@@ -66,7 +70,8 @@
     var k = Math.ceil((RUN.loopStart - v) / RUN.loopLen), f = v + k * RUN.loopLen;
     return [f, RUN_DX[f] + k * (RUN_DX[RUN.loopStart] - RUN_DX[RUN.loopStart + RUN.loopLen])];
   }
-  /* [left, top, right, bottom] of an image's visible pixels, as fractions of its size */
+  /* [left, top, right, bottom, legsRight] of an image's visible pixels, as fractions of its
+     size; legsRight is the right edge of the bottom quarter only (the legs) */
   function opaqueBox(img) {
     var c = document.createElement('canvas'), w = c.width = img.naturalWidth, h = c.height = img.naturalHeight;
     var ctx = c.getContext('2d'); ctx.drawImage(img, 0, 0);
@@ -74,7 +79,12 @@
     for (var y = 0; y < h; y += 2) for (var x = 0; x < w; x += 2) {
       if (d[(y * w + x) * 4 + 3] > 10) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
     }
-    return x1 < x0 ? [0, 0, 1, 1] : [x0 / w, y0 / h, x1 / w, y1 / h];
+    if (x1 < x0) return [0, 0, 1, 1, 1];
+    var lx = x0;
+    for (y = Math.floor(y1 - (y1 - y0) / 4); y <= y1; y += 2) for (x = x0; x <= x1; x += 2) {
+      if (d[(y * w + x) * 4 + 3] > 10 && x > lx) lx = x;
+    }
+    return [x0 / w, y0 / h, x1 / w, y1 / h, lx / w];
   }
   function runThenGo(stack, go) {
     var sheet = stack._runSheet;
@@ -84,9 +94,10 @@
     /* the skin's visible pixels (the image box also holds the profile card) */
     var box = opaqueBox(stack.querySelector('.mc-skin'));
     var skinH = r.height * (box[3] - box[1]);
-    var s = 0.25 * skinH / RUN.bodyH;                     /* avatar is 1/4 of the skin's height */
-    /* aim: horizontal centre of the skin, a quarter of the way up from its bottom */
-    var cx = r.left + r.width * (box[0] + box[2]) / 2, cy = r.top + r.height * box[3] - 0.25 * skinH;
+    var s = 0.3 * skinH / RUN.bodyH;                      /* avatar is 0.3x the skin's height */
+    /* end position (body centre): feet level with the skin's feet, and front edge touching the
+       skin's legs at the moment it stops running */
+    var cx = r.left + r.width * box[4] - RUN.stopLeft * s, cy = r.top + r.height * box[3] - RUN.feet * s;
     /* start on the last frame that is still fully off the right edge of the window */
     var W = window.innerWidth, f0 = 0;
     if (cx + runFrame(0)[1] * s > W) { while (f0 < RUN.n - 1 && cx + runFrame(f0 + 1)[1] * s > W) f0++; }
@@ -102,14 +113,17 @@
     function frame(t) {
       if (!runner) return;
       if (start === null) start = t;
-      var v = Math.min(RUN.n - 1, f0 + Math.floor((t - start) / 1000 * RUN.fps));
+      /* 0.75 s from the start frame to the stop, then 0.25 s for the turn and punch */
+      var el = t - start, v;
+      if (el < RUN.runMs) v = f0 + Math.floor(el / RUN.runMs * (RUN.runEnd - f0));
+      else v = Math.min(RUN.n - 1, RUN.runEnd + Math.floor((el - RUN.runMs) / (RUN.totalMs - RUN.runMs) * (RUN.n - 1 - RUN.runEnd)));
       if (v !== shown) {
         shown = v;
         var fr = runFrame(v), i = fr[0];
         runner.style.transform = 'translate(' + (cx + fr[1] * s) + 'px,' + (cy + RUN.dy * s) + 'px)';
         runner.style.backgroundPosition = -(i % RUN.cols) * RUN.w * s + 'px ' + -Math.floor(i / RUN.cols) * RUN.h * s + 'px';
       }
-      if (v < RUN.n - 1) requestAnimationFrame(frame); else setTimeout(go, 120);
+      if (el < RUN.totalMs) requestAnimationFrame(frame); else go();
     }
     requestAnimationFrame(frame);
   }
