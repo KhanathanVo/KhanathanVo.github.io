@@ -37,6 +37,9 @@ opens a new tab with no animation; reduced-motion visitors skip it.
 - Hatchling: runner stops 1/3 from the model's left (`data-run-to`), not the middle.
 - Every CAD image gets the same run, punch and death (asked for after a ground-shadow idea under
   the CAD images was tried and dropped: "the shadows look bad").
+- The runner faces left from sheet frame 114 to the end of the punch (frames 114-125 are mirrored
+  around the body's middle). The skin falls over to the left, so a left-facing punch "looks more
+  fluid". `make-runner-sprites.py --mirror-from 114` (the default) bakes this into the sheet.
 
 ## Changing things
 

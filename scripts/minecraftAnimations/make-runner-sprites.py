@@ -58,6 +58,8 @@ def main():
     ap.add_argument('--threshold', type=int, default=28, help='difference from the plate that counts as avatar')
     ap.add_argument('--first', type=int, default=56, help='first frame in the sheet (avatar fully in view)')
     ap.add_argument('--last', type=int, default=306, help='last frame in the sheet (punch finished)')
+    ap.add_argument('--mirror-from', type=int, default=114,
+                    help='sheet frame from which the avatar is mirrored to face left (the end of the punch)')
     args = ap.parse_args()
     Y0, Y1 = args.band
     W, H = args.width, args.height
@@ -146,8 +148,18 @@ def main():
     ty0, ty1, tx0, tx1 = yy.min(), yy.max() + 1, xx.min(), xx.max() + 1
     w, h, cols = tx1 - tx0, ty1 - ty0, 12
     sheet = Image.new('RGBA', (cols * w, -(-len(F) // cols) * h), (0, 0, 0, 0))
+    # frames from --mirror-from on are flipped left-right around the body's middle in that frame,
+    # so the avatar punches facing left, towards where the skin falls over (Khanh's choice)
+    m0 = crops[F[args.mirror_from]][ty0:ty1, tx0:tx1]
+    mx = np.where(body_mask(m0[..., :3], m0[..., 3] > 0))[1]
+    axis = int(round((mx.min() + mx.max()) / 2))
     for k, i in enumerate(F):
-        sheet.paste(Image.fromarray(crops[i][ty0:ty1, tx0:tx1]), ((k % cols) * w, (k // cols) * h))
+        cell = Image.fromarray(crops[i][ty0:ty1, tx0:tx1])
+        if k >= args.mirror_from:
+            flipped = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+            flipped.paste(cell.transpose(Image.FLIP_LEFT_RIGHT), (2 * axis - (w - 1), 0))
+            cell = flipped
+        sheet.paste(cell, ((k % cols) * w, (k // cols) * h))
     os.makedirs(os.path.dirname(os.path.abspath(args.out_png)), exist_ok=True)
     sheet.quantize(colors=256, method=Image.Quantize.FASTOCTREE).save(args.out_png, optimize=True)
 
