@@ -17,38 +17,6 @@ timeline: "August 2022 – May 2024"
 
 ## Robot Tour
 
-- Placeholder bullet
-- Placeholder bullet
-
-<div style="display:flex; gap:15px; margin-bottom:15px;">
-  <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourVehicleCad/robotTourVehicleCad.png" alt="Placeholder image description" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
-  </div>
-  <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourVehiclePrototypeCad.png" alt="Placeholder image description" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
-  </div>
-  <div style="flex:1 1 0; min-width:0;"></div>
-</div>
-
-<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
-  <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourVehicle.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
-  </div>
-  <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourVehiclePrototype.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
-  </div>
-</div>
-<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:320px; margin-left:auto; margin-right:auto;">
-  <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourMecanumTest.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
-  </div>
-</div>
-
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
     <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourStateRun2024.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourStateRun2024Thumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
@@ -56,46 +24,111 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-## Scrambler
-
 - Placeholder bullet
 - Placeholder bullet
 
-<div style="display:flex; gap:15px; margin-bottom:15px;">
-  <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerLauncherCad/scramblerLauncherCad.png" alt="Placeholder image description" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
+  <div style="flex:1.0343 1 0; min-width:0; text-align:center;">
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourVehicleCad/robotTourVehicleCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Placeholder caption</em>
   </div>
-  <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCarCad/scramblerCarCad.png" alt="Placeholder image description" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
-  </div>
-  <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerLeverCad.png" alt="Placeholder image description" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
+  <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourMecanumTest.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Placeholder caption</em>
   </div>
 </div>
 
+- Placeholder bullet
+- Placeholder bullet
+
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:320px; margin-left:auto; margin-right:auto;">
+  <div style="flex:0.5625 1 0; min-width:0; text-align:center;">
+    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourMagnetometerTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourMagnetometerTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
+    <em style="font-size:0.85em;">Placeholder caption</em>
+  </div>
+</div>
+
+- Placeholder bullet
+- Placeholder bullet
+
+### Old Prototypes
+
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
+  <div style="flex:1.8024 1 0; min-width:0; text-align:center;">
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourVehiclePrototypeCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Placeholder caption</em>
+  </div>
+  <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourVehiclePrototype.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Placeholder caption</em>
+  </div>
+</div>
+
+- Placeholder bullet
+- Placeholder bullet
+
+## Scrambler
+
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
+  <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
+    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerStateRun.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerStateRunThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
+    <em style="font-size:0.85em;">Placeholder caption</em>
+  </div>
+</div>
+
+- Placeholder bullet
+- Placeholder bullet
+
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
+  <div style="flex:0.8123 1 0; min-width:0; text-align:center;">
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerLauncherCad/scramblerLauncherCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Placeholder caption</em>
+  </div>
+  <div style="flex:1.6940 1 0; min-width:0; text-align:center;">
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerLeverCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Placeholder caption</em>
+  </div>
+</div>
+
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
   <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
     <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerLauncher.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Placeholder caption</em>
   </div>
+</div>
+
+- Placeholder bullet
+- Placeholder bullet
+
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
     <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCar.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Placeholder caption</em>
   </div>
-</div>
-<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
-  <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/metalFrameCar.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
+  <div style="flex:1.6697 1 0; min-width:0; text-align:center;">
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCarCad/scramblerCarCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Placeholder caption</em>
   </div>
 </div>
 
+- Placeholder bullet
+- Placeholder bullet
+
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:320px; margin-left:auto; margin-right:auto;">
+  <div style="flex:0.5625 1 0; min-width:0; text-align:center;">
+    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCarBrakeTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCarBrakeTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
+    <em style="font-size:0.85em;">Placeholder caption</em>
+  </div>
+</div>
+
+- Placeholder bullet
+- Placeholder bullet
+
+### Old Build
+
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
-  <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
-    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerStateRun.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerStateRunThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
+  <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/metalFrameCar.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Placeholder caption</em>
   </div>
   <div style="flex:0.5625 1 0; min-width:0; text-align:center;">
@@ -103,37 +136,43 @@ timeline: "August 2022 – May 2024"
     <em style="font-size:0.85em;">Placeholder caption</em>
   </div>
 </div>
-<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
-  <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
-    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerRun2024.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerRun2024Thumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
-    <em style="font-size:0.85em;">Placeholder caption</em>
-  </div>
-  <div style="flex:0.5625 1 0; min-width:0; text-align:center;">
-    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCarBrakeTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/scramblerCarBrakeTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
-    <em style="font-size:0.85em;">Placeholder caption</em>
-  </div>
-</div>
+
+- Placeholder bullet
+- Placeholder bullet
 
 ## Tower
 
-- Placeholder bullet
-- Placeholder bullet
-
-<div style="display:flex; gap:15px; margin-bottom:15px;">
-  <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerJigCad/towerJigCad.png" alt="Placeholder image description" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:560px; margin-left:auto; margin-right:auto;">
+  <div style="flex:0.3333 1 0; min-width:0; text-align:center;">
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerJigCad/towerJigCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Placeholder caption</em>
   </div>
-  <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/balsaStripperCad.png" alt="Placeholder image description" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
-  </div>
-  <div style="flex:1 1 0; min-width:0;"></div>
-</div>
-
-<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
     <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerBuild.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Placeholder caption</em>
+  </div>
+</div>
+
+- Placeholder bullet
+- Placeholder bullet
+
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
+  <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
+    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
+    <em style="font-size:0.85em;">Placeholder caption</em>
+  </div>
+  <div style="flex:0.9531 1 0; min-width:0; text-align:center;">
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerBreaking.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Placeholder caption</em>
+  </div>
+</div>
+
+- Placeholder bullet
+- Placeholder bullet
+
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
+  <div style="flex:1.3368 1 0; min-width:0; text-align:center;">
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/balsaStripperCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Placeholder caption</em>
   </div>
   <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
@@ -141,38 +180,40 @@ timeline: "August 2022 – May 2024"
     <em style="font-size:0.85em;">Placeholder caption</em>
   </div>
 </div>
-<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:320px; margin-left:auto; margin-right:auto;">
-  <div style="flex:0.9531 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerBreaking.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
-  </div>
-</div>
 
-<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
-  <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
-    <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Placeholder video description" style="display:block; width:100%; height:auto;"></video>
-    <em style="font-size:0.85em;">Placeholder caption</em>
-  </div>
-</div>
+- Placeholder bullet
+- Placeholder bullet
 
 ## Other
 
 - Placeholder bullet
 - Placeholder bullet
 
-<div style="display:flex; gap:15px; margin-bottom:15px;">
-  <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/opticsSquareGuidesCad.png" alt="Placeholder image description" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
+  <div style="flex:2.2849 1 0; min-width:0; text-align:center;">
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/opticsSquareGuidesCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Placeholder caption</em>
   </div>
-  <div style="flex:1 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/opticsAngleGuidesCad.png" alt="Placeholder image description" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
+  <div style="flex:2.1720 1 0; min-width:0; text-align:center;">
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/opticsAngleGuidesCad.png" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Placeholder caption</em>
   </div>
-  <div style="flex:1 1 0; min-width:0;"></div>
 </div>
 
-<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
+- Placeholder bullet
+- Placeholder bullet
+
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:320px; margin-left:auto; margin-right:auto;">
+  <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
+    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/wrightStuffPlane.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
+    <em style="font-size:0.85em;">Placeholder caption</em>
+  </div>
+</div>
+
+- Placeholder bullet
+- Placeholder bullet
+
+<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:420px; margin-left:auto; margin-right:auto;">
   <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
     <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/cardboardBoat.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Placeholder caption</em>
@@ -182,12 +223,9 @@ timeline: "August 2022 – May 2024"
     <em style="font-size:0.85em;">Placeholder caption</em>
   </div>
 </div>
-<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:320px; margin-left:auto; margin-right:auto;">
-  <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
-    <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/wrightStuffPlane.jpg" alt="Placeholder image description" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Placeholder caption</em>
-  </div>
-</div>
+
+- Placeholder bullet
+- Placeholder bullet
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
   <div style="flex:1.7600 1 0; min-width:0; text-align:center;">
@@ -195,3 +233,6 @@ timeline: "August 2022 – May 2024"
     <em style="font-size:0.85em;">Placeholder caption</em>
   </div>
 </div>
+
+- Placeholder bullet
+- Placeholder bullet
