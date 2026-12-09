@@ -172,7 +172,9 @@ the bottom one pushed right. Glow-stacks from `make_glow.py --height 140`, then:
 - row height `h = min(115px, 18vw)` (shrinks on phones); tall renders use
   `height:calc(2 * h + 12px)`, the middle ones `height:h`
 - middle column `<span style='display:flex; flex-direction:column; align-items:flex-start; gap:12px; line-height:0;'>`,
-  its bottom stack with `margin-left:calc(0.7 * h)`
+  its bottom stack with `margin-left:calc(0.7 * h)`; the top stack (Scrambler car) with
+  `margin-left:calc(-1 * min(28px, 4vw) - 0.893 * h)`, which puts the middle of the car right above the
+  launcher's right edge (Khanh's request), over the launcher's empty top-right corner without touching it
 Khanh found a big sideways offset between plain rows too much. Each image glows and gets the
 click animation on its own.
 
