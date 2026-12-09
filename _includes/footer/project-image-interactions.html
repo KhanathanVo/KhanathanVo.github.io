@@ -188,7 +188,7 @@
       var M = SMOKE, k = big * at(D.S, T) / M.mobW;
       sm = document.createElement('div');
       sm.setAttribute('aria-hidden', 'true');
-      sm.style.cssText = 'position:fixed; left:0; top:0; z-index:2000; pointer-events:none; transition:none;' +
+      sm.style.cssText = 'position:fixed; left:0; top:0; z-index:1999; pointer-events:none; transition:none;' +   /* just under the runner */
         'background-repeat:no-repeat; background-image:url(' + smoke.src + ');' +
         'width:' + M.w * k + 'px; height:' + M.h * k + 'px; background-size:' + M.cols * M.w * k + 'px auto;' +
         'transform:translate(' + (cx - M.cx * k) + 'px,' + (cy - M.cy * k) + 'px);';
