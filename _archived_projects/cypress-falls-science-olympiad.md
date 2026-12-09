@@ -139,7 +139,9 @@ timeline: "August 2022 – May 2024"
 
 - My 2024 build had too much emphasis on the launcher
 - I spent hundreds of hours troubleshooting the car to make its stopping more precise
-- The car was honestly just a lot faster so getting a precise stop without bounces or a direction change was very difficult 
+- The car was honestly just a lot faster so getting a precise stop without bounces or a direction change was very difficult
+- The egg’s chances of survival were somewhat low on this build. Most of my eggs ended up broken
+- I still managed to get 7th at the state tournament this year
 
 
 ### Scrambler 2023 Build
@@ -157,6 +159,9 @@ timeline: "August 2022 – May 2024"
 
 - I got 2nd at the 2023 Texas competition with this build
 - It was way simpler
+- There was no alignment rails or complex pulley system to make the car faster
+- So, the brakes were much more precise
+- I kept a super detailed procedure for lining up the car, launcher and everything else because there was literally nothing keeping the car in place or aligned, so we had to make like 30 measurements before each run
 
 ## Tower 2024
 
@@ -173,9 +178,9 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- Placeholder bullet
-- Placeholder bullet
-
+- I designed this jig to make a perfectly pyramidal tower shape every time. (super super difficult to make a square tower without one of these)
+- This cut iteration time down by 70%
+  
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
     <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerTest.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/towerTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="Tower load test (3x speed)" style="display:block; width:100%; height:auto;"></video>
@@ -187,8 +192,8 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- Placeholder bullet
-- Placeholder bullet
+- Here is a testing video using our tower tester
+- This design could hold all 15 kg of sand at ~7 g of mass
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.3368 1 0; min-width:0; text-align:center;">
@@ -201,13 +206,11 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- Placeholder bullet
-- Placeholder bullet
+-  I designed this balsa stripper that used xacto blades to save money when buying wood because balsa sheets were cheaper than strips
 
 ## Other
 
-- Placeholder bullet
-- Placeholder bullet
+- Some other events and things
 
 ### Optics 2024
 
@@ -224,8 +227,9 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- Placeholder bullet
-- Placeholder bullet
+- Everyone (in Texas) was using paper guides for the optics laser maze when I joined
+- They all use 3D-printed guides now (#trendsetter). I designed these because it made lining up the lasers way faster and more accurate, since there was now a physical block that you could push the mirrors against
+- We ended up getting 4th during the 2024 Texas state competition. This was really good because we basically got every question wrong on the optics test but had a super high laser score
 
 ### Wright Stuff 2022
 
@@ -238,8 +242,7 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- Placeholder bullet
-- Placeholder bullet
+- This was superrrr long ago, I can’t remember the context of why I made this blue thing and put it on my plane
 
 ### Cardboard Boat (Not Science Olympiad)
  
@@ -257,8 +260,7 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- Placeholder bullet
-- Placeholder bullet
+- We couldn’t use actual oars so we made some using swim flippers
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
   <div style="flex:1.7600 1 0; min-width:0; text-align:center;">
@@ -267,5 +269,4 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- Placeholder bullet
-- Placeholder bullet
+- The boat actually floated and was my first experience into maritime and subsea technologies
