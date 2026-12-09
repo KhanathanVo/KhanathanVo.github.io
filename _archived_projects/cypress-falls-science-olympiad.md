@@ -4,7 +4,6 @@ excerpt: "My high school Science Olympiad team at Cypress Falls.<br/><span style
 collection: archived_projects
 date: 2024-05-01 # sets the order on the Archived Projects page (newest first)
 timeline: "August 2022 – May 2024"
-toc: true # shows the Contents list beside the text
 ---
 
 **Role:** Team Captain, Builder  
@@ -28,7 +27,7 @@ toc: true # shows the Contents list beside the text
   </div>
 </div>
 
-- This was at the Scioly Texas state competition in 2024 **(2nd!)**
+- This was at the SciOly Texas state competition in 2024 **(2nd!)**
 - My robot was pretty close to the target point (**<10 cm**) and **~1 second off** the target time
 - This was actually really lucky, this thing had **1 encoder on each wheel** that couldn’t actually accurately count the number of rotations
 - I just spent a looooong time **manually calibrating** this thing, and every time a battery was switched, or we moved locations, the vehicle was no longer able to drive straight
@@ -123,9 +122,9 @@ toc: true # shows the Contents list beside the text
   </div>
 </div>
 
-- The car I used this year was **fully 3d printed**.
+- The car I used this year was **fully 3D printed**.
 - It used a **threaded rod with a wingnut** on it to precisely control the **stopping distance**. When the wingnut reaches the end of the rod, it tightens itself on the axle, causing the vehicle to stop.
-- The 2024 version of this event featured a **bucket** placed in the center of the track. To remedy this, The launcher was **aimed slightly right** and the **wheels were slightly differently sized** to cause the car to trace a large radius around the bucket
+- The 2024 version of this event featured a **bucket** placed in the center of the track. To remedy this, the launcher was **aimed slightly right** and the **wheels were slightly differently sized** to cause the car to trace a large radius around the bucket
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
@@ -160,7 +159,7 @@ toc: true # shows the Contents list beside the text
 
 - I got **2nd at the 2023 Texas competition** with this build
 - It was **way simpler**
-- There was **no alignment rails or complex pulley system** to make the car faster
+- There were **no alignment rails or complex pulley system** to make the car faster
 - So, the brakes were **much more precise**
 - I kept a **super detailed procedure** for lining up the car, launcher and everything else because there was literally nothing keeping the car in place or aligned, so we had to make like **30 measurements** before each run
 
@@ -207,7 +206,7 @@ toc: true # shows the Contents list beside the text
   </div>
 </div>
 
-- I designed this **balsa stripper** that used **xacto blades** to save money when buying wood because balsa sheets were cheaper than strips
+- I designed this **balsa stripper** that used **X-Acto blades** to save money when buying wood because balsa sheets were cheaper than strips
 
 ## Other
 

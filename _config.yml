@@ -288,6 +288,7 @@ defaults:
       type: portfolio
     values:
       layout: single
+      toc: true # Contents list on every project page (hidden when a page has fewer than 2 headings)
       author_profile: true
       share: false
       comment: true
@@ -297,6 +298,7 @@ defaults:
       type: side_projects
     values:
       layout: single
+      toc: true # Contents list on every project page (hidden when a page has fewer than 2 headings)
       author_profile: true
       share: false
   # _archived_projects
@@ -305,6 +307,7 @@ defaults:
       type: archived_projects
     values:
       layout: single
+      toc: true # Contents list on every project page (hidden when a page has fewer than 2 headings)
       author_profile: true
       share: false
   # _talks
