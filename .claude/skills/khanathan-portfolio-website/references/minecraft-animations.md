@@ -1,6 +1,6 @@
-# Minecraft animations (Gaming History click)
+# Minecraft animations (project click animation)
 
-How the Side Projects click animation was built and how to change it. Scripts and their README
+How the click animation was built and how to change it. Scripts and their README
 are in `scripts/minecraftAnimations/`; the animation code is in
 `_includes/footer/project-image-interactions.html`.
 
@@ -14,6 +14,10 @@ are in `scripts/minecraftAnimations/`; the animation code is in
    delayed-knockback hop, lands, then vanishes into the smoke puff.
 3. The project opens when the smoke clears, about 2.2 s after the click.
 
+It runs on the Gaming History skin (`.mc-stack`) and on every CAD image (`.glow-stack`) in the
+Portfolio and Side Projects lists; "skin" above means whichever was clicked. With two images
+(Print In-Place) the runner goes for the one clicked. For CAD images the runner is still 0.3x the
+model's visible height, and the smoke is sized by the wider of its height and width.
 The Bed Wars profile card stays visible. The Back button stands the skin up again. Ctrl/Cmd-click
 opens a new tab with no animation; reduced-motion visitors skip it.
 
@@ -26,6 +30,8 @@ opens a new tab with no animation; reduced-motion visitors skip it.
   turn one way (a back-and-forth tilt looked wrong). One hop only: the delayed knockback.
 - No shake on punch. Glow off immediately at the death start.
 - Total click-to-page about 2.2 s.
+- Every CAD image gets the same run, punch and death (asked for after a ground-shadow idea under
+  the CAD images was tried and dropped: "the shadows look bad").
 
 ## Changing things
 

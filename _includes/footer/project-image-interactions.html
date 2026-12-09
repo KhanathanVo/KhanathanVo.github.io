@@ -2,8 +2,8 @@
      - Gaming History Minecraft skin: hovering the skin fades in its outline glow and shows the Bed Wars stats card at the cursor.
      - CAD images on the project lists: hovering the model fades in the same kind of outline glow.
      - Portfolio / Side Projects / Archived Projects lists: clicking a project image opens the project.
-       On Gaming History the Minecraft avatar first runs to the skin and punches it, and the skin
-       falls over and dies in a puff of smoke before the project opens.
+       On Gaming History (the skin) and every CAD image (glow-stack) the Minecraft avatar first runs
+       to the image and punches it, and it falls over and dies in a puff of smoke before the project opens.
      Only the visible (non-transparent) pixels of an image count as "under the mouse". -->
 <script>
 (function () {
@@ -51,9 +51,9 @@
     stack.addEventListener('mouseleave', function () { show(false); });
   });
 
-  /* Gaming History (Side Projects list): clicking the skin makes the running Minecraft avatar
-     run in from the right edge of the window along the skin's feet, stop in front of the middle
-     of the skin, turn and punch. The run and punch take 1 s on every screen:
+  /* Project lists: clicking the Gaming History skin or a CAD image (glow-stack) makes the running
+     Minecraft avatar run in from the right edge of the window along the image's bottom (the skin's
+     feet), stop in front of the middle of it, turn and punch. "Skin" below means either. The run and punch take 1 s on every screen:
      0.75 s of running and 0.25 s of turning and punching. 0.7 s after the click the skin starts
      to die (mcDeath below, at double speed) and the project opens once its smoke has cleared,
      about 2.2 s after the click. The frames come from a sprite sheet (runPunchSprites.png):
@@ -67,7 +67,8 @@
               deathAt: 700,                 /* ms after the click when the skin starts to die */
               loopStart: 2, loopLen: 7 };   /* frames 2-8 are one running stride */
   var RUN_DX = [1223,1223,1218,1208,1197,1185,1174,1163,1151,1140,1128,1117,1105,1093,1081,1070,1058,1046,1035,1023,1011,1000,988,977,965,954,942,930,918,906,894,882,870,858,846,833,821,808,795,783,770,757,744,732,719,707,694,682,670,658,646,634,622,610,598,586,575,563,551,539,526,514,502,489,477,464,452,439,426,413,401,388,375,363,350,338,325,313,301,289,277,265,253,242,230,218,207,195,184,172,161,150,138,127,115,103,91,79,67,55,43,31,19,7,-3,-13,-22,-30,-36,-40,-44,-45,-46,-45,-44,-42,-40,-38,-36,-34,-33,-32,-31,-31,-30,-30];
-  var runner = null;
+  var runner = null, sheets = {};
+  var SHEETS = '/images/sideProjectImages/gamingHistory/minecraftSkin/';   /* runPunchSprites.png + deathSmoke.png */
   /* Frame v of the run, where v below loopStart repeats the first stride so the avatar can
      start off-screen on any window width. Returns [sheet frame, offset in sheet pixels]. */
   function runFrame(v) {
@@ -130,8 +131,8 @@
     return list[list.length - 1][1];
   }
   function mcDeath(stack, smoke, done) {
-    var skin = stack.querySelector('.mc-skin'), shadow = stack.querySelector('.mc-shadow');
-    var glow = stack.querySelector('.mc-glow'), D = DEATH, sp = D.speed, T = D.T / sp;
+    var skin = stack.querySelector('.mc-skin, .glow-target'), shadow = stack.querySelector('.mc-shadow');
+    var glow = stack.querySelector('.mc-glow, .glow'), D = DEATH, sp = D.speed, T = D.T / sp;
     function at(list, t) { return trackAt(list, t * sp); }     /* track value at real time t */
     stack._dying = true;
     if (glow) { glow.style.transition = 'none'; glow.style.opacity = '0'; }   /* glow off at the punch */
@@ -141,9 +142,10 @@
     var ctx = c.getContext('2d'); ctx.drawImage(skin, 0, 0);
     ctx.globalCompositeOperation = 'source-atop'; ctx.fillStyle = 'rgba(255,0,0,0.35)'; ctx.fillRect(0, 0, w, h);
     c.className = 'no-click'; c.setAttribute('aria-hidden', 'true');
-    c.style.cssText = skin.style.cssText + ';opacity:0;pointer-events:none;transition:none;';
+    c.style.cssText = 'position:absolute; top:0; left:0; width:100%; height:100%; max-width:none; opacity:0; pointer-events:none; transition:none;';
     skin.parentNode.insertBefore(c, skin.nextSibling);
-    var r = stack.getBoundingClientRect(), H = r.height * (box[3] - box[1]);
+    var r = skin.getBoundingClientRect(), H = r.height * (box[3] - box[1]);
+    var big = Math.max(H, r.width * (box[2] - box[0]));          /* smoke covers the wider of height and width */
     var ox = (box[0] + box[2]) / 2, oy = box[3];                /* feet, as fractions */
     var origin = ox * 100 + '% ' + oy * 100 + '%', anims = [];
     /* positions sampled every 60th of a second */
@@ -181,7 +183,7 @@
       var up = L * Math.cos(at(D.BACK, T) * Math.PI / 180) / 2;
       var cx = r.left + ox * r.width + at(D.X, T) * H + up * Math.sin(lean);
       var cy = r.top + oy * r.height + at(D.Y, T) * H - up * Math.cos(lean);
-      var M = SMOKE, k = L / M.mobW;
+      var M = SMOKE, k = big * at(D.S, T) / M.mobW;
       sm = document.createElement('div');
       sm.setAttribute('aria-hidden', 'true');
       sm.style.cssText = 'position:fixed; left:0; top:0; z-index:2000; pointer-events:none; transition:none;' +
@@ -202,12 +204,12 @@
     }, T);
   }
   function runThenGo(stack, go) {
-    var sheet = stack._runSheet, smoke = stack._smokeSheet;
+    var sheet = sheets.run, smoke = sheets.smoke;
     if (runner || !sheet || !sheet.complete || !sheet.naturalWidth ||
         (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches)) { go(); return; }
-    var r = stack.getBoundingClientRect();
-    /* the skin's visible pixels (the image box also holds the profile card) */
-    var box = opaqueBox(stack.querySelector('.mc-skin'));
+    var target = stack.querySelector('.mc-skin, .glow-target'), r = target.getBoundingClientRect();
+    /* the skin's or model's visible pixels (the skin's image box also holds the profile card) */
+    var box = opaqueBox(target);
     var skinH = r.height * (box[3] - box[1]);
     var s = 0.3 * skinH / RUN.bodyH;                      /* avatar is 0.3x the skin's height */
     /* end position (body centre): feet level with the skin's feet, standing in front of the
@@ -250,7 +252,7 @@
      time and stand the skin back up */
   window.addEventListener('pageshow', function () {
     if (runner) { runner.remove(); runner = null; }
-    document.querySelectorAll('.mc-stack').forEach(function (st) { if (st._undoDeath) st._undoDeath(); });
+    document.querySelectorAll('.mc-stack, .glow-stack').forEach(function (st) { if (st._undoDeath) st._undoDeath(); });
   });
 
   /* Project lists: clicking a project's image (visible pixels only) opens the project */
@@ -258,22 +260,28 @@
     var link = item.querySelector('.archive__item-title a');
     var excerpt = item.querySelector('.archive__item-excerpt');
     if (!link || !excerpt) return;
-    var runStack = excerpt.querySelector('[data-runner]');
-    if (runStack) {
-      runStack._runSheet = new Image(); runStack._runSheet.src = runStack.getAttribute('data-runner');
-      runStack._smokeSheet = new Image(); runStack._smokeSheet.src = runStack.getAttribute('data-smoke');
+    var stacks = excerpt.querySelectorAll('.mc-stack, .glow-stack');
+    if (stacks.length && !sheets.run) {          /* load the runner and smoke sprite sheets once */
+      sheets.run = new Image(); sheets.run.src = SHEETS + 'runPunchSprites.png';
+      sheets.smoke = new Image(); sheets.smoke.src = SHEETS + 'deathSmoke.png';
     }
     var tests = [];
-    excerpt.querySelectorAll('img:not(.no-click)').forEach(function (img) { tests.push(hitTester(img)); });
+    excerpt.querySelectorAll('img:not(.no-click)').forEach(function (img) { tests.push([img, hitTester(img)]); });
     if (!tests.length) return;
-    function onImage(e) { return tests.some(function (t) { return t(e.clientX, e.clientY); }); }
+    function hitImage(e) {
+      for (var i = 0; i < tests.length; i++) if (tests[i][1](e.clientX, e.clientY)) return tests[i][0];
+      return null;
+    }
+    function onImage(e) { return !!hitImage(e); }
     excerpt.addEventListener('mousemove', function (e) { excerpt.style.cursor = onImage(e) ? 'pointer' : ''; });
     excerpt.addEventListener('mouseleave', function () { excerpt.style.cursor = ''; });
     excerpt.addEventListener('click', function (e) {
-      if (e.target.closest('a') || !onImage(e)) return;
+      var img = e.target.closest('a') ? null : hitImage(e);
+      if (!img) return;
       if (e.ctrlKey || e.metaKey) { window.open(link.href, '_blank'); return; }
       var go = function () { window.location.href = link.href; };
-      if (runStack) runThenGo(runStack, go); else go();
+      var stack = img.closest('.mc-stack, .glow-stack');   /* the runner goes for the image that was clicked */
+      if (stack) runThenGo(stack, go); else go();
     });
   });
 })();
