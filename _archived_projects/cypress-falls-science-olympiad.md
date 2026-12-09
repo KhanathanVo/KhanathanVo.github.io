@@ -85,7 +85,7 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- This was my run at the 2023 State competition
+- This was my run at the 2023 State competition (2nd!)
 - The launcher uses a spring to store the energy from the falling mass, then uses that spring to launch the car once all the gravitational potential energy is used
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
@@ -109,7 +109,7 @@ timeline: "August 2022 – May 2024"
 - For the 2024 season I super over engineered the launcher
 - It features a 1:2 pulley system (mechanical disadvantage?). This allowed the mass to pull the spring back double the original distance
 - It also had long aluminum rails that bearings on the car rode on before being released. These guided the vehicle along until being released from the spring
-- A lever was used to hold onto the car before the mass released it
+- A lever was used to hold onto the car before the mass released it by landing on it
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
@@ -123,7 +123,8 @@ timeline: "August 2022 – May 2024"
 </div>
 
 - The car I used this year was fully 3d printed.
-- It used a threaded rod with a wingnut on it to precisely control the stopping distance. As the 
+- It used a threaded rod with a wingnut on it to precisely control the stopping distance. When the wingnut reaches the end of the rod, it tightens itself on the axle, causing the vehicle to stop.
+- The 2024 version of this event featured a bucket placed in the center of the track. To remedy this, The launcher was aimed slightly right and the wheels were slightly differently sized to cause the car to trace a large radius around the bucket
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
@@ -136,8 +137,10 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- Placeholder bullet
-- Placeholder bullet
+- My 2024 build had too much emphasis on the launcher
+- I spent hundreds of hours troubleshooting the car to make its stopping more precise
+- 
+
 
 ### Scrambler 2023 Build
 
