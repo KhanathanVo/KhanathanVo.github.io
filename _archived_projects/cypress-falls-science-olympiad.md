@@ -139,7 +139,7 @@ timeline: "August 2022 – May 2024"
 
 - My 2024 build had too much emphasis on the launcher
 - I spent hundreds of hours troubleshooting the car to make its stopping more precise
-- 
+- The car was honestly just a lot faster so getting a precise stop without bounces or a direction change was very difficult 
 
 
 ### Scrambler 2023 Build
