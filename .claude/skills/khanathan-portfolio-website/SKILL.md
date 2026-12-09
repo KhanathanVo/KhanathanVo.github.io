@@ -278,7 +278,7 @@ touch images or excerpts:
    `<span class='glow-stack'>…</span>` into the excerpt. Photos (not CAD) don't get a glow.
 3. **Gaming History skin:** hovering the Minecraft skin fades in its glow and, on the project page
    only, shows the Bed Wars stats card 30 px right of the cursor, vertically centred on it,
-   stopping at the window's top/bottom edge.
+   stopping at the window's edges (top/bottom and left/right).
 4. **Click animation (project selection area only):** clicking the Gaming History skin **or any CAD
    image (glow-stack)** makes the running
    avatar (`runPunchSprites.png`) run in from the right along the image's bottom to its middle and punch it (1 s on
