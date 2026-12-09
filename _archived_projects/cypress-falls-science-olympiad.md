@@ -11,13 +11,14 @@ timeline: "August 2022 – May 2024"
 
 ## Overview
 
+- Science Olympiad is an organization where teams of 15 (+2 subs) work together to compete in different science (duh) events in pairs
 - I don't talk about this that much these days, but I was actually captain of my high school's Science Olympiad Team.
 - We weren't the best team, but I was pretty good at the building events
 - I managed to place 3 times at the Texas SciOly State competition (Scrambler 2023 2nd, Robot Tour 2024 2nd, Optics 2024 4th)  
 
 ## Robot Tour 2024
 
-- Robot Tour challenges teams to build an autonomous robot that drives through a **2 m × 2 m grid** of wooden obstacles, picking up bonus points in gate zones, and stops as close as possible to a target point within a target time of **50–75 seconds**.
+- Robot Tour is an event where teams build an autonomous robot that drives through a **2 m × 2 m grid** of wooden obstacles, picks up bonus points in gate zones, then stops as close as possible to a target point within a chosen target time between **50–75 seconds**.
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
@@ -71,7 +72,7 @@ timeline: "August 2022 – May 2024"
 
 ## Scrambler 2024
 
-- Scrambler challenges teams to build a vehicle powered only by a **falling mass of 1.5 kg or less** that carries a raw egg down a straight track as fast as possible and stops as close as possible to a terminal barrier without breaking the egg.
+- Scrambler is an event where teams build a vehicle powered only by a **falling mass of 1.5 kg or less** that carries a raw egg down a straight track as fast as possible and stops as close as possible to a wall without breaking the egg.
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
@@ -150,7 +151,7 @@ timeline: "August 2022 – May 2024"
 
 ## Tower 2024
 
-- Towers challenges teams to build the lightest possible wooden tower that holds a loading block at least **60 cm** high and supports up to **15 kg** of sand; the score is the load held divided by the tower's mass.
+- Tower is an event where you build the lightest possible wooden tower that holds a loading block at least **60 cm** high and supports up to **15 kg** of sand; the score is the load held divided by the tower's mass.
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:560px; margin-left:auto; margin-right:auto;">
   <div style="flex:0.3333 1 0; min-width:0; text-align:center;">
@@ -201,7 +202,7 @@ timeline: "August 2022 – May 2024"
 
 ### Optics 2024
 
-- Optics pairs a written test on light and optics with a Laser Shoot, where teams place mirrors on a board to bounce a fixed laser around a barrier and onto a target.
+- Optics has a written test on light and optics combined with a Laser Shoot, where teams place mirrors on a board to bounce a fixed laser around a barrier and onto a target.
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:2.2849 1 0; min-width:0; text-align:center;">
@@ -219,7 +220,7 @@ timeline: "August 2022 – May 2024"
 
 ### Wright Stuff 2022
 
-- Wright Stuff challenges teams to build a rubber band-powered, free-flight model plane ahead of time and fly it indoors; the score is the longer of two official flight times.
+- Wright Stuff is an event where teams  build a rubber band-powered model plane and fly it indoors
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:320px; margin-left:auto; margin-right:auto;">
   <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
@@ -232,6 +233,9 @@ timeline: "August 2022 – May 2024"
 - Placeholder bullet
 
 ### Cardboard Boat (Not Science Olympiad)
+ 
+ - I forgot what this was for, but I made this cardboard boat with some friends in high school and raced it
+ - I didn't feel like this deserved its own project page
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:420px; margin-left:auto; margin-right:auto;">
   <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
