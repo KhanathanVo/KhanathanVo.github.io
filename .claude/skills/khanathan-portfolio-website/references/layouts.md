@@ -101,7 +101,8 @@ Two of the rows above with two cells each (used for the ANSYS results on the Inc
 
 Always MP4 (not GIF) for clips from a phone: much smaller. Encode with
 `ffmpeg -i IN -vf scale=540:-2 -c:v libx264 -crf 28 -an -map_metadata -1 -movflags +faststart OUT.mp4`
-and grab a thumbnail frame: `ffmpeg -i OUT.mp4 -frames:v 1 -q:v 3 <name>Thumbnail.jpg`.
+`-an` removes the sound: always keep it, every video on the site is silent (Khanh's rule). For a
+240 fps slow-motion clip add `-r 30`. Then grab a thumbnail frame: `ffmpeg -i OUT.mp4 -frames:v 1 -q:v 3 <name>Thumbnail.jpg`.
 
 ```html
 <video src="/images/…/legTest.mp4" poster="/images/…/legTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="…" style="display:block; width:100%; max-width:360px; margin:0 auto;"></video>
