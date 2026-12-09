@@ -4,7 +4,6 @@ excerpt: "Team Lead for a cube-stacking robot with mecanum drive and a four-bar 
 collection: portfolio
 date: 2025-08-01 # sets the order on the Portfolio page (newest first)
 timeline: "August 2025 – December 2025"
-toc: true # shows the Contents list beside the text
 ---
 
 ![CAD render of the Hatchling cube-stacking robot](/images/portfolioImages/hatchlingRobot/cadRender/cadRender.png)

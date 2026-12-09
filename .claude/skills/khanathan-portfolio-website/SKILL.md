@@ -77,7 +77,7 @@ and usually ends with "merge". Explain results in plain language, without jargon
 | Equations (MathJax) | `_includes/footer/mathjax.html` |
 | Libraries + favicons in `<head>` | `_includes/head/libraries-and-site-icons.html` |
 | Image rules | `images/README.md` (read it before adding images) |
-| "Contents" list on long pages | `_includes/page-contents.html` (turned on with `toc: true`) |
+| "Contents" list on project pages | `_includes/page-contents.html` (on for all project pages via `_config.yml` defaults) |
 | 3D model viewer | `_includes/model-viewer.html` (references/layouts.md §12) |
 | Click animation (Gaming History + CAD images) | `scripts/minecraftAnimations/` + references/minecraft-animations.md |
 | WebP copies of images | `scripts/make-webp.py` (run by the deploy workflow) + `_plugins/webp-images.rb` |
@@ -126,9 +126,11 @@ timeline: "January 2026 – Present"
 - `date` only controls order (newest first). Use the project's **start** month; to push a page
   to the bottom, give it an older start date. `timeline` is the visible text: `Month YYYY – Month YYYY`
   or `– Present`, with an en dash. Take it from the CV when it's there.
-- Long pages (about 6 or more `##` sections) get `toc: true` in the front matter, under `timeline`:
-  a "Contents" list built from the `##`/`###` headings, stuck beside the text on wide screens and a
-  fold-out box under the title on phones. Currently on BLNC, Hatchling and POBS.
+- Every project page shows a "Contents" list built from its `##`/`###` headings, stuck beside the
+  text on wide screens and a fold-out box under the title on phones. Khanh wants it on all project
+  pages, so it's switched on globally (`toc: true` in the `defaults:` of `_config.yml` for the three
+  project collections) - don't add `toc:` to individual pages. It hides itself on pages with fewer
+  than 2 headings; `toc: false` in a page's front matter turns it off for that page.
 - Two trailing spaces end the **Role:** line so **Tools:** starts on a new line.
 - **Tools** lists only what was really used on that project (Khanh had "CAD" and "table saw"
   removed from a project once). Spell out acronyms the first time on a page, e.g.
