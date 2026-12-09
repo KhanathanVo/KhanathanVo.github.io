@@ -23,12 +23,14 @@ timeline: "August 2022 – May 2024"
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:480px; margin-left:auto; margin-right:auto;">
   <div style="flex:1.7763 1 0; min-width:0; text-align:center;">
     <video src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourStateRun2024.mp4" poster="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourStateRun2024Thumbnail.jpg" controls autoplay loop muted playsinline aria-label="Robot Tour run at the 2024 Texas state competition (2nd place)" style="display:block; width:100%; height:auto;"></video>
-    <em style="font-size:0.85em;">Robot Tour run at the 2024 Texas state competition (2nd place)</em>
+    <em style="font-size:0.85em;">Robot Tour run at the 2024 Texas state competition</em>
   </div>
 </div>
 
-- Placeholder bullet
-- Placeholder bullet
+- This was at the Scioly Texas state competition in 2024
+- My robot was pretty close to the target point (<10 cm) and ~1 second off the target time
+- This was actually really lucky, this thing had 1 encoder on each wheel that couldn’t actually accurately count the number of rotations
+- I just spent a looooong time manually calibrating this thing, and every time a battery was switched, or we moved locations, the vehicle was no longer able to drive straight
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px;">
   <div style="flex:1.0343 1 0; min-width:0; text-align:center;">
@@ -41,8 +43,9 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- Placeholder bullet
-- Placeholder bullet
+- The design is really simple, just 4 motor mounts with space for encoders. There are 2 tiers for extra electronics space
+- 4 motors are used because having 2 motors on each side averages the total revolutions between them, causing the average error to be slightly lower
+- I used mecanum drive because I was not able to get the robot to turn reliably, so these allow the robot to not need to turn. Unfortunately they do cause regular straight line motions to be less precise (more calibration!)
 
 <div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:15px; max-width:320px; margin-left:auto; margin-right:auto;">
   <div style="flex:0.5625 1 0; min-width:0; text-align:center;">
@@ -51,8 +54,9 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- Placeholder bullet
-- Placeholder bullet
+- I did some tests with a PID controller and a magnetometer to allow course correction
+- I removed the magnetometer because of the variability between magnetic fields at different locations. The precision was too low to be useful as well
+- The PID loop was kept as it was useful in making sure the motors all spun a similar amount
 
 ### Old Robot Tour Prototype
 
@@ -63,12 +67,12 @@ timeline: "August 2022 – May 2024"
   </div>
   <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
     <img src="/images/archivedProjectImages/cypressFallsScienceOlympiad/robotTourVehiclePrototype.jpg" alt="Old Robot Tour prototype during wiring" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Old Robot Tour prototype during wiring</em>
+    <em style="font-size:0.85em;">Old Robot Tour prototype</em>
   </div>
 </div>
 
-- Placeholder bullet
-- Placeholder bullet
+- Not sure what I was doing here
+- A caster wheel was supposed to drag along the floor with minimal resistance but this thing was fully incapable of driving in a straight line
 
 ## Scrambler 2024
 
