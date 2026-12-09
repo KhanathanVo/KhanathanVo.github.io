@@ -173,7 +173,7 @@ the bottom one pushed right. Glow-stacks from `make_glow.py --height 140`, then:
   `height:calc(2.3 * h + 12px)`, the car `height:h`, the Robot Tour vehicle `height:calc(1.3 * h)`
   (it looked too small at `h`)
 - middle column `<span style='display:flex; flex-direction:column; align-items:flex-start; gap:12px; line-height:0;'>`,
-  its bottom stack with `margin-left:calc(0.35 * h)`; the top stack (Scrambler car) with
+  its bottom stack with `margin-left:calc(-0.01 * h)` (equal gaps: launcher to vehicle = vehicle to tower jig, Khanh's request); the top stack (Scrambler car) with
   `margin-left:calc(-1 * min(28px, 4vw) - 0.901 * h - 0.35px)` (recompute if the tall height changes), which puts the middle of the car right above the
   launcher's right edge (Khanh's request), over the launcher's empty top-right corner without touching it
 Khanh found a big sideways offset between plain rows too much. Each image glows and gets the
