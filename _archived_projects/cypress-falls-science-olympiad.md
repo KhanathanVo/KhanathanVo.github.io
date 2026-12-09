@@ -155,8 +155,8 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- Placeholder bullet
-- Placeholder bullet
+- I got 2nd at the 2023 Texas competition with this build
+- It was way simpler
 
 ## Tower 2024
 
