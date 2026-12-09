@@ -23,6 +23,13 @@ Requirements:
 The output is byte-reproducible for a given Pillow/font version and is committed
 to the repo, so the build itself does not need Pillow.
 
+## `make-image-readmes.py`
+
+Writes a `README.md` into every project image folder (`images/portfolioImages/…`,
+`images/sideProjectImages/…`, `images/archivedProjectImages/…`) showing all its images as a grid
+on GitHub, each with its file name underneath; videos are listed as links. Run
+`python3 scripts/make-image-readmes.py` from the repo root after adding, renaming or removing images.
+
 ## `minecraftAnimations/`
 
 Scripts for the click animation in the project lists (Gaming History skin and CAD images) (running avatar,

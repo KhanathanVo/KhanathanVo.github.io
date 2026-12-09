@@ -1,0 +1,20 @@
+# pobs
+
+All images in this folder (made by `scripts/make-image-readmes.py`; rerun it after changing images).
+
+<table>
+<tr>
+<td align="center" valign="bottom"><a href="chassisAssembly.gif"><img src="chassisAssembly.gif" width="220" alt="chassisAssembly.gif"></a><br><sub>chassisAssembly.gif</sub></td>
+<td align="center" valign="bottom"><a href="conceptDrawing.png"><img src="conceptDrawing.png" width="220" alt="conceptDrawing.png"></a><br><sub>conceptDrawing.png</sub></td>
+<td align="center" valign="bottom"><a href="endCap.png"><img src="endCap.png" width="220" alt="endCap.png"></a><br><sub>endCap.png</sub></td>
+</tr>
+<tr>
+<td align="center" valign="bottom"><a href="internalTray.gif"><img src="internalTray.gif" width="220" alt="internalTray.gif"></a><br><sub>internalTray.gif</sub></td>
+<td align="center" valign="bottom"><a href="projectPoster.jpg"><img src="projectPoster.jpg" width="220" alt="projectPoster.jpg"></a><br><sub>projectPoster.jpg</sub></td>
+<td align="center" valign="bottom"><a href="wingSection.png"><img src="wingSection.png" width="220" alt="wingSection.png"></a><br><sub>wingSection.png</sub></td>
+</tr>
+<tr>
+<td align="center" valign="bottom"><a href="cadRender/cadRender.png"><img src="cadRender/cadRender.png" width="220" alt="cadRender/cadRender.png"></a><br><sub>cadRender.png</sub></td>
+<td align="center" valign="bottom"><a href="cadRender/cadRenderGlow.png"><img src="cadRender/cadRenderGlow.png" width="220" alt="cadRender/cadRenderGlow.png"></a><br><sub>cadRenderGlow.png</sub></td>
+</tr>
+</table>
