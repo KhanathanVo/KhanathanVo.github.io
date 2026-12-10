@@ -29,6 +29,7 @@ Relevant Experience
 * Began development of an impedance controller for robotic knee to control peak 22 N·m torque from an AK80-9 actuator via CAN utilizing current-based torque sensing
 * Designed hardware test stands and experimental fixtures to sustain controller validation and bench testing
 * Collected attitude and force data from a human leg over a 10-minute walking period using IMUs and FSRs, processing sensor data in MATLAB, streaming live via UDP to Plot Juggler for real-time monitoring
+* Adapted machined aluminum components into 3D-printed parts within budget constraints, revising hole patterns, wall thicknesses, and tolerances for the new manufacturing method
 
 ## Texas A&M University Robotics Team & Leadership Experience (TURTLE)
 *College Station, TX*
@@ -44,11 +45,14 @@ Relevant Experience
 * Lead the Hatchling Development Program and Mechanical Incubator, two 10-week engineering development programs, instructing 150 students in core robotics and mechanical engineering skills
 * Produce 6 FEA simulations (static structural, transient structural, explicit dynamic, modal, harmonic response, fatigue analysis) in ANSYS Workbench and Mechanical to teach FEA fundamentals to students
 * Mentor 20 Hatchling teams in developing ESP32-powered ROV designs and 6 Incubator teams in designing plastic antweight combat robots for an end-of-semester tournament
+* Designed a hot-wire foam cutting jig in under a day to resolve a supply shortage before the Hatchling tournament, producing 66 XPS foam cubes to a tolerance of ±0.01"
+* Fabricated a 6' x 6' combat robot arena from aluminum extrusion, plywood, and Lexan, developing handling methods to cut 4' x 8' sheet stock to ±1/8"
 
 **Drivetrain Lead** – Self Balancing Rovers (BLNC) · *January 2026 – Present*
 * Fabricate a wheeled double inverted pendulum robot to balance and transport 3 kg under dynamic conditions
 * Design multiple high-torque (30 N·m) power transmission systems (10:1 cycloidal drive and 24.3:1 gear and sprocket system, 20:1 gear train), fabricated via 3D printing and CNC-milled aluminum
 * Construct chain and sprocket transmission system to transfer 30 N·m across 55 cm
+* Defined failure scenarios and validated passive safety struts to protect the robot during software or power loss, selecting fixed legs over spring-loaded, pneumatic, and solenoid-actuated designs
 
 **Committee Member** – Lab Quality Committee · *January 2026 – Present*
 * Diagnose and resolve 3D print failures (clogs, adhesion, extrusion) across 6 Bambu Lab 3D printers, maintaining continuous operation for 22 concurrent project teams, enabling reliable iteration of robotics prototypes
@@ -58,6 +62,7 @@ Relevant Experience
 **Team Lead** – Hatchling Development Program · *August 2025 – December 2025*
 * Led a team of 3 to design and build a robot, using 3D-printed and laser-cut structures to stack foam cubes
 * Designed mecanum wheels, a four-bar parallel lifting mechanism, and a 25:1 gear reduction for height control
+* Integrated an ESP32 controller with 3 L298N motor drivers for 5 TT motors, calibrating per-motor PWM duty cycles for straight-line driving
 * Achieved 1st place out of 20 in the Hatchling competition, setting the current stack height record of 6 cubes (15")
 
 ## Aggie Robotics
@@ -66,6 +71,17 @@ Relevant Experience
 **Intake Team Member** – "Whoop5" Competition Team · *August 2024 – April 2025*
 * Co-developed a dual-mode VEX U robot (Autonomous and Controlled) that competed at VURC States and VEX Worlds 2025
 * Designed and assembled 6 ramp-intake iterations in Fusion 360, combining 3D-printed parts, milled aluminum, and VEX hardware, capable of collecting plastic rings and depositing at a height of up to 25"
+
+## Cypress Falls High School Science Olympiad
+*Houston, TX*
+
+**Team Captain, Builder** – Science Olympiad · *August 2022 – May 2024*
+* Captained an 80-member Science Olympiad club, placing 3 times at the Texas State Tournament (2nd Scrambler 2023, 2nd Robot Tour 2024, 4th Optics 2024)
+* Built an Arduino-controlled autonomous mecanum-drive vehicle with wheel encoders and PID motor control, navigating a 5 m course and stopping within 10 cm and ~1 s of target
+* Designed a falling-mass-powered launcher with a 1:2 pulley system and a 3D-printed car with a threaded-rod brake, stopping within 7 cm of target over a 12 m run
+* Designed a 3D-printed tower jig to build repeatable pyramidal balsa towers, cutting iteration time by 70% and producing a 7 g tower that held 15 kg of sand (over 2,000x its own mass)
+* Designed a balsa stripper using X-Acto blades to cut strips from sheet stock, reducing material cost by 90%
+* Pioneered 3D-printed alignment fixtures for repeatable, high-precision mirror positioning, establishing precedent for laser alignment across Texas teams
 
 Work Experience
 ======
