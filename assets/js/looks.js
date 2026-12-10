@@ -285,6 +285,30 @@
     return depth;
   }
 
+  function cadx() {
+    document.body.classList.add('cadx');
+    document.querySelectorAll('.list__item').forEach(function (li) {
+      var a = li.querySelector('.archive__item-title a');
+      if (a) { li.setAttribute('data-short', shortOf(a.getAttribute('href'), a.textContent.trim())); }
+    });
+    if (!isHome()) { return; }
+    var h1 = document.querySelector('.cad-hero__text h1');
+    if (h1) { h1.innerHTML = '<span>Khanathan</span><span>Vo</span>'; }
+    var hero = document.querySelector('.cad-hero');
+    var all = projects();
+    var scenes = document.createElement('section');
+    scenes.className = 'cadx-scenes';
+    var hs = '<h2 class="cadx-scenes__title">Selected work</h2>';
+    (all[0] ? all[0].items : []).forEach(function (it, i) {
+      hs += '<a class="cadx-scene' + (i % 2 ? ' is-flip' : '') + '" href="' + esc(it.url) + '"><span class="cadx-scene__big" aria-hidden="true">' + esc(it.short) + '</span>' +
+        '<img class="cadx-scene__img" src="' + esc(it.img) + '" alt=""><span class="cadx-scene__meta"><b>' + esc(it.title) + '</b><span>' + esc(it.timeline) + '</span><span class="cadx-scene__go">Open project</span></span></a>';
+    });
+    scenes.innerHTML = hs;
+    if (hero) { hero.parentNode.insertBefore(scenes, hero.nextSibling); }
+    var feat = document.querySelector('.look-featured');
+    if (feat) { feat.remove(); }
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     cards();
     glance();
@@ -292,6 +316,7 @@
     if (look === 'sonar') { depthGauge(); }
     if (look === 'dive') { depthGauge(isHome() ? dive() : 10); }
     if (look === 'cad') { cad(); }
+    if (look === 'cadx') { cad(); cadx(); }
     if (look === 'cinema') { cinema(); }
   });
 })();
