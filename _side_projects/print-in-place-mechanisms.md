@@ -8,10 +8,10 @@ timeline: "October 2026"
 
 <div style="display:flex; gap:15px; align-items:center; margin-bottom:1em;">
   <div style="flex:1.4707 1 0; min-width:0;">
-    <img src="/images/sideProjectImages/printInPlaceMechanisms/pumpkinCad/pumpkinCad.png" alt="CAD render of a print-in-place mechanism with a pumpkin-shaped top" style="display:block; width:100%; height:auto;">
+    <img src="/images/sideProjectImages/printInPlaceMechanisms/pumpkinCad/pumpkinCad.png" alt="CAD render of a print-in-place mechanism with a pumpkin-shaped top" class="img-fill">
   </div>
   <div style="flex:2.2854 1 0; min-width:0;">
-    <img src="/images/sideProjectImages/printInPlaceMechanisms/mechanismCad/mechanismCad.png" alt="CAD render of a blue print-in-place mechanism" style="display:block; width:100%; height:auto;">
+    <img src="/images/sideProjectImages/printInPlaceMechanisms/mechanismCad/mechanismCad.png" alt="CAD render of a blue print-in-place mechanism" class="img-fill">
   </div>
 </div>
 
@@ -34,25 +34,25 @@ timeline: "October 2026"
 - The first prototype missed the living hinge and snap-fit joint that was used to hold the final version in place, thus this one was **plastic welded** together in order to keep its shape.
 - Additionally, the roller bearing was **under-toleranced**, allowing the head to break free from its constraints, causing all the rollers to fall out onto the floor
 
-<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:1.5em;">
-  <div style="flex:0.51 1 0; min-width:0; text-align:center;">
-    <img src="/images/sideProjectImages/printInPlaceMechanisms/snapFitJoint.png" alt="Section view of a print-in-place joint with a snap fit" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Snap-fit joint</em>
+<div class="img-row" style="margin-bottom:1.5em;">
+  <div class="img-cell" style="flex:0.51 1 0;">
+    <img src="/images/sideProjectImages/printInPlaceMechanisms/snapFitJoint.png" alt="Section view of a print-in-place joint with a snap fit" class="img-fill">
+    <em class="cap">Snap-fit joint</em>
   </div>
-  <div style="flex:1.687 1 0; min-width:0; text-align:center;">
-    <img src="/images/sideProjectImages/printInPlaceMechanisms/rollerBearing.png" alt="Section view of a print-in-place roller bearing" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Roller bearing</em>
+  <div class="img-cell" style="flex:1.687 1 0;">
+    <img src="/images/sideProjectImages/printInPlaceMechanisms/rollerBearing.png" alt="Section view of a print-in-place roller bearing" class="img-fill">
+    <em class="cap">Roller bearing</em>
   </div>
 </div>
 
-<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:1.5em;">
-  <div style="flex:1.82 1 0; min-width:0; text-align:center;">
-    <img src="/images/sideProjectImages/printInPlaceMechanisms/livingHinge.png" alt="CAD view of a living hinge with an end piece that slots into a hole" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Living hinge</em>
+<div class="img-row" style="margin-bottom:1.5em;">
+  <div class="img-cell" style="flex:1.82 1 0;">
+    <img src="/images/sideProjectImages/printInPlaceMechanisms/livingHinge.png" alt="CAD view of a living hinge with an end piece that slots into a hole" class="img-fill">
+    <em class="cap">Living hinge</em>
   </div>
-  <div style="flex:1.16 1 0; min-width:0; text-align:center;">
-    <img src="/images/sideProjectImages/printInPlaceMechanisms/coneJoint.png" alt="Section view of a print-in-place joint made from a positive and negative cone" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Cone hinge</em>
+  <div class="img-cell" style="flex:1.16 1 0;">
+    <img src="/images/sideProjectImages/printInPlaceMechanisms/coneJoint.png" alt="Section view of a print-in-place joint made from a positive and negative cone" class="img-fill">
+    <em class="cap">Cone hinge</em>
   </div>
 </div>
 
@@ -68,7 +68,7 @@ timeline: "October 2026"
 
 ## Print In Place Combat Robot
 
-<img src="/images/sideProjectImages/printInPlaceMechanisms/combatRobot.jpg" alt="A gray 3D-printed print-in-place combat robot model with a vertical spinner" style="display:block; width:100%; max-width:480px; margin:0 auto;">
+<img src="/images/sideProjectImages/printInPlaceMechanisms/combatRobot.jpg" alt="A gray 3D-printed print-in-place combat robot model with a vertical spinner" class="img-center" style="max-width:480px;">
 <p align="center"><em>A print in place combat robot model developed using the same techniques as the pumpkin</em></p>
 
 - This was created as a **prototype trophy** for our Mechanical Incubator Tournament Winners. They competed against each other using Plastic Antweight class combat robots

@@ -1,10 +1,10 @@
-# Points every <img> at the WebP copy of its PNG/JPG when one exists (made by scripts/make-webp.py),
+# Points every <img> at the WebP copy of its PNG/JPG/GIF when one exists (made by scripts/make-webp.py),
 # so pages load faster. Only the src of <img> tags changes: links around images (click to enlarge,
 # downloads) and link-preview tags keep the original PNG/JPG.
 # Without WebP copies (e.g. a local build that skipped the script) pages are left as they are.
 module WebpImages
   IMG_TAG = /<img\b[^>]*>/i
-  SRC = /(\ssrc=)(["'])([^"']+?)\.(png|jpe?g)\2/i
+  SRC = /(\ssrc=)(["'])([^"']+?)\.(png|jpe?g|gif)\2/i
 
   def self.rewrite(html, site)
     base = site.config["baseurl"].to_s

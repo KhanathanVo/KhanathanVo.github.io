@@ -18,12 +18,12 @@ timeline: "August 2020 – Present"
 
 ## Fortnite
 
-<img src="/images/sideProjectImages/gamingHistory/fortniteStats.png" alt="Fortnite career stats: 196 wins in 4,474 matches, 4.4% win rate, 1.43 K/D, 6,138 kills" style="display:block; width:100%; margin:0 auto;">
+<img src="/images/sideProjectImages/gamingHistory/fortniteStats.png" alt="Fortnite career stats: 196 wins in 4,474 matches, 4.4% win rate, 1.43 K/D, 6,138 kills" class="img-center">
 <p align="center"><em>Fortnite Career Stats</em></p>
 
  - Even though I've had this game since the original season 2, my stats are pretty middling
 
-<img src="/images/sideProjectImages/gamingHistory/fortniteRankHistory.png" alt="Fortnite rank history from Chapter 5 Season 1 (Silver 1) to Chapter 7 Season 3 (Diamond 1)" style="display:block; width:100%; max-width:360px; margin:0 auto;">
+<img src="/images/sideProjectImages/gamingHistory/fortniteRankHistory.png" alt="Fortnite rank history from Chapter 5 Season 1 (Silver 1) to Chapter 7 Season 3 (Diamond 1)" class="img-center" style="max-width:360px;">
 <p align="center"><em>Fortnite Ranked history</em></p>
 
 - I reached **Elite** once.
@@ -31,7 +31,7 @@ timeline: "August 2020 – Present"
 
 ## VALORANT
 
-<img src="/images/sideProjectImages/gamingHistory/valorantStats.png" alt="VALORANT stats: unranked, level 23, 0.43 K/D, 65.7 damage per round" style="display:block; width:100%; margin:0 auto;">
+<img src="/images/sideProjectImages/gamingHistory/valorantStats.png" alt="VALORANT stats: unranked, level 23, 0.43 K/D, 65.7 damage per round" class="img-center">
 <p align="center"><em>VALORANT stats</em></p>
 
 - Not very good at this game. Not sure why I included it

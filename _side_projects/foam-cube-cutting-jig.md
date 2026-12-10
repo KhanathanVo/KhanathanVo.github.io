@@ -22,7 +22,7 @@ timeline: "November 2026"
 
 ## Problem Statement
 
-<img src="/images/sideProjectImages/foamCubeCuttingJig/smallCubes.jpg" alt="A pack of small foam dice cubes next to a ruler" style="display:block; width:100%; max-width:480px; margin:0 auto;">
+<img src="/images/sideProjectImages/foamCubeCuttingJig/smallCubes.jpg" alt="A pack of small foam dice cubes next to a ruler" class="img-center" style="max-width:480px;">
 <p align="center"><em>Delivered Cubes were slightly out of tolerance</em></p>
 
 - Due to a rule change that we implemented in the Hatchling Development Program's Tournament, our current stock of foam cubes was not enough to reliably manage **3 concurrent matches**
@@ -31,12 +31,12 @@ timeline: "November 2026"
 
 ## Prototyping
 
-<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:1em;">
+<div class="img-row" style="margin-bottom:1em;">
   <div style="flex:0.75 1 0; min-width:0;">
-    <img src="/images/sideProjectImages/foamCubeCuttingJig/wallInsulation.jpg" alt="Pink foam wall insulation panels at a hardware store" style="display:block; width:100%; height:auto;">
+    <img src="/images/sideProjectImages/foamCubeCuttingJig/wallInsulation.jpg" alt="Pink foam wall insulation panels at a hardware store" class="img-fill">
   </div>
   <div style="flex:0.5625 1 0; min-width:0;">
-    <img src="/images/sideProjectImages/foamCubeCuttingJig/cubeSpinning.gif" alt="A prototype foam cube being turned in hand to show each face" style="display:block; width:100%; height:auto;">
+    <img src="/images/sideProjectImages/foamCubeCuttingJig/cubeSpinning.gif" alt="A prototype foam cube being turned in hand to show each face" class="img-fill">
   </div>
 </div>
 
@@ -46,7 +46,7 @@ timeline: "November 2026"
 
 ## Manufacturing
 
-<img src="/images/sideProjectImages/foamCubeCuttingJig/outsideCubeSetup.jpg" alt="The hot wire cutting setup outside, with foam blocks and freshly cut cubes" style="display:block; width:100%; max-width:480px; margin:0 auto;">
+<img src="/images/sideProjectImages/foamCubeCuttingJig/outsideCubeSetup.jpg" alt="The hot wire cutting setup outside, with foam blocks and freshly cut cubes" class="img-center" style="max-width:480px;">
 <p align="center"><em>Foam Cutting Jig, Placed outside for Fume Ventilation</em></p>
 
 - All materials used had to be found readily **off the shelf**. Due to time constraints, online shipping was not available. This is also why the glue is still not dry in the photo

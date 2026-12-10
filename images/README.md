@@ -33,9 +33,9 @@ The hover and click behaviour is in `_includes/footer/project-image-interactions
 
 ## WebP (faster pages)
 
-Upload **PNG or JPG** only. When the site is published, `scripts/make-webp.py` makes a smaller `.webp`
-copy of each one and `_plugins/webp-images.rb` shows the copy on the page. Links around images
-(click to enlarge, right-click → save on the enlarged view) still give the original PNG/JPG.
+Upload **PNG, JPG or GIF** only. When the site is published, `scripts/make-webp.py` makes a smaller `.webp`
+copy of each one (GIFs become animated WebP, which still plays on iPhones in Low Power Mode) and `_plugins/webp-images.rb` shows the copy on the page. Links around images
+(click to enlarge, right-click → save on the enlarged view) still give the original PNG/JPG/GIF.
 The `.webp` copies are never committed (`.gitignore`). A copy is skipped when it wouldn't be
 clearly smaller, and favicons and `socialPreview.png` are always left as they are.
 

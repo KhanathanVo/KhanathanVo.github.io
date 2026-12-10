@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Make a WebP copy of every PNG/JPG in images/ so pages load faster.
+"""Make a WebP copy of every PNG/JPG/GIF in images/ so pages load faster.
 
 Run by the deploy workflow before the site is built; the copies are not committed (.gitignore).
 _plugins/webp-images.rb then points each <img> at the .webp copy, while links (click to enlarge,
 downloads) keep pointing at the original PNG/JPG.
+
+GIFs become animated WebP (same frames and timing, loops forever): usually several times smaller,
+and unlike an MP4 an iPhone in Low Power Mode still plays it, because it is an image, not a video.
 
 A copy is only kept when it is clearly smaller than the original. Transparency is kept exactly
 (lossless alpha), which the hover glow and click-to-open hit testing rely on.
@@ -13,7 +16,7 @@ A copy is only kept when it is clearly smaller than the original. Transparency i
 """
 import os
 import sys
-from PIL import Image
+from PIL import Image, ImageSequence
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "images")
 SKIP_DIRS = {"favicons"}                       # browsers expect these exact files
@@ -27,7 +30,7 @@ for folder, dirs, files in os.walk(ROOT):
     dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
     for name in files:
         base, ext = os.path.splitext(name)
-        if ext.lower() not in (".png", ".jpg", ".jpeg") or name in SKIP_FILES:
+        if ext.lower() not in (".png", ".jpg", ".jpeg", ".gif") or name in SKIP_FILES:
             continue
         src = os.path.join(folder, name)
         dst = os.path.join(folder, base + ".webp")
@@ -35,12 +38,20 @@ for folder, dirs, files in os.walk(ROOT):
             up_to_date += 1
             continue
         im = Image.open(src)
-        if im.mode == "P":
-            im = im.convert("RGBA")
-        elif im.mode not in ("RGB", "RGBA"):
-            im = im.convert("RGBA" if "A" in im.getbands() else "RGB")
-        quality = 82 if ext.lower() in (".jpg", ".jpeg") else 90
-        im.save(dst, "WEBP", quality=quality, method=4, alpha_quality=100, exact=True)
+        if ext.lower() == ".gif" and getattr(im, "n_frames", 1) > 1:
+            frames, durations = [], []
+            for frame in ImageSequence.Iterator(im):
+                frames.append(frame.convert("RGBA"))
+                durations.append(frame.info.get("duration", im.info.get("duration", 100)) or 100)
+            frames[0].save(dst, "WEBP", save_all=True, append_images=frames[1:], duration=durations,
+                           loop=0, quality=80, method=4, minimize_size=True)
+        else:
+            if im.mode == "P":
+                im = im.convert("RGBA")
+            elif im.mode not in ("RGB", "RGBA"):
+                im = im.convert("RGBA" if "A" in im.getbands() else "RGB")
+            quality = 82 if ext.lower() in (".jpg", ".jpeg") else 90
+            im.save(dst, "WEBP", quality=quality, method=4, alpha_quality=100, exact=True)
         a, b = os.path.getsize(src), os.path.getsize(dst)
         if b > a * KEEP_IF_SMALLER:
             os.remove(dst)
