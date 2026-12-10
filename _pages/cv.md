@@ -18,6 +18,13 @@ Education
 * **Relevant Coursework:** Thermodynamics, Materials and Manufacturing, Solid Mechanics, Fluid Mechanics
 * **Activities:** TAMU SASE, TAMU Skaters, Cloud-9 Run Club, Intramural Volleyball, TAMU CSA
 
+Skills
+======
+* **Mechanical Design:** Fusion 360, SolidWorks, ANSYS FEA, ANSYS CFD, Onshape, GD&T, DFMA
+* **Software:** Java, Python, C++, Git/GitHub, R, Linux, MATLAB, Multisim, LabVIEW
+* **Hardware:** 3D Printing, Laser Cutting, Soldering, Power Tools, Manual Mill/Lathe
+* **Electronics:** ESP32, Raspberry Pi, CAN bus
+
 Relevant Experience
 ======
 
@@ -100,13 +107,6 @@ Work Experience
 **Delivery Driver** – Independent Delivery Contractor · *May 2025 – August 2025*
 * Completed 297 deliveries with a 4.95/5 rating while maintaining consistent service standards and Platinum driver status
 * Achieved 100% order completion rate and 98% on-time/early delivery rate, demonstrating reliability and time management
-
-Skills
-======
-* **Mechanical Design:** Fusion 360, SolidWorks, ANSYS FEA, ANSYS CFD, Onshape, GD&T, DFMA
-* **Software:** Java, Python, C++, Git/GitHub, R, Linux, MATLAB, Multisim, LabVIEW
-* **Hardware:** 3D Printing, Laser Cutting, Soldering, Power Tools, Manual Mill/Lathe
-* **Electronics:** ESP32, Raspberry Pi, CAN bus
 
 {% comment %}
 Hidden for now: Publications, Talks and Teaching. Delete this line and the endcomment line below to show them again.
