@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "About Me"
+og_title: "Khanathan Vo – Mechanical Engineering Portfolio" # title in link previews (iMessage, Discord…)
 author_profile: true
 redirect_from: 
   - /about/
