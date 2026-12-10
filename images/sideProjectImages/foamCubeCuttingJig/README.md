@@ -18,4 +18,7 @@ All images in this folder (made by `scripts/make-image-readmes.py`; rerun it aft
 <td align="center" valign="bottom"><a href="jigCad/jigCad.png"><img src="jigCad/jigCad.png" width="220" alt="jigCad/jigCad.png"></a><br><sub>jigCad.png</sub></td>
 <td align="center" valign="bottom"><a href="jigCad/jigCadGlow.png"><img src="jigCad/jigCadGlow.png" width="220" alt="jigCad/jigCadGlow.png"></a><br><sub>jigCadGlow.png</sub></td>
 </tr>
+<tr>
+<td align="center" valign="bottom"><a href="jigModel/jigModelPoster.png"><img src="jigModel/jigModelPoster.png" width="220" alt="jigModel/jigModelPoster.png"></a><br><sub>jigModelPoster.png</sub></td>
+</tr>
 </table>

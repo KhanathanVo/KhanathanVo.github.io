@@ -13,4 +13,7 @@ All images in this folder (made by `scripts/make-image-readmes.py`; rerun it aft
 <td align="center" valign="bottom"><a href="spinnerCad/spinnerCad.png"><img src="spinnerCad/spinnerCad.png" width="220" alt="spinnerCad/spinnerCad.png"></a><br><sub>spinnerCad.png</sub></td>
 <td align="center" valign="bottom"><a href="spinnerCad/spinnerCadGlow.png"><img src="spinnerCad/spinnerCadGlow.png" width="220" alt="spinnerCad/spinnerCadGlow.png"></a><br><sub>spinnerCadGlow.png</sub></td>
 </tr>
+<tr>
+<td align="center" valign="bottom"><a href="spinnerModel/spinnerModelPoster.png"><img src="spinnerModel/spinnerModelPoster.png" width="220" alt="spinnerModel/spinnerModelPoster.png"></a><br><sub>spinnerModelPoster.png</sub></td>
+</tr>
 </table>
