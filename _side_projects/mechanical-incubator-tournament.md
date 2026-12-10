@@ -117,3 +117,10 @@ timeline: "September 2026 – November 2026"
 
 <img src="/images/sideProjectImages/mechanicalIncubatorTournament/ansysExplicitDynamicsBonus.gif" alt="A just-for-fun ANSYS explicit dynamics simulation: a round meshed part swinging into a smiling face-shaped part" class="img-center" style="max-width:480px;">
 <p align="center"><em>Explicit dynamics: Combat robot vertical spinner impacting a miniature polypropylene homunculus</em></p>
+
+## Program Poster
+
+Poster for TURTLE's Incubator development program, covering both the Mechanical and Software Incubators.
+
+[![TURTLE Incubator development program poster](/images/sideProjectImages/mechanicalIncubatorTournament/programPoster.jpg)](/images/sideProjectImages/mechanicalIncubatorTournament/programPoster.jpg)
+<p align="center"><em>Program poster (click to enlarge)</em></p>

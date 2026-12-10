@@ -101,3 +101,10 @@ The Hatchling Development Program is TURTLE's 10-week program that teaches new m
     <em class="cap">Setting the program stack height record of 6 cubes (15")</em>
   </div>
 </div>
+
+## Program Poster
+
+Poster for TURTLE's Hatchling development program, the beginner robotics program this robot was built in.
+
+[![TURTLE Hatchling development program poster](/images/portfolioImages/hatchlingRobot/programPoster.jpg)](/images/portfolioImages/hatchlingRobot/programPoster.jpg)
+<p align="center"><em>Program poster (click to enlarge)</em></p>

@@ -66,3 +66,10 @@ timeline: "November 2026"
 - I was able to finish **66 cubes** using 2 pieces of XPS wall insulation.
 - Each cube had strict manufacturing tolerances and had a side length of **2.45" ± 0.01"**
 - We also ordered another set of cubes (pictured right) in case the cubes were not able to be fabricated in time. However, these were rounded and were difficult for some teams to stack
+
+## Program Poster
+
+Poster for TURTLE's Hatchling development program, whose Turtle Towers game uses the foam cubes cut with this jig.
+
+[![TURTLE Hatchling development program poster](/images/portfolioImages/hatchlingRobot/programPoster.jpg)](/images/portfolioImages/hatchlingRobot/programPoster.jpg)
+<p align="center"><em>Program poster (click to enlarge)</em></p>
