@@ -281,7 +281,6 @@ html[data-theme="dark"] { --cx-stroke: rgba(79, 209, 217, 0.32); --cx-band: #101
 .cadx-feat:hover, .cadx-feat:focus-visible { background: var(--cad-sel); outline: none; }
 .cadx-feat__img { height: 170px; display: flex; align-items: center; justify-content: center; margin-bottom: 0.8rem; }
 .cadx-feat__img img { max-height: 170px; max-width: 100%; object-fit: contain; transition: transform 0.3s; }
-.cadx-feat:hover .cadx-feat__img img { transform: scale(1.04); }
 .cadx-feat__name { font: 700 1rem/1.25 "Space Grotesk", sans-serif; }
 .cadx-feat__when { font-size: 0.8rem; color: var(--cad-mute); margin-top: 0.25rem; }
 @media (max-width: 760px) {
@@ -330,3 +329,25 @@ body.cad.cadx { background: var(--global-bg-color) !important; }
 .cad .look-card .look-media .glow-stack img { max-height: none !important; }
 .cad .look-card .look-media { gap: 16px; }
 .cadx .look-card .look-media:has(> span:not(.glow-stack):not(.mc-stack)) { height: auto; min-height: 300px; }
+
+/* ===== round 6 ===== */
+.cad .masthead__menu-item.selected { background: transparent !important; }
+.cad-tree ul.cad-tree__root { padding: 0 0.4rem 0.8rem 0.9rem; }
+/* tiles: images at their designed size (see fitGlows), media grows so titles line up */
+.cad .look-card { height: 100%; }
+.cad .look-card .look-media, .cadx .look-card .look-media { height: auto !important; min-height: 0; flex: 1 1 auto; padding: 1.4rem; }
+/* Featured (POBS) */
+#home-featured[hidden] { display: none; }
+.cadx-featured__row .cadx-feat { cursor: default; }
+.cadx-feat__img { display: flex; align-items: center; justify-content: center; height: auto !important; min-height: 240px; }
+.cadx-feat__img .glow-stack img { max-height: none !important; }
+.cadx-feat__name { margin: 0; }
+.cadx-feat__name a { color: var(--cad-ink) !important; text-decoration: none; }
+.cadx-feat__go { color: var(--cad-ink) !important; align-self: flex-start; }
+/* Contents inside the tree */
+.cad-toc { list-style: none; margin: 0.15rem 0 0.4rem 1.05rem !important; padding: 0 !important; border-left: 2px solid var(--cad-line) !important; }
+.cad-toc li { margin: 0; }
+.cad-toc a { display: block; padding: 0.18rem 0.5rem 0.18rem 0.75rem; margin-left: -2px; border-left: 2px solid transparent; color: var(--cad-mute) !important; font-size: 0.8rem; line-height: 1.3; text-decoration: none !important; }
+.cad-toc .page-contents__h3 a { padding-left: 1.5rem; font-size: 0.76rem; }
+.cad-toc a:hover { color: var(--cad-ink) !important; }
+.cad-toc a.is-active { color: var(--cad-acc) !important; border-left-color: var(--cad-acc); font-weight: 600; }

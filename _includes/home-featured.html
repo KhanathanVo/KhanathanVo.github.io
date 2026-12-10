@@ -1,0 +1,18 @@
+{% comment %}
+  Home page "Featured" project (POBS, Khanh's choice). Rendered here, before the footer scripts, so the
+  hover glow and runner punch from footer/project-image-interactions.html attach to it like on the
+  project lists; assets/js/site-layout.js then moves it under the name. Change the slug to feature another project.
+{% endcomment %}
+{% assign fp = site.portfolio | where: "slug", "pobs" | first %}
+{% unless fp %}{% assign fp = site.portfolio | sort: "date" | last %}{% endunless %}
+{% if fp %}
+<div id="home-featured" class="archive__item cadx-feat" hidden>
+  <div class="archive__item-excerpt cadx-feat__img">{{ fp.excerpt | markdownify }}</div>
+  <div class="cadx-feat__text">
+    <h3 class="archive__item-title cadx-feat__name"><a href="{{ base_path }}{{ fp.url }}">{{ fp.title }}</a></h3>
+    <span class="cadx-feat__when">{{ fp.timeline }}</span>
+    <span class="cadx-feat__blurb"></span>
+    <a class="cadx-feat__go" href="{{ base_path }}{{ fp.url }}">Open project</a>
+  </div>
+</div>
+{% endif %}

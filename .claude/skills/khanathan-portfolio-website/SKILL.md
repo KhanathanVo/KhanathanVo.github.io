@@ -102,18 +102,25 @@ the browser on every page; `assets/css/site-layout.css` styles it (all rules are
   otherwise the full title is shown.
 - **Viewport** (middle): flat page colour with a faint 40 px grid, XYZ triad bottom-right.
 - **Properties panel** (right, project pages only): "At a glance" (Role, Team, Timeline, Tools chips),
-  built from the page's `**Role:**`/`**Tools:**` line (which is then hidden) and `timeline`, plus the
-  "Contents" list moved into it. Keep the `Role: <role> · <team>` / `Tools: a, b, c` format.
+  built from the page's `**Role:**`/`**Tools:**` line (which is then hidden) and `timeline`.
+  Keep the `Role: <role> · <team>` / `Tools: a, b, c` format.
+- **Contents** lives in the feature tree: on a project page its section list hangs under the open
+  project like a timeline (active section highlighted). Tree arrows sit ~16 px in from the edge.
 - **Status bar** (bottom): "Viewing: <page>", College Station, Texas A&M, "MMGS".
 - **Project selection area**: big tiles, **two per row** (one on phones): image on top, title,
   timeline, excerpt line. The excerpt images stay inside `.archive__item-excerpt`, so glows and the
-  runner punch work unchanged. `fitGlows()` sizes each tile's `glow-stack` to its image so the glow
-  stays centred (limiting only the image height once left the glows off-centre); hand-composed
-  groups like Cypress Falls keep their own sizes. The Minecraft `mc-stack` is sized by height.
-- **Home**: "Khanathan Vo" (one colour, one line), a one-line intro, and **Featured** with **POBS
-  only** (picture left; title, timeline, excerpt line, "Open project" right). No "Selected work"
-  section and no 3D model on Home (Khanh removed both).
-- **Top bar** is one colour edge to edge (`--cad-chrome`).
+  runner punch work unchanged. `fitGlows()` shows each CAD image at the size its excerpt asks for
+  (`width='500'`, `height:150px` ...: the size its glow was drawn for), so every outline is the same
+  thickness and centred; it only shrinks a tile's images, all by the same factor, when the tile is
+  too narrow. Hand-composed groups like Cypress Falls keep their own sizes. The Minecraft `mc-stack` is sized by height.
+- **Home**: "Khanathan Vo" (one colour, one line, no sentence under it), then **Featured** with
+  **POBS only** (picture left; title, timeline, excerpt line, "Open project" right). It is rendered
+  by `_includes/home-featured.html` (included in `_layouts/default.html` before the footer, so the
+  hover glow and runner punch attach to it) and moved under the name by the script; change the
+  slug there to feature another project. Hovering the box tints it blue; the image does not grow.
+  No "Selected work" section and no 3D model on Home (Khanh removed both).
+- **Top bar** is one colour edge to edge (`--cad-chrome`); the selected tab is a white tab with no
+  extra highlight behind it.
 - Khanh's rules from the previews: **no giant outlined letters** behind projects ("looks horrible"),
   **titles all one colour**, **name not too big**, **no background gradient** (flat page colour).
 - Footer is a dark band. Phones: tree collapses to the profile row; panels stack.
