@@ -30,12 +30,12 @@ Currently, the project is in its early design phases; electronics, design, and m
     <em style="font-size:0.85em;">Original concept drawing by an earlier POBS team member</em>
   </div>
   <div style="flex:1.7817 1 0; min-width:0; text-align:center;">
-    <img src="/images/portfolioImages/pobs/chassisAssembly.gif" alt="Animation of the current POBS CAD assembly rotating" style="display:block; width:100%; height:auto;">
+    <img src="/images/portfolioImages/pobs/cadRender.png" alt="CAD Render of the current POBS CAD assembly" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Current POBS assembly</em>
   </div>
 </div>
 
-- The original concept art was inspired by a **stingray**; I inherited this when I joined POBS and was given the option to take the mechanical team and use them to create whatever aesthetic vision I had in my head
+- The original concept art was inspired by a **stingray**; I inherited this concept image when I joined POBS and was given the opportunity to take the mechanical team and use them to create whatever aesthetic vision I had in my head
 - The pinched midsection adds some pressure drag to the vehicle due to the increased surface area. The widening angle is shallow, and the total surface area is not increased by a large amount, so I decided to keep it due to its aesthetic value.
 - Later wind tunnel testing and CFD simulation will be used to determine if the increase in drag is worth the aesthetic value  
 
