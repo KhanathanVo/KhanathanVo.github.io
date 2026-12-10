@@ -105,3 +105,18 @@ html[data-theme="dark"] { --cx-stroke: rgba(79, 209, 217, 0.32); --cx-band: #101
   .cadx .cad-hero.has-featured .cad-hero__text h1 { font-size: 19vw; }
 }
 @media (prefers-reduced-motion: reduce) { .cadx-feat__img img { transition: none; } }
+
+/* ---------- round 4: calmer ---------- */
+/* no giant outlined names */
+.cadx .list__item::before, .cadx-scene__big { display: none !important; content: none !important; }
+/* one colour for every title, including the name */
+.cadx .cad-hero__text h1, .cadx .cad-hero__text h1 span, .cadx .cad-hero__text h1 span + span,
+.cadx .page__title, .cadx .archive__item-title a, .cadx-scene__meta b, .cadx-feat__name, .cadx-featured__title, .cadx-scenes__title { color: var(--cad-ink) !important; }
+/* smaller name, one line */
+.cadx .cad-hero__text h1 span, .cadx .cad-hero__text h1 span + span { display: inline; padding-left: 0; }
+.cadx .cad-hero.has-featured .cad-hero__text h1 { font-size: clamp(2.6rem, 5.5vw, 4.8rem); line-height: 1; letter-spacing: -0.035em; }
+/* flat background, no gradient */
+body.cad.cadx { background: var(--global-bg-color) !important; }
+.cadx .cad-hero.has-featured { min-height: 0; }
+.cadx-featured { margin-top: 0; }
+.cadx #main > .archive > .page__title, .cadx:not(.look-home) .page .page__title { font-size: clamp(2.2rem, 4.2vw, 3.6rem); line-height: 1; letter-spacing: -0.035em; }

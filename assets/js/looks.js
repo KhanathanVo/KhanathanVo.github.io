@@ -293,7 +293,7 @@
     });
     if (!isHome()) { return; }
     var h1 = document.querySelector('.cad-hero__text h1');
-    if (h1) { h1.innerHTML = '<span>Khanathan</span><span>Vo</span>'; }
+    if (h1) { h1.innerHTML = '<span>Khanathan Vo</span>'; }
     var hero = document.querySelector('.cad-hero');
     var all = projects();
     if (hero) {
