@@ -22,7 +22,6 @@ timeline: "August 2024 – April 2025"
 
 - Co-developed a **dual-mode VEX U robot** (Autonomous and Controlled) that competed at VURC States and **VEX Worlds 2025**
 - Designed and assembled **6 ramp-intake iterations** in Fusion 360, combining 3D-printed parts, milled aluminum, and VEX hardware, capable of collecting plastic rings and depositing at a height of **up to 25"**
-- Placeholder bullet
 
 ## Intake
 
@@ -42,5 +41,13 @@ timeline: "August 2024 – April 2025"
 </div>
 <p align="center"><em>4 of the 6 ramp iterations created for WHOOP5's Intake system</em></p>
 
+ - I spent my first 2 semesters at Texas A&M developing this intake ramp, observing its field performance, and then making small optimizations
+ - Not pictured, the final version was a spline cut out of polycarbonate sheet instead of being 3D-printed
+ - This was a valuable lesson to me on material and manufacturing process selection
+ - While rollers were a cool idea, they ultimately lost out to the efficiency of the simpler curved line
+
 <img src="/images/archivedProjectImages/aggieRoboticsWhoop5/rollerSpacingAdapter.png" alt="Small grey 3D-printed adapter block with a row of three holes" class="img-center" style="max-width:257px;">
 <p align="center"><em>Adapter for adjusting the spacing between the intake rollers</em></p>
+
+ - Intake is also not pictured. This adaptor was designed to adjust the spacing for an existing intake system.
+ - The current intake used C-channels to mount onto the chassis, but those were deemed unsuitable after a manufacturing error caused the chassis width to be slightly too wide
