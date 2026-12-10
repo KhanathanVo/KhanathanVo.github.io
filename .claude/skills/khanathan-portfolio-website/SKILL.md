@@ -248,12 +248,10 @@ Read `images/README.md`. In short:
      saves colours too bright for glTF (everything looks pale); this fixes them. `--clear` makes parts
      of that colour see-through (POBS: the clear polycarbonate tube; Khanh wanted it transparent).
   2. `bash prep_model.sh fixed.glb opt.glb` - compress.
-  3. `node add_model_edges.mjs opt.glb <dest>.glb` (run from a scratch folder with
-     `@gltf-transform/core @gltf-transform/extensions draco3dgltf` installed) - draws dark CAD-style
-     edge lines so seams between parts show (Khanh asked for visible seams). Always after step 2:
-     compressing after adding lines scatters instanced parts (the thrusters broke).
-  4. Poster: screenshot the loaded viewer (`toBlob`) at the starting angle, so it matches.
-  Wide models need `orbit="… 125%"` or phones crop them. 7.8 MB POBS export → 1.9 MB.
+  3. Poster: screenshot the loaded viewer (`toBlob`) at the starting angle, so it matches.
+  Wide models need `orbit="… 125%"` or phones crop them. 7.8 MB POBS export → 1 MB.
+  Drawn edge lines were tried and dropped (Khanh: "faster and cleaner" without them; they also
+  came out misplaced on repeated parts), so models show surfaces only.
 
 For HTML layouts (side by side, grids, videos, lightbox, equations, stacked images, excerpt forms)
 copy from `references/layouts.md`.
