@@ -196,6 +196,16 @@ Khanh picked these colours; keep them unless asked.
 
 ## Images
 
+**No generative AI on Khanh's images, ever.** Khanh isn't comfortable with any of their images, videos,
+art or renders being changed by a generative AI model (image generators, AI upscalers, AI background
+removal, inpainting, "AI enhance" and the like). Every edit must be done by a script you can read
+end to end - Python (Pillow, NumPy), JavaScript (Playwright), ffmpeg, ImageMagick - with plain,
+deterministic operations: crop, rotate, resize, trim, re-encode, colour/alpha maths, flips,
+compositing, drawing. The repo's own scripts (`prep_image.py`, `make_glow.py`, `make-webp.py`,
+`make-runner-sprites.py`, `wiring_diagram.py`, ...) already work this way. Never send Khanh's images
+to an outside image-editing service. If a request can only be done well with generative AI, say so
+and ask instead of doing it.
+
 Read `images/README.md`. In short:
 
 - Folders: `images/portfolioImages/<project>/`, `images/sideProjectImages/<project>/`,

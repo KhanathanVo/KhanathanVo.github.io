@@ -54,3 +54,7 @@ export STEP/OBJ and convert in Blender), then shrink it before uploading:
 `npx @gltf-transform/cli optimize in.glb out.glb --compress draco --texture-compress webp`.
 Keep each model under 25 MB (GitHub's web-upload limit); smaller loads faster.
 Show it on a page with `_includes/model-viewer.html` (see the comment at the top of that file).
+
+## No generative AI
+
+Images here are only ever edited by scripts (Python, JavaScript, ffmpeg) doing plain operations like cropping, resizing, trimming and re-encoding - never by a generative AI model.
