@@ -251,8 +251,15 @@ Read `images/README.md`. In short:
   1. `python3 fix_solidworks_glb.py in.glb fixed.glb [--clear 0.75,1,1 --alpha 0.3]` - SolidWorks
      saves colours too bright for glTF (everything looks pale); this fixes them. `--clear` makes parts
      of that colour see-through (POBS: the clear polycarbonate tube; Khanh wanted it transparent).
-  2. `bash prep_model.sh fixed.glb opt.glb` - compress.
+     `--clear-name polycarbonate` picks by appearance name instead (Mechanical Incubator arena walls,
+     alpha 0.25). `--up +x` stands up a model exported on its side (arena, fidget spinner).
+  2. `bash prep_model.sh fixed.glb opt.glb` - compress. Add `--instance false` if the viewer frames
+     the model small and off-centre (BLNC, which sits far from the CAD origin).
   3. Poster: screenshot the loaded viewer (`toBlob`) at the starting angle, so it matches.
+  Look at every model upright and centred before publishing. Models so far: POBS chassis, Mechanical
+  Incubator arena, foam cube cutting jig, BLNC rover, TURTLE fidget spinner, Hatchling robot; each
+  replaces the page's first image only (the excerpt keeps its CAD image). Only the arena and POBS
+  have see-through parts.
   Wide models need `orbit="… 125%"` or phones crop them. Textured exports (SolidWorks appearances
   like brushed metal) work the same way; textures stay sRGB and are untouched. 9 MB → 1.4 MB.
   Drawn edge lines were tried and dropped (Khanh: "faster and cleaner" without them; they also

@@ -6,7 +6,10 @@ date: 2026-11-15 # sets the order on the Side Projects page (newest first)
 timeline: "September 2026 – November 2026"
 ---
 
-<img src="/images/sideProjectImages/mechanicalIncubatorTournament/arenaCad.png" alt="Complete CAD model of the combat robot arena: a clear-walled box on a wooden base" style="display:block; width:100%; max-width:560px; margin:0 auto;">
+{% include model-viewer.html src="/images/sideProjectImages/mechanicalIncubatorTournament/arenaModel/arenaModel.glb"
+   poster="/images/sideProjectImages/mechanicalIncubatorTournament/arenaModel/arenaModelPoster.png"
+   alt="3D model of the combat robot arena: a clear-walled box on a wooden base" orbit="-40deg 65deg 110%" %}
+<p align="center"><em>3D model of the arena (drag to rotate)</em></p>
 
 **Role:** Mechanical Incubator Instructor  
 **Tools:** Woodworking, aluminum extrusion framing, plywood and Lexan fabrication, combat robot design, mentoring

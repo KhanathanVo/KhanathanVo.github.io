@@ -1,6 +1,6 @@
 """Fix the colours of a SolidWorks .glb export before prep_model.sh, and optionally make clear parts see-through.
 
-    python3 fix_solidworks_glb.py <in.glb> <out.glb> [--clear R,G,B] [--alpha 0.3]
+    python3 fix_solidworks_glb.py <in.glb> <out.glb> [--clear R,G,B | --clear-name NAME] [--alpha 0.3] [--up +x]
 
 SolidWorks writes appearance colours as screen (sRGB) values, but glTF expects linear values, so
 in the web viewer every part looks pale and washed out. This converts each material's base colour
@@ -8,6 +8,14 @@ from sRGB to linear, so the viewer shows the colours picked in SolidWorks.
 
 --clear R,G,B makes every material whose (original, 0-1) colour matches R,G,B within 0.02
 see-through, with opacity --alpha (default 0.3). For POBS the clear polycarbonate tube is 0.75,1,1.
+--clear-name NAME does the same for materials with that SolidWorks appearance name (e.g.
+polycarbonate, for the Mechanical Incubator arena walls, which are pure white like the wood
+textures' base colour, so a colour match would catch the wood too). SolidWorks' own glass effect
+(transmission and similar extensions) is removed from those materials so they look the same in
+every browser.
+
+--up AXIS (+x, -x, +z, -z, -y) stands a model upright when SolidWorks' "up" was another axis (the
+viewer's up is +y): it puts the whole model under one turned parent part. Arena: +x; spinner: +x.
 
 Only the JSON part of the file changes; the geometry (Draco or not) is copied as is. Plain maths,
 no AI.
@@ -25,6 +33,8 @@ ap = argparse.ArgumentParser()
 ap.add_argument('inp')
 ap.add_argument('out')
 ap.add_argument('--clear', help='R,G,B colour (0-1) of parts to make see-through')
+ap.add_argument('--clear-name', help='appearance name of parts to make see-through')
+ap.add_argument('--up', choices=['+x', '-x', '+z', '-z', '-y'], help="the model's up axis, if not +y")
 ap.add_argument('--alpha', type=float, default=0.3)
 a = ap.parse_args()
 
@@ -37,12 +47,21 @@ n_clear = 0
 for m in gltf.get('materials', []):
     pbr = m.setdefault('pbrMetallicRoughness', {})
     r, g, b, alpha = pbr.get('baseColorFactor', [1, 1, 1, 1])
-    if clear and max(abs(r - clear[0]), abs(g - clear[1]), abs(b - clear[2])) < 0.02:
+    if (clear and max(abs(r - clear[0]), abs(g - clear[1]), abs(b - clear[2])) < 0.02) or \
+            (a.clear_name and m.get('name') == a.clear_name):
+        m.pop('extensions', None)
         alpha = a.alpha
         m['alphaMode'] = 'BLEND'
         m['doubleSided'] = True
         n_clear += 1
     pbr['baseColorFactor'] = [to_linear(r), to_linear(g), to_linear(b), alpha]
+
+if a.up:
+    h = 0.5 ** 0.5
+    q = {'+x': [0, 0, h, h], '-x': [0, 0, -h, h], '+z': [-h, 0, 0, h], '-z': [h, 0, 0, h], '-y': [1, 0, 0, 0]}[a.up]
+    for sc in gltf['scenes']:
+        gltf['nodes'].append({'name': 'upright', 'rotation': q, 'children': sc['nodes']})
+        sc['nodes'] = [len(gltf['nodes']) - 1]
 
 js = json.dumps(gltf, separators=(',', ':')).encode()
 js += b' ' * (-len(js) % 4)
