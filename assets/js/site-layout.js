@@ -82,7 +82,9 @@
       var col = { name: c.getAttribute('data-name'), url: c.getAttribute('data-url'), items: [] };
       c.querySelectorAll('.look-proj').forEach(function (a) {
         var img = a.querySelector('img.glow-target') || a.querySelector('img.mc-skin') || a.querySelector('img:not(.glow):not(.mc-glow):not(.mc-shadow)');
+        var para = a.querySelector('p');
         col.items.push({ title: a.getAttribute('data-title'), url: a.getAttribute('href'), timeline: a.getAttribute('data-timeline'),
+          blurb: para ? para.textContent.trim() : '',
           img: img ? img.getAttribute('src') : '', short: shortOf(a.getAttribute('href'), a.getAttribute('data-title')) });
       });
       out.push(col);
@@ -170,22 +172,48 @@
       var ft = document.createElement('div');
       ft.className = 'cadx-featured';
       var fh = '<h2 class="cadx-featured__title">Featured</h2><div class="cadx-featured__row">';
-      (all[0] ? all[0].items : []).slice(0, 3).forEach(function (it) {
+      /* Featured: only POBS (Khanh's choice); falls back to the newest Portfolio project */
+      var items = all[0] ? all[0].items : [];
+      var feat = items.filter(function (it) { return slugOf(it.url) === 'pobs'; }).slice(0, 1);
+      if (!feat.length) { feat = items.slice(0, 1); }
+      feat.forEach(function (it) {
         fh += '<a class="cadx-feat" href="' + esc(it.url) + '"><span class="cadx-feat__img"><img src="' + esc(it.img) + '" alt=""></span>' +
-          '<span class="cadx-feat__name">' + esc(it.title) + '</span><span class="cadx-feat__when">' + esc(it.timeline) + '</span></a>';
+          '<span class="cadx-feat__text"><span class="cadx-feat__name">' + esc(it.title) + '</span><span class="cadx-feat__when">' + esc(it.timeline) + '</span>' +
+          (it.blurb ? '<span class="cadx-feat__blurb">' + esc(it.blurb) + '</span>' : '') + '<span class="cadx-feat__go">Open project</span></span></a>';
       });
       ft.innerHTML = fh + '</div>';
       hero.appendChild(ft);
     }
-    var scenes = document.createElement('section');
-    scenes.className = 'cadx-scenes';
-    var hs = '<h2 class="cadx-scenes__title">Selected work</h2>';
-    (all[0] ? all[0].items : []).forEach(function (it, i) {
-      hs += '<a class="cadx-scene' + (i % 2 ? ' is-flip' : '') + '" href="' + esc(it.url) + '"><span class="cadx-scene__big" aria-hidden="true">' + esc(it.short) + '</span>' +
-        '<img class="cadx-scene__img" src="' + esc(it.img) + '" alt=""><span class="cadx-scene__meta"><b>' + esc(it.title) + '</b><span>' + esc(it.timeline) + '</span><span class="cadx-scene__go">Open project</span></span></a>';
+  }
+
+  /* Project tiles: size each glow-stack to its image so the glow (positioned in % of the stack)
+     lines up. Limiting only the image's height left the stack wider than the image. */
+  function fitGlows() {
+    document.querySelectorAll('.look-media .glow-stack').forEach(function (st) {
+      var img = st.querySelector('.glow-target');
+      var box = st.closest('.look-media');
+      if (!img || !box || st.parentElement !== box) { return; } /* hand-composed groups (Cypress Falls) keep their own sizes */
+      function fit() {
+        if (!img.naturalWidth) { return; }
+        var cs = getComputedStyle(box);
+        var w = box.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+        var h = box.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+        var g = st.querySelector('.glow');
+        var gh = g ? parseFloat(g.style.height) / 100 || 1 : 1;
+        var gw = g ? parseFloat(g.style.width) / 100 || 1 : 1;
+        var n = box.querySelectorAll(':scope > .glow-stack').length || 1;
+        w = (w - (n - 1) * 28) / n;
+        var r = img.naturalWidth / img.naturalHeight;
+        var width = Math.min(w / gw, (h / gh) * r, img.naturalWidth);
+        st.style.width = Math.floor(width) + 'px';
+        st.style.maxWidth = 'none';
+        img.style.width = '100%';
+        img.style.height = 'auto';
+        img.style.maxHeight = 'none';
+      }
+      if (img.complete) { fit(); } else { img.addEventListener('load', fit); }
+      window.addEventListener('resize', fit);
     });
-    scenes.innerHTML = hs;
-    if (hero) { hero.parentNode.insertBefore(scenes, hero.nextSibling); }
   }
 
   document.addEventListener('DOMContentLoaded', function () {
@@ -198,5 +226,6 @@
     }
     cad();
     cadx();
+    fitGlows();
   });
 })();

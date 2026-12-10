@@ -105,12 +105,15 @@ the browser on every page; `assets/css/site-layout.css` styles it (all rules are
   built from the page's `**Role:**`/`**Tools:**` line (which is then hidden) and `timeline`, plus the
   "Contents" list moved into it. Keep the `Role: <role> · <team>` / `Tools: a, b, c` format.
 - **Status bar** (bottom): "Viewing: <page>", College Station, Texas A&M, "MMGS".
-- **Project selection area**: big tiles (image on top, title, timeline, excerpt line). The excerpt
-  images stay inside `.archive__item-excerpt`, so glows and the runner punch work unchanged.
-  The Minecraft `mc-stack` is sized by height there (it was squashed once).
-- **Home**: "Khanathan Vo" (one colour, one line), a one-line intro, the **Featured** table
-  (3 newest Portfolio projects, drafting-sheet style), then "Selected work" (one screen per
-  Portfolio project). No 3D model on Home (Khanh swapped it for the Featured table).
+- **Project selection area**: big tiles, **two per row** (one on phones): image on top, title,
+  timeline, excerpt line. The excerpt images stay inside `.archive__item-excerpt`, so glows and the
+  runner punch work unchanged. `fitGlows()` sizes each tile's `glow-stack` to its image so the glow
+  stays centred (limiting only the image height once left the glows off-centre); hand-composed
+  groups like Cypress Falls keep their own sizes. The Minecraft `mc-stack` is sized by height.
+- **Home**: "Khanathan Vo" (one colour, one line), a one-line intro, and **Featured** with **POBS
+  only** (picture left; title, timeline, excerpt line, "Open project" right). No "Selected work"
+  section and no 3D model on Home (Khanh removed both).
+- **Top bar** is one colour edge to edge (`--cad-chrome`).
 - Khanh's rules from the previews: **no giant outlined letters** behind projects ("looks horrible"),
   **titles all one colour**, **name not too big**, **no background gradient** (flat page colour).
 - Footer is a dark band. Phones: tree collapses to the profile row; panels stack.
