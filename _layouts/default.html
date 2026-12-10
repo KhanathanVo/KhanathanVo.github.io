@@ -19,6 +19,8 @@ layout: compress
 
     {{ content }}
 
+    {% if page.permalink == "/" %}{% include home-featured.html %}{% endif %}
+
     <div class="page__footer">
       <footer>
         {% include footer/mathjax.html %}

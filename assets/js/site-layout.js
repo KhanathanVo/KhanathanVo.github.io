@@ -7,7 +7,7 @@
 (function () {
 
   function cards() {
-    var items = document.querySelectorAll('.archive__item');
+    var items = document.querySelectorAll('.archive .archive__item');
     items.forEach(function (art, i) {
       art.classList.add('look-card');
       art.setAttribute('data-sheet', (i + 1) + ' of ' + items.length);
@@ -125,6 +125,17 @@
 
     var glanceBox = document.querySelector('.look-glance');
     var toc = document.querySelector('.page-contents');
+    /* Contents: hang the page's section list under the open project in the tree, like a timeline */
+    var cur = tree.querySelector('ul ul .cad-node.is-current');
+    if (toc && cur && toc.style.display !== 'none') {
+      var list = toc.querySelector('.page-contents__list');
+      if (list) {
+        list.classList.add('cad-toc');
+        cur.parentNode.appendChild(list);
+      }
+      toc.style.display = 'none';
+      toc = null;
+    }
     if (glanceBox || (toc && toc.style.display !== 'none')) {
       var props = document.createElement('aside');
       props.className = 'cad-props';
@@ -148,7 +159,7 @@
       var content = document.querySelector('.page__content');
       var hero = document.createElement('section');
       hero.className = 'cad-hero';
-      hero.innerHTML = '<div class="cad-hero__text"><h1>Khanathan Vo</h1><p>Mechanical engineering student at Texas A&amp;M designing robots, from underwater vehicles to self-balancing rovers.</p></div>';
+      hero.innerHTML = '<div class="cad-hero__text"><h1>Khanathan Vo</h1></div>';
       var inner = document.querySelector('.page__inner-wrap');
       inner.parentNode.insertBefore(hero, inner);
     }
@@ -171,17 +182,22 @@
       hero.classList.add('has-featured');
       var ft = document.createElement('div');
       ft.className = 'cadx-featured';
-      var fh = '<h2 class="cadx-featured__title">Featured</h2><div class="cadx-featured__row">';
-      /* Featured: only POBS (Khanh's choice); falls back to the newest Portfolio project */
-      var items = all[0] ? all[0].items : [];
-      var feat = items.filter(function (it) { return slugOf(it.url) === 'pobs'; }).slice(0, 1);
-      if (!feat.length) { feat = items.slice(0, 1); }
-      feat.forEach(function (it) {
-        fh += '<a class="cadx-feat" href="' + esc(it.url) + '"><span class="cadx-feat__img"><img src="' + esc(it.img) + '" alt=""></span>' +
-          '<span class="cadx-feat__text"><span class="cadx-feat__name">' + esc(it.title) + '</span><span class="cadx-feat__when">' + esc(it.timeline) + '</span>' +
-          (it.blurb ? '<span class="cadx-feat__blurb">' + esc(it.blurb) + '</span>' : '') + '<span class="cadx-feat__go">Open project</span></span></a>';
-      });
-      ft.innerHTML = fh + '</div>';
+      ft.innerHTML = '<h2 class="cadx-featured__title">Featured</h2><div class="cadx-featured__row"></div>';
+      /* the Featured project is rendered by _includes/home-featured.html (so the glow + punch attach); move it here */
+      var fe = document.getElementById('home-featured');
+      if (fe) {
+        var ex = fe.querySelector('.archive__item-excerpt');
+        var para = ex.querySelector('p');
+        var blurb = fe.querySelector('.cadx-feat__blurb');
+        if (para) {
+          while (para.firstChild && para.firstChild.nodeType === 3) { blurb.appendChild(para.firstChild); }
+          para.querySelectorAll('br').forEach(function (b) { b.remove(); });
+          while (para.firstChild) { ex.appendChild(para.firstChild); }
+          para.remove();
+        }
+        fe.hidden = false;
+        ft.querySelector('.cadx-featured__row').appendChild(fe);
+      }
       hero.appendChild(ft);
     }
   }
@@ -189,29 +205,40 @@
   /* Project tiles: size each glow-stack to its image so the glow (positioned in % of the stack)
      lines up. Limiting only the image's height left the stack wider than the image. */
   function fitGlows() {
-    document.querySelectorAll('.look-media .glow-stack').forEach(function (st) {
-      var img = st.querySelector('.glow-target');
-      var box = st.closest('.look-media');
-      if (!img || !box || st.parentElement !== box) { return; } /* hand-composed groups (Cypress Falls) keep their own sizes */
-      function fit() {
-        if (!img.naturalWidth) { return; }
-        var cs = getComputedStyle(box);
-        var w = box.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
-        var h = box.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    /* Each glow was drawn for the size the excerpt asks for (width='500', height:150px ...); showing
+       images at that size keeps every outline the same thickness. Only shrink when the tile is too
+       narrow, and then shrink all images of one tile by the same factor. Hand-composed groups
+       (Cypress Falls) keep their own sizes. */
+    document.querySelectorAll('.look-media, .cadx-feat__img').forEach(function (box) {
+      var stacks = Array.prototype.filter.call(box.children, function (c) { return c.classList.contains('glow-stack'); });
+      if (!stacks.length) { return; }
+      var parts = stacks.map(function (st) {
+        var img = st.querySelector('.glow-target');
         var g = st.querySelector('.glow');
-        var gh = g ? parseFloat(g.style.height) / 100 || 1 : 1;
-        var gw = g ? parseFloat(g.style.width) / 100 || 1 : 1;
-        var n = box.querySelectorAll(':scope > .glow-stack').length || 1;
-        w = (w - (n - 1) * 28) / n;
-        var r = img.naturalWidth / img.naturalHeight;
-        var width = Math.min(w / gw, (h / gh) * r, img.naturalWidth);
-        st.style.width = Math.floor(width) + 'px';
-        st.style.maxWidth = 'none';
-        img.style.width = '100%';
-        img.style.height = 'auto';
-        img.style.maxHeight = 'none';
+        return { st: st, img: img, attrW: parseFloat(img.getAttribute('width')), styleH: parseFloat(img.style.height),
+          gw: g ? (parseFloat(g.style.width) / 100 || 1) : 1 };
+      });
+      function fit() {
+        if (parts.some(function (p) { return !p.img.naturalWidth; })) { return; }
+        var total = 0;
+        parts.forEach(function (p) {
+          var r = p.img.naturalWidth / p.img.naturalHeight;
+          p.w = p.attrW || (p.styleH ? p.styleH * r : p.img.naturalWidth);
+          total += p.w * p.gw;
+        });
+        var cs = getComputedStyle(box);
+        var avail = box.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - (parts.length - 1) * 28;
+        var k = Math.min(1, avail / total);
+        parts.forEach(function (p) {
+          p.st.style.width = Math.floor(p.w * k) + 'px';
+          p.st.style.maxWidth = 'none';
+          p.img.style.width = '100%';
+          p.img.style.height = 'auto';
+          p.img.style.maxHeight = 'none';
+        });
       }
-      if (img.complete) { fit(); } else { img.addEventListener('load', fit); }
+      parts.forEach(function (p) { if (!p.img.complete) { p.img.addEventListener('load', fit); } });
+      fit();
       window.addEventListener('resize', fit);
     });
   }
