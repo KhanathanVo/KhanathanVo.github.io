@@ -252,7 +252,9 @@ Read `images/README.md`. In short:
      saves colours too bright for glTF (everything looks pale); this fixes them. `--clear` makes parts
      of that colour see-through (POBS: the clear polycarbonate tube; Khanh wanted it transparent).
      `--clear-name polycarbonate` picks by appearance name instead (Mechanical Incubator arena walls,
-     alpha 0.25). `--up +x` stands up a model exported on its side (arena, fidget spinner).
+     alpha 0.25). `--up +x` stands up a model exported on its side (arena, fidget spinner); `--up=-y`
+     flips one exported upside down (foam jig; write it with `=`). `--shade 0.6` darkens a mostly white
+     model for more contrast (BLNC).
   2. `bash prep_model.sh fixed.glb opt.glb` - compress. Add `--instance false` if the viewer frames
      the model small and off-centre (BLNC, which sits far from the CAD origin).
   3. Poster: screenshot the loaded viewer (`toBlob`) at the starting angle, so it matches.
