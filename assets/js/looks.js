@@ -193,7 +193,7 @@
     document.body.appendChild(triad);
 
     if (isHome()) {
-      loadModelViewer();
+      if (look !== 'cadx') { loadModelViewer(); }
       var content = document.querySelector('.page__content');
       var hero = document.createElement('section');
       hero.className = 'cad-hero';
@@ -296,6 +296,20 @@
     if (h1) { h1.innerHTML = '<span>Khanathan</span><span>Vo</span>'; }
     var hero = document.querySelector('.cad-hero');
     var all = projects();
+    if (hero) {
+      var mv = hero.querySelector('model-viewer'); if (mv) { mv.remove(); }
+      var tag = hero.querySelector('.cad-hero__tag'); if (tag) { tag.remove(); }
+      hero.classList.add('has-featured');
+      var ft = document.createElement('div');
+      ft.className = 'cadx-featured';
+      var fh = '<h2 class="cadx-featured__title">Featured</h2><div class="cadx-featured__row">';
+      (all[0] ? all[0].items : []).slice(0, 3).forEach(function (it) {
+        fh += '<a class="cadx-feat" href="' + esc(it.url) + '"><span class="cadx-feat__img"><img src="' + esc(it.img) + '" alt=""></span>' +
+          '<span class="cadx-feat__name">' + esc(it.title) + '</span><span class="cadx-feat__when">' + esc(it.timeline) + '</span></a>';
+      });
+      ft.innerHTML = fh + '</div>';
+      hero.appendChild(ft);
+    }
     var scenes = document.createElement('section');
     scenes.className = 'cadx-scenes';
     var hs = '<h2 class="cadx-scenes__title">Selected work</h2>';

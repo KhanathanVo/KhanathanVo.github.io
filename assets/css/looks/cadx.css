@@ -76,3 +76,32 @@ html[data-theme="dark"] { --cx-stroke: rgba(79, 209, 217, 0.32); --cx-band: #101
 @media (prefers-reduced-motion: reduce) {
   .cadx .cad-hero__text h1 span, .cadx-scene__img, .cadx-scene__big, .cadx .look-card .look-media { animation: none !important; }
 }
+
+.cadx .look-card .look-media .mc-stack { height: 260px; }
+
+/* ---------- home: Featured table instead of the 3D model ---------- */
+.cadx .cad-hero.has-featured { height: auto; min-height: calc(100vh - 70px - 28px); display: flex; flex-direction: column; padding: 4vh clamp(1.2rem, 3vw, 3rem) 3rem; box-sizing: border-box; }
+.cadx .cad-hero.has-featured .cad-hero__text { position: static; padding: 0; }
+.cadx .cad-hero.has-featured .cad-hero__text h1 { font-size: clamp(3.6rem, 10vw, 9.5rem); }
+.cadx .cad-hero.has-featured .cad-hero__text p { position: static; margin-top: 1.4rem; max-width: 40ch; }
+.cadx-featured { margin-top: auto; padding-top: 2.4rem; }
+.cadx-featured__title { margin: 0 0 0.6rem; font-size: 1.15rem !important; line-height: 1.2; border: 0 !important; padding-bottom: 0.75rem;
+  background: linear-gradient(var(--cad-acc), var(--cad-acc)) left bottom / 100% 1px no-repeat,
+    linear-gradient(var(--cad-acc), var(--cad-acc)) left bottom / 1px 9px no-repeat,
+    linear-gradient(var(--cad-acc), var(--cad-acc)) right bottom / 1px 9px no-repeat; }
+.cadx-featured__row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1.5px solid var(--cad-acc); background: color-mix(in srgb, var(--cad-vp-top) 60%, transparent); }
+.cadx-feat { display: flex; flex-direction: column; padding: 1rem 1.1rem 1.1rem; border-right: 1px solid var(--cad-acc); color: var(--cad-ink) !important; text-decoration: none !important; transition: background 0.2s; }
+.cadx-feat:last-child { border-right: 0; }
+.cadx-feat:hover, .cadx-feat:focus-visible { background: var(--cad-sel); outline: none; }
+.cadx-feat__img { height: 170px; display: flex; align-items: center; justify-content: center; margin-bottom: 0.8rem; }
+.cadx-feat__img img { max-height: 170px; max-width: 100%; object-fit: contain; transition: transform 0.3s; }
+.cadx-feat:hover .cadx-feat__img img { transform: scale(1.04); }
+.cadx-feat__name { font: 700 1rem/1.25 "Space Grotesk", sans-serif; }
+.cadx-feat__when { font-size: 0.8rem; color: var(--cad-mute); margin-top: 0.25rem; }
+@media (max-width: 760px) {
+  .cadx-featured__row { grid-template-columns: 1fr; }
+  .cadx-feat { border-right: 0; border-bottom: 1px solid var(--cad-acc); }
+  .cadx-feat:last-child { border-bottom: 0; }
+  .cadx .cad-hero.has-featured .cad-hero__text h1 { font-size: 19vw; }
+}
+@media (prefers-reduced-motion: reduce) { .cadx-feat__img img { transition: none; } }

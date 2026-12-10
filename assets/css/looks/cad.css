@@ -180,3 +180,9 @@ html[data-theme="dark"] .cad-node.is-current { color: #0e1d22 !important; }
   .cad-status span:nth-child(2), .cad-status span:nth-child(3) { display: none; }
   .cad .look-featured__row { grid-template-columns: 1fr; }
 }
+
+/* Minecraft skin stack: keep its shape (it is sized by width + aspect-ratio) */
+.cad .look-card .look-media .mc-stack { width: auto !important; height: 200px; max-width: 100%; }
+.cad .look-card .look-media .mc-stack img { max-height: none !important; }
+.cad #main > .archive { margin-bottom: 0 !important; }
+.cad .page__footer { margin-top: 0 !important; }
