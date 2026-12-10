@@ -119,3 +119,10 @@ timeline: "January 2026 – Present"
 - We explored spring-loaded, pneumatic, and solenoid-actuated struts. All of those depend on software-controlled e-stops (which can't be relied on during a software or power failure) and required additional budget and systems that we did not have the time or money to include, so we chose **passive, fixed legs**
 - The struts were built and tested on the robot using **hand validation** (picking up the robot and throwing it by hand)
 - In the future, after our balancing algorithm is completed, tested, and verified, the struts can be removed, and a test of the robot balancing on its own without training wheels will be recorded
+
+## Project Poster
+
+Team poster summarizing the mechanical design, drivetrain, arm, and software work on BLNC.
+
+[![BLNC project poster](/images/portfolioImages/blnc/projectPoster.jpg)](/images/portfolioImages/blnc/projectPoster.jpg)
+<p align="center"><em>Project poster (click to enlarge)</em></p>
