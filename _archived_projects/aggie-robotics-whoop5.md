@@ -49,5 +49,6 @@ timeline: "August 2024 – April 2025"
 <img src="/images/archivedProjectImages/aggieRoboticsWhoop5/rollerSpacingAdapter.png" alt="Small grey 3D-printed adapter block with a row of three holes" class="img-center" style="max-width:257px;">
 <p align="center"><em>Adapter for adjusting the mounting for the intake rollers</em></p>
 
- - Intake is also not pictured. This adaptor was designed to adjust the spacing for an existing intake system.
- - The current intake used C-channels to mount onto the chassis, but those were deemed unsuitable after a manufacturing error caused the chassis width to be slightly too wide
+ - Intake is also not pictured. This adaptor was designed to increase the clearance for an existing intake system by 3 mm.
+ - The current intake used C-channels to mount onto the chassis, but those were deemed unsuitable due to clearance errors causing the intake to collide with its suspension
+ - Reduced mounting footprint by 30%
