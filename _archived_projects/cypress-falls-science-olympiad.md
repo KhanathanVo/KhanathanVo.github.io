@@ -13,7 +13,7 @@ timeline: "August 2022 – May 2024"
 
 - Science Olympiad is an organization where **teams of 15 (+2 subs)** work together to compete in different science (duh) events in pairs
 - I don't talk about this that much these days, but I was actually **captain** of my high school's Science Olympiad Team.
-- We weren't the best team, but I was pretty good at the **building events**
+-  I was pretty good at the **building events**
 - I managed to place 3 times at the Texas SciOly State competition (**Scrambler 2023 2nd**, **Robot Tour 2024 2nd**, **Optics 2024 4th**)  
 
 ## Robot Tour 2024
@@ -206,7 +206,7 @@ timeline: "August 2022 – May 2024"
   </div>
 </div>
 
-- I designed this **balsa stripper** that used **X-Acto blades** to save money when buying wood because balsa sheets were cheaper than strips
+- I designed this **balsa stripper** that used **X-Acto blades** to save money (90%/strip) when buying wood because balsa sheets were cheaper than strips
 
 ## Other
 
