@@ -100,7 +100,7 @@ the browser on every page; `assets/css/site-layout.css` styles it (all rules are
   projects appear automatically. Tree labels use the short names in `SHORT` at the top of the
   "workspace shell" part of `site-layout.js` (`pobs` → "POBS"); **add an entry for a new project**,
   otherwise the full title is shown.
-- **Viewport** (middle): flat page colour with a faint 40 px grid, XYZ triad bottom-right.
+- **Viewport** (middle): flat page colour (no grid: Khanh removed it), XYZ triad bottom-right.
 - **Properties panel** (right, project pages only): "At a glance" (Role, Team, Timeline, Tools chips),
   built from the page's `**Role:**`/`**Tools:**` line (which is then hidden) and `timeline`.
   Keep the `Role: <role> · <team>` / `Tools: a, b, c` format.
