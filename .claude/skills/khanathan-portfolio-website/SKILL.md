@@ -243,7 +243,17 @@ Read `images/README.md`. In short:
 - **3D models** (`.glb`): folder named after the model with a `…Poster.png`, e.g.
   `pobs/chassisModel/chassisModel.glb` + `chassisModelPoster.png`. Shrink with
   `scripts/prep_model.sh in.glb <dest>.glb` (Draco); keep under 25 MB. Show with the include in
-  references/layouts.md §12, never in an excerpt.
+  references/layouts.md §12, never in an excerpt. Steps for a SolidWorks export (all in `scripts/`):
+  1. `python3 fix_solidworks_glb.py in.glb fixed.glb [--clear 0.75,1,1 --alpha 0.3]` - SolidWorks
+     saves colours too bright for glTF (everything looks pale); this fixes them. `--clear` makes parts
+     of that colour see-through (POBS: the clear polycarbonate tube; Khanh wanted it transparent).
+  2. `bash prep_model.sh fixed.glb opt.glb` - compress.
+  3. `node add_model_edges.mjs opt.glb <dest>.glb` (run from a scratch folder with
+     `@gltf-transform/core @gltf-transform/extensions draco3dgltf` installed) - draws dark CAD-style
+     edge lines so seams between parts show (Khanh asked for visible seams). Always after step 2:
+     compressing after adding lines scatters instanced parts (the thrusters broke).
+  4. Poster: screenshot the loaded viewer (`toBlob`) at the starting angle, so it matches.
+  Wide models need `orbit="… 125%"` or phones crop them. 7.8 MB POBS export → 1.9 MB.
 
 For HTML layouts (side by side, grids, videos, lightbox, equations, stacked images, excerpt forms)
 copy from `references/layouts.md`.
