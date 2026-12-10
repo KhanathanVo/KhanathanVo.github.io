@@ -29,8 +29,8 @@ Currently, the project is in its early design phases; electronics, design, and m
     <img src="/images/portfolioImages/pobs/conceptDrawing.png" alt="Original POBS conceptual design drawing with dimensioned views of the hull" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Original concept drawing by an earlier POBS team member</em>
   </div>
-  <div style="flex:1.7817 1 0; min-width:0; text-align:center;">
-    <img src="/images/portfolioImages/pobs/cadRender.png" alt="CAD Render of the current POBS CAD assembly" style="display:block; width:100%; height:auto;">
+  <div style="flex:1.9911 1 0; min-width:0; text-align:center;">
+    <img src="/images/portfolioImages/pobs/cadRender/cadRender.png" alt="CAD Render of the current POBS CAD assembly" style="display:block; width:100%; height:auto;">
     <em style="font-size:0.85em;">Current POBS assembly</em>
   </div>
 </div>
