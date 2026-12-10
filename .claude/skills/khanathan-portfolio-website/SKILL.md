@@ -82,8 +82,38 @@ and usually ends with "merge". Explain results in plain language, without jargon
 | Click animation (Gaming History + CAD images) | `scripts/minecraftAnimations/` + references/minecraft-animations.md |
 | WebP copies of images | `scripts/make-webp.py` (run by the deploy workflow) + `_plugins/webp-images.rb` |
 | Footer | `_includes/footer.html` (GitHub, LinkedIn, copyright only) |
+| Site layout ("CAD workspace") | `_includes/head/site-layout.html` + `assets/css/site-layout.css` + `assets/js/site-layout.js` (see "Site layout" below) |
 | Heading font | Space Grotesk, self-hosted in `assets/fonts/spaceGrotesk/` (`_sass/layout/_base.scss`) |
 | Colours (theme "default") | `_sass/theme/_default_light.scss` (`--global-bg-color` / `--global-footer-bg-color`) and `_sass/theme/_default_dark.scss` (`$background`); see "Colours" below |
+
+## Site layout ("CAD workspace")
+
+Since December 2026 the whole site looks like a CAD program window (Khanh picked it from several
+previews: "CAD workspace" plus a few "Cinematic" touches). `assets/js/site-layout.js` builds it in
+the browser on every page; `assets/css/site-layout.css` styles it (all rules are scoped to
+`body.cad` / `body.cadx`, so with JavaScript off the plain theme shows). Pieces:
+
+- **Top menu** = command ribbon (selected tab looks like an open tab).
+- **Feature tree** (left, replaces the profile sidebar, which is hidden): avatar, name, then every
+  project grouped under Portfolio / Side Projects / Archived Projects, then CV; GitHub/LinkedIn at
+  the bottom. The list comes from the `<template id="look-projects">` in `site-layout.html`, so new
+  projects appear automatically. Tree labels use the short names in `SHORT` at the top of the
+  "workspace shell" part of `site-layout.js` (`pobs` → "POBS"); **add an entry for a new project**,
+  otherwise the full title is shown.
+- **Viewport** (middle): flat page colour with a faint 40 px grid, XYZ triad bottom-right.
+- **Properties panel** (right, project pages only): "At a glance" (Role, Team, Timeline, Tools chips),
+  built from the page's `**Role:**`/`**Tools:**` line (which is then hidden) and `timeline`, plus the
+  "Contents" list moved into it. Keep the `Role: <role> · <team>` / `Tools: a, b, c` format.
+- **Status bar** (bottom): "Viewing: <page>", College Station, Texas A&M, "MMGS".
+- **Project selection area**: big tiles (image on top, title, timeline, excerpt line). The excerpt
+  images stay inside `.archive__item-excerpt`, so glows and the runner punch work unchanged.
+  The Minecraft `mc-stack` is sized by height there (it was squashed once).
+- **Home**: "Khanathan Vo" (one colour, one line), a one-line intro, the **Featured** table
+  (3 newest Portfolio projects, drafting-sheet style), then "Selected work" (one screen per
+  Portfolio project). No 3D model on Home (Khanh swapped it for the Featured table).
+- Khanh's rules from the previews: **no giant outlined letters** behind projects ("looks horrible"),
+  **titles all one colour**, **name not too big**, **no background gradient** (flat page colour).
+- Footer is a dark band. Phones: tree collapses to the profile row; panels stack.
 
 **Words Khanh uses:**
 - **Project selection area** (also "project selection pages" or "project selection tabs"): the three pages that list projects - Portfolio (`/portfolio/`),
