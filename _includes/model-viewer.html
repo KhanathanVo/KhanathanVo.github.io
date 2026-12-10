@@ -14,7 +14,8 @@
     height       height of the viewer, default 420px
     max_width    widest it gets, default 100%
     rotate       "false" turns off the slow automatic turning
-    orbit        starting camera angle, e.g. "45deg 70deg 105%" (optional)
+    orbit        starting camera angle and distance, e.g. "-40deg 65deg 125%" (optional; over 100% zooms out,
+                 needed on phones for wide models)
 
   The script is loaded once per page, however many models the page has.
 {% endcomment %}
@@ -27,6 +28,7 @@
   alt="{{ include.alt | escape }}"
   {% if include.poster %}poster="{{ include.poster }}"{% endif %}
   {% if include.orbit %}camera-orbit="{{ include.orbit }}"{% endif %}
+  max-camera-orbit="Infinity 157.5deg 300%"
   camera-controls
   touch-action="pan-y"
   {% unless include.rotate == "false" %}auto-rotate auto-rotate-delay="1500" rotation-per-second="20deg"{% endunless %}

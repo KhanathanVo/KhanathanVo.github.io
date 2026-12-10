@@ -6,7 +6,10 @@ date: 2026-09-01 # sets the order on the Portfolio page (newest first)
 timeline: "September 2026 – Present"
 ---
 
-![CAD render of the POBS submersible](/images/portfolioImages/pobs/cadRender/cadRender.png)
+{% include model-viewer.html src="/images/portfolioImages/pobs/chassisModel/chassisModel.glb"
+   poster="/images/portfolioImages/pobs/chassisModel/chassisModelPoster.png"
+   alt="3D model of the POBS chassis" orbit="-40deg 65deg 125%" %}
+<p align="center"><em>3D model of the chassis (drag to rotate)</em></p>
 
 **Role:** Design Lead · Texas A&M University Robotics Team & Leadership Experience (TURTLE)  
 **Tools:** SolidWorks CAD, ANSYS Fluent, 3D printing, Machining

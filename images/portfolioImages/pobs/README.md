@@ -16,5 +16,6 @@ All images in this folder (made by `scripts/make-image-readmes.py`; rerun it aft
 <tr>
 <td align="center" valign="bottom"><a href="cadRender/cadRender.png"><img src="cadRender/cadRender.png" width="220" alt="cadRender/cadRender.png"></a><br><sub>cadRender.png</sub></td>
 <td align="center" valign="bottom"><a href="cadRender/cadRenderGlow.png"><img src="cadRender/cadRenderGlow.png" width="220" alt="cadRender/cadRenderGlow.png"></a><br><sub>cadRenderGlow.png</sub></td>
+<td align="center" valign="bottom"><a href="chassisModel/chassisModelPoster.png"><img src="chassisModel/chassisModelPoster.png" width="220" alt="chassisModel/chassisModelPoster.png"></a><br><sub>chassisModelPoster.png</sub></td>
 </tr>
 </table>
