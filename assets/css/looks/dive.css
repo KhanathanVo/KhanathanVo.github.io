@@ -1,0 +1,119 @@
+/* PREVIEW look F: "The dive" - Home is a descent from the surface to the seabed.
+   Every project is a stop on the way down, labelled with its depth; the POBS render dives
+   alongside you and the depth gauge on the right counts down. Other pages use look B (bathymetry). */
+@import url("sonar.css");
+
+:root {
+  --dv-sky: #eafffe;
+  --dv-sky2: #d4fffc;
+  --dv-shallow: #6fd0d4;
+  --dv-mid: #17707c;
+  --dv-deep: #0b3540;
+  --dv-abyss: #061a20;
+  --dv-ink: #0d3238;
+  --dv-glass: rgba(255, 255, 255, 0.10);
+  --dv-line: rgba(255, 255, 255, 0.35);
+}
+html[data-theme="dark"] {
+  --dv-sky: #1b2b31;
+  --dv-sky2: #283d45;
+  --dv-shallow: #2b6f78;
+  --dv-mid: #124f59;
+  --dv-deep: #0a2a33;
+  --dv-abyss: #040f13;
+  --dv-ink: #e6fbfb;
+}
+
+body.dive-home { background: var(--dv-abyss); }
+.dive-home .masthead, .dive-home .masthead__inner-wrap { background: transparent !important; border: 0; }
+.dive-home .masthead { position: absolute; }
+
+.dive { position: relative; margin-top: -70px; color: #eafcfc; }
+.dive__surface {
+  position: relative; min-height: 100vh; display: grid; place-items: center; text-align: center;
+  background: linear-gradient(180deg, var(--dv-sky) 0%, var(--dv-sky2) 75%);
+  color: var(--dv-ink); padding: 80px 16px 120px;
+}
+.dive__intro h1 { margin: 0; font-size: clamp(3.4rem, 12vw, 10rem); line-height: 0.85; letter-spacing: -0.05em; }
+.dive__intro p { margin: 1.2rem auto 0; max-width: 32ch; font-size: clamp(1.05rem, 1.6vw, 1.3rem); }
+.dive__intro p::after { content: ""; display: block; width: 2px; height: 70px; margin: 2rem auto 0; background: linear-gradient(var(--dv-ink), transparent); animation: dv-drop 1.8s ease-in-out infinite; }
+@keyframes dv-drop { 0% { transform: scaleY(0); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
+.dive__wave { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 70px; fill: var(--dv-shallow); }
+
+.dive__water {
+  position: relative; padding: 10vh max(4vw, 16px) 16vh;
+  background:
+    repeating-linear-gradient(100deg, rgba(255,255,255,0.06) 0 2px, transparent 2px 90px) top / 100% 900px no-repeat,
+    linear-gradient(180deg, var(--dv-shallow) 0%, var(--dv-mid) 22%, var(--dv-deep) 60%, var(--dv-abyss) 100%);
+  overflow: hidden;
+}
+/* drifting particles */
+.dive__water::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.5;
+  background-image: radial-gradient(circle, rgba(255,255,255,0.5) 1px, transparent 1.6px), radial-gradient(circle, rgba(255,255,255,0.35) 1px, transparent 1.6px);
+  background-size: 140px 180px, 230px 260px; background-position: 0 0, 60px 90px;
+  animation: dv-snow 40s linear infinite;
+}
+@keyframes dv-snow { to { background-position: 0 -720px, 60px -950px; } }
+.dive__line { position: absolute; left: 50%; top: 0; bottom: 0; width: 0; border-left: 2px dashed var(--dv-line); }
+.dive__zone {
+  position: relative; z-index: 1; text-align: center; margin: 10vh auto 6vh; font-size: clamp(1.6rem, 3.5vw, 2.6rem);
+  letter-spacing: -0.03em; color: #fff; border: 0 !important;
+}
+.dive__zone::before, .dive__zone::after { content: ""; display: inline-block; width: 12vw; height: 1px; background: var(--dv-line); vertical-align: middle; margin: 0 1.2rem; }
+.dive__stop {
+  position: relative; z-index: 1; display: grid; grid-template-columns: 1fr; width: calc(50% - 60px); margin: 0 0 9vh;
+  padding: 1.2rem; border-radius: 18px; background: var(--dv-glass); border: 1px solid rgba(255,255,255,0.18);
+  backdrop-filter: blur(4px); color: #eafcfc !important; text-decoration: none !important;
+  transition: transform 0.3s, background 0.3s;
+}
+.dive__stop.is-right { margin-left: auto; }
+.dive__stop:hover { transform: translateY(-4px); background: rgba(255,255,255,0.16); }
+.dive__stop img { width: 100%; height: 230px; object-fit: contain; filter: drop-shadow(0 18px 24px rgba(0,0,0,0.35)); }
+.dive__name { font: 700 1.25rem/1.2 "Space Grotesk", sans-serif; margin-top: 0.8rem; color: #fff; }
+.dive__when { font-size: 0.85rem; color: #a6eef1; margin-top: 0.2rem; }
+.dive__depth {
+  position: absolute; top: 50%; right: -60px; transform: translate(50%, -50%);
+  font: 700 0.8rem "Space Grotesk", sans-serif; background: #eafcfc; color: #0b3540; padding: 0.25rem 0.55rem; border-radius: 999px; white-space: nowrap;
+}
+.dive__stop.is-right .dive__depth { right: auto; left: -60px; transform: translate(-50%, -50%); }
+
+.dive__floor {
+  position: relative; padding: 14vh max(4vw, 16px) 10vh; text-align: center; color: #cdeeee;
+  background:
+    radial-gradient(120% 60% at 50% 100%, #2a3a33 0, #11201f 60%, var(--dv-abyss) 100%);
+}
+.dive__floor::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 120px;
+  background: url("contours-dark.svg") center / 1400px auto; opacity: 0.6;
+}
+.dive__floor p { position: relative; margin: 0; font: 500 1.3rem "Space Grotesk", sans-serif; }
+.dive__floor a { color: #7fe6ec; }
+
+/* the diving POBS */
+.dive__sub {
+  position: fixed; z-index: 3; left: 3vw; top: 46vh; width: clamp(140px, 17vw, 260px); height: auto; pointer-events: none;
+  opacity: 0; transition: opacity 0.4s;
+  transform: rotate(calc(8deg + var(--dive, 0) * 10deg)) translateY(calc(sin(var(--dive, 0) * 40rad) * 10px));
+  filter: drop-shadow(0 16px 20px rgba(0,0,0,0.4)) brightness(calc(1 - var(--dive, 0) * 0.45));
+}
+.dive__sub.is-on { opacity: 1; }
+
+/* the normal About text after the dive */
+.dive-home #main { background: var(--global-bg-color); border-radius: 0; padding-top: 3rem !important; max-width: none !important; }
+.dive-home .look-depth__probe b { background: #eafcfc; }
+
+@media (max-width: 760px) {
+  .dive__line { left: 20px; }
+  .dive__stop, .dive__stop.is-right { width: auto; margin-left: 44px; }
+  .dive__depth, .dive__stop.is-right .dive__depth { left: -24px; right: auto; transform: translate(-50%, -50%); }
+  .dive__sub { width: 110px; left: auto; right: 2vw; top: 70vh; }
+  .dive__zone::before, .dive__zone::after { width: 8vw; }
+}
+@media (prefers-reduced-motion: reduce) { .dive__water::before, .dive__intro p::after { animation: none; } }
+.dive-home .sidebar { display: none !important; }
+.dive-home .page { float: none !important; width: auto !important; max-width: 820px; margin: 0 auto !important; padding: 0 16px !important; }
+body.dive-home { padding-right: 0 !important; }
+.dive-home .masthead__inner-wrap, .dive-home .greedy-nav, .dive-home .masthead__menu { background: transparent !important; box-shadow: none; }
+.dive-home .look-depth__tick { color: rgba(255,255,255,0.6); }
+.dive-home .masthead__menu-item { background: transparent !important; }
