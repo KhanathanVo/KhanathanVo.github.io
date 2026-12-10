@@ -6,7 +6,10 @@ date: 2026-11-01 # sets the order on the Side Projects page (newest first)
 timeline: "November 2026"
 ---
 
-<img src="/images/sideProjectImages/foamCubeCuttingJig/jigCad/jigCad.png" alt="CAD render of the foam cube cutting jig" style="display:block; width:100%; max-width:560px; margin:0 auto;">
+{% include model-viewer.html src="/images/sideProjectImages/foamCubeCuttingJig/jigModel/jigModel.glb"
+   poster="/images/sideProjectImages/foamCubeCuttingJig/jigModel/jigModelPoster.png"
+   alt="3D model of the foam cube cutting jig" orbit="-40deg 65deg 125%" %}
+<p align="center"><em>3D model of the jig (drag to rotate)</em></p>
 
 **Role:** Team Lead · TURTLE Robotics  
 **Tools:** SolidWorks CAD, jig and fixture design, hot wire foam cutting, 3D printing

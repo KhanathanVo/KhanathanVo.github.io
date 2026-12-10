@@ -6,7 +6,10 @@ date: 2025-08-01 # sets the order on the Portfolio page (newest first)
 timeline: "August 2025 – December 2025"
 ---
 
-![CAD render of the Hatchling cube-stacking robot](/images/portfolioImages/hatchlingRobot/cadRender/cadRender.png)
+{% include model-viewer.html src="/images/portfolioImages/hatchlingRobot/robotModel/robotModel.glb"
+   poster="/images/portfolioImages/hatchlingRobot/robotModel/robotModelPoster.png"
+   alt="3D model of the Hatchling cube-stacking robot" orbit="-40deg 65deg 125%" %}
+<p align="center"><em>3D model of the robot (drag to rotate)</em></p>
 
 **Role:** Team Lead · TURTLE Hatchling Development Program  
 **Tools:** SolidWorks CAD, 3D printing, laser cutting, ESP32

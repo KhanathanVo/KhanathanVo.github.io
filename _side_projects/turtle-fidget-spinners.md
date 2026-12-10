@@ -6,7 +6,10 @@ date: 2026-10-15 # sets the order on the Side Projects page (newest first)
 timeline: "October 2026"
 ---
 
-<img src="/images/sideProjectImages/turtleFidgetSpinners/spinnerCad/spinnerCad.png" alt="CAD render of the TURTLE fidget spinner" style="display:block; width:100%; max-width:560px; margin:0 auto;">
+{% include model-viewer.html src="/images/sideProjectImages/turtleFidgetSpinners/spinnerModel/spinnerModel.glb"
+   poster="/images/sideProjectImages/turtleFidgetSpinners/spinnerModel/spinnerModelPoster.png"
+   alt="3D model of the TURTLE fidget spinner" orbit="-40deg 55deg 110%" %}
+<p align="center"><em>3D model of the spinner (drag to rotate)</em></p>
 
 **Role:** Team Lead · TURTLE Robotics  
 **Tools:** SolidWorks, SolidWorks Mass Properties, 3D printing

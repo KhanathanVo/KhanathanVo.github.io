@@ -6,7 +6,10 @@ date: 2026-01-01 # sets the order on the Portfolio page (newest first)
 timeline: "January 2026 – Present"
 ---
 
-<img src="/images/portfolioImages/blnc/cadIsometric/cadIsometric.png" alt="Isometric CAD model of the BLNC self-balancing rover" style="display:block; width:100%; max-width:560px; margin:0 auto;">
+{% include model-viewer.html src="/images/portfolioImages/blnc/roverModel/roverModel.glb"
+   poster="/images/portfolioImages/blnc/roverModel/roverModelPoster.png"
+   alt="3D model of the BLNC self-balancing rover" orbit="-40deg 65deg 110%" %}
+<p align="center"><em>3D model of the rover (drag to rotate)</em></p>
 
 **Role:** Drivetrain Lead · Texas A&M University Robotics Team & Leadership Experience (TURTLE)  
 **Tools:** CAD, 3D printing, CNC milling
