@@ -2,26 +2,18 @@
 
 Utility scripts for the Academic Pages template.
 
-## `make-social-preview.py`
+## `make-social-preview.js`
 
-Generates the default Open Graph / social preview image at
-`images/siteImages/socialPreview.png` (1200x630 PNG) used by `_includes/seo.html` when a page
-does not define its own header image.
+Makes the link-preview card `images/siteImages/socialPreview.png` (1200x630) that iMessage,
+Discord, LinkedIn etc. show when the site is shared (`og_image` in `_config.yml`): name, two lines
+about Khanh and the POBS CAD render on the site's aqua grid, in the site's Space Grotesk font.
 
 ```
-python3 scripts/make-social-preview.py
+node scripts/make-social-preview.js
 ```
 
-Requirements:
-
-- Python 3 with [Pillow](https://python-pillow.org) (`pip install Pillow`)
-- A TrueType font; defaults to DejaVu Sans (`/usr/share/fonts/truetype/dejavu`),
-  override with the `FONT_DIR` environment variable
-- The site favicon at `images/siteImages/favicons/favicon-512x512.png` (already in the template);
-  it is composited as the card logo
-
-The output is byte-reproducible for a given Pillow/font version and is committed
-to the repo, so the build itself does not need Pillow.
+Needs Node with Playwright (Chromium). Edit the text or image at the top of the script and rerun.
+The home page's preview title comes from `og_title` in `_pages/about.md`.
 
 ## `make-image-readmes.py`
 
