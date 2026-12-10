@@ -21,14 +21,16 @@ All images in this folder (made by `scripts/make-image-readmes.py`; rerun it aft
 <tr>
 <td align="center" valign="bottom"><a href="gearSprocketCad.png"><img src="gearSprocketCad.png" width="220" alt="gearSprocketCad.png"></a><br><sub>gearSprocketCad.png</sub></td>
 <td align="center" valign="bottom"><a href="gt2PulleyCad.png"><img src="gt2PulleyCad.png" width="220" alt="gt2PulleyCad.png"></a><br><sub>gt2PulleyCad.png</sub></td>
-<td align="center" valign="bottom"><a href="shoulder.jpg"><img src="shoulder.jpg" height="220" alt="shoulder.jpg"></a><br><sub>shoulder.jpg</sub></td>
+<td align="center" valign="bottom"><a href="projectPoster.jpg"><img src="projectPoster.jpg" width="220" alt="projectPoster.jpg"></a><br><sub>projectPoster.jpg</sub></td>
 </tr>
 <tr>
+<td align="center" valign="bottom"><a href="shoulder.jpg"><img src="shoulder.jpg" height="220" alt="shoulder.jpg"></a><br><sub>shoulder.jpg</sub></td>
 <td align="center" valign="bottom"><a href="strutAttached.jpg"><img src="strutAttached.jpg" height="220" alt="strutAttached.jpg"></a><br><sub>strutAttached.jpg</sub></td>
 <td align="center" valign="bottom"><a href="strutDetached.jpg"><img src="strutDetached.jpg" height="220" alt="strutDetached.jpg"></a><br><sub>strutDetached.jpg</sub></td>
-<td align="center" valign="bottom"><a href="cadIsometric/cadIsometric.png"><img src="cadIsometric/cadIsometric.png" width="220" alt="cadIsometric/cadIsometric.png"></a><br><sub>cadIsometric.png</sub></td>
 </tr>
 <tr>
+<td align="center" valign="bottom"><a href="cadIsometric/cadIsometric.png"><img src="cadIsometric/cadIsometric.png" width="220" alt="cadIsometric/cadIsometric.png"></a><br><sub>cadIsometric.png</sub></td>
 <td align="center" valign="bottom"><a href="cadIsometric/cadIsometricGlow.png"><img src="cadIsometric/cadIsometricGlow.png" width="220" alt="cadIsometric/cadIsometricGlow.png"></a><br><sub>cadIsometricGlow.png</sub></td>
+<td align="center" valign="bottom"><a href="roverModel/roverModelPoster.png"><img src="roverModel/roverModelPoster.png" width="220" alt="roverModel/roverModelPoster.png"></a><br><sub>roverModelPoster.png</sub></td>
 </tr>
 </table>

@@ -20,16 +20,20 @@ All images in this folder (made by `scripts/make-image-readmes.py`; rerun it aft
 </tr>
 <tr>
 <td align="center" valign="bottom"><a href="arenaTopHalf.png"><img src="arenaTopHalf.png" width="220" alt="arenaTopHalf.png"></a><br><sub>arenaTopHalf.png</sub></td>
+<td align="center" valign="bottom"><a href="programPoster.jpg"><img src="programPoster.jpg" width="220" alt="programPoster.jpg"></a><br><sub>programPoster.jpg</sub></td>
 <td align="center" valign="bottom"><a href="robotBernoullisEquation.jpg"><img src="robotBernoullisEquation.jpg" width="220" alt="robotBernoullisEquation.jpg"></a><br><sub>robotBernoullisEquation.jpg</sub></td>
-<td align="center" valign="bottom"><a href="robotCleaners.jpg"><img src="robotCleaners.jpg" width="220" alt="robotCleaners.jpg"></a><br><sub>robotCleaners.jpg</sub></td>
 </tr>
 <tr>
+<td align="center" valign="bottom"><a href="robotCleaners.jpg"><img src="robotCleaners.jpg" width="220" alt="robotCleaners.jpg"></a><br><sub>robotCleaners.jpg</sub></td>
 <td align="center" valign="bottom"><a href="robotFarjkarl.jpg"><img src="robotFarjkarl.jpg" width="220" alt="robotFarjkarl.jpg"></a><br><sub>robotFarjkarl.jpg</sub></td>
 <td align="center" valign="bottom"><a href="robotRobotants.jpg"><img src="robotRobotants.jpg" width="220" alt="robotRobotants.jpg"></a><br><sub>robotRobotants.jpg</sub></td>
-<td align="center" valign="bottom"><a href="robotSchichachaelaryok.jpg"><img src="robotSchichachaelaryok.jpg" width="220" alt="robotSchichachaelaryok.jpg"></a><br><sub>robotSchichachaelaryok.jpg</sub></td>
 </tr>
 <tr>
+<td align="center" valign="bottom"><a href="robotSchichachaelaryok.jpg"><img src="robotSchichachaelaryok.jpg" width="220" alt="robotSchichachaelaryok.jpg"></a><br><sub>robotSchichachaelaryok.jpg</sub></td>
 <td align="center" valign="bottom"><a href="robotTeam7.jpg"><img src="robotTeam7.jpg" width="220" alt="robotTeam7.jpg"></a><br><sub>robotTeam7.jpg</sub></td>
 <td align="center" valign="bottom"><a href="tournamentArena.jpg"><img src="tournamentArena.jpg" width="220" alt="tournamentArena.jpg"></a><br><sub>tournamentArena.jpg</sub></td>
+</tr>
+<tr>
+<td align="center" valign="bottom"><a href="arenaModel/arenaModelPoster.png"><img src="arenaModel/arenaModelPoster.png" width="220" alt="arenaModel/arenaModelPoster.png"></a><br><sub>arenaModelPoster.png</sub></td>
 </tr>
 </table>
