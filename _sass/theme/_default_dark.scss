@@ -9,7 +9,7 @@ $dark-gray                  : mix(#000, $gray, 40%);
 $darker-gray                : mix(#000, $gray, 60%);
 $light-gray                 : mix(#fff, $gray, 50%);
 
-$background                 : #283d45;
+$background                 : #452828;
 $background-light           : mix(#fff, $background, 80%);
 $background-lighter         : mix(#fff, $background, 90%);
 $text                       : #ffffff;
@@ -38,9 +38,9 @@ $sidebar-screen-min-width   : 1024px;
 html[data-theme="dark"] {
     --global-base-color                 : #{$primary-color};
     --global-bg-color                   : #{$background};
-    --global-accent-color               : #4fd1d9; /* menu underline, section lines, active Contents item */
-    --global-header-bg-color            : #203137; /* 20% darker than the page */
-    --global-footer-bg-color            : #203137;
+    --global-accent-color               : #ff6b6b; /* menu underline, section lines, active Contents item */
+    --global-header-bg-color            : #372020; /* 20% darker than the page */
+    --global-footer-bg-color            : #372020;
     --global-border-color               : #{$light-gray};
     --global-dark-border-color          : #{$background-light};
     --global-code-background-color      : #fafafa;

@@ -29,12 +29,12 @@ $sidebar-screen-min-width   : 1024px;
 /* Default light theme for the site */
 :root {
     --global-base-color                 : #{$primary-color};
-    --global-bg-color                   : #d4fffc;
-    --global-accent-color               : #0f7c87; /* menu underline, section lines, active Contents item */
-    --global-header-bg-color            : #c3ebe8; /* 8% darker than the page */
-    --global-footer-bg-color            : #c3ebe8;
-    --global-border-color               : #9fc9c6; /* visible on the pale aqua */
-    --global-dark-border-color          : #7fa9a6;
+    --global-bg-color                   : #ffd4d4;
+    --global-accent-color               : #b0202a; /* menu underline, section lines, active Contents item */
+    --global-header-bg-color            : #ebc3c3; /* 8% darker than the page */
+    --global-footer-bg-color            : #ebc3c3;
+    --global-border-color               : #c99f9f; /* visible on the pale aqua */
+    --global-dark-border-color          : #a97f7f;
     --global-code-background-color      : #fafafa;
     --global-code-text-color            : #{$darker-gray};
     --global-fig-caption-color          : mix(#fff,  #{$dark-gray}, 25%);
