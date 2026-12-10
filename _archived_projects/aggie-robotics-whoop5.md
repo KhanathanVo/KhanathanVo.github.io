@@ -1,5 +1,5 @@
 ---
-title: "Aggie Robotics Whoop5"
+title: "Aggie Robotics Whoop5 - VEXURC Tipping Point 2024-2025"
 excerpt: "Intake Team Member for a dual-mode VEX U robot that competed at VURC States and VEX Worlds 2025.<br/><span class='glow-stack' style='display:inline-block; position:relative; line-height:0;'><img class='glow no-click' src='/images/archivedProjectImages/aggieRoboticsWhoop5/robotCad/robotCadGlow.png' alt='' style='position:absolute; left:-3.509%; top:-3.252%; width:107.018%; height:106.504%; max-width:none; opacity:0; transition:opacity 0.5s; pointer-events:none;'><img class='glow-target' src='/images/archivedProjectImages/aggieRoboticsWhoop5/robotCad/robotCad.png' alt='CAD model of the Whoop5 VEX U robot' style='height:300px; width:auto; position:relative; display:block;'></span>"
 collection: archived_projects
 date: 2025-04-01 # sets the order on the Archived Projects page (newest first)
