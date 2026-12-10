@@ -39,12 +39,12 @@ timeline: "October 2026"
 
 ## Mass Produced Spinners
 
-<div style="display:flex; gap:15px; align-items:flex-start; margin-bottom:1em;">
+<div class="img-row" style="margin-bottom:1em;">
   <div style="flex:0.5625 1 0; min-width:0;">
-    <img src="/images/sideProjectImages/turtleFidgetSpinners/spinnerSpinning.gif" alt="A finished fidget spinner spinning on a table" style="display:block; width:100%; height:auto;">
+    <img src="/images/sideProjectImages/turtleFidgetSpinners/spinnerSpinning.gif" alt="A finished fidget spinner spinning on a table" class="img-fill">
   </div>
   <div style="flex:1.3333 1 0; min-width:0;">
-    <img src="/images/sideProjectImages/turtleFidgetSpinners/spinnersBucket.jpg" alt="A bucket of finished, numbered fidget spinners with a &quot;Take one!&quot; sign" style="display:block; width:100%; height:auto;">
+    <img src="/images/sideProjectImages/turtleFidgetSpinners/spinnersBucket.jpg" alt="A bucket of finished, numbered fidget spinners with a &quot;Take one!&quot; sign" class="img-fill">
   </div>
 </div>
 

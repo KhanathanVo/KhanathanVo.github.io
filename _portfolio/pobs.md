@@ -24,14 +24,14 @@ Currently, the project is in its early design phases; electronics, design, and m
 
 ## Concept Art
 
-<div style="display:flex; gap:15px; align-items:flex-start;">
-  <div style="flex:1.3003 1 0; min-width:0; text-align:center;">
-    <img src="/images/portfolioImages/pobs/conceptDrawing.png" alt="Original POBS conceptual design drawing with dimensioned views of the hull" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Original concept drawing by an earlier POBS team member</em>
+<div class="img-row" style="margin-bottom:0;">
+  <div class="img-cell" style="flex:1.3003 1 0;">
+    <img src="/images/portfolioImages/pobs/conceptDrawing.png" alt="Original POBS conceptual design drawing with dimensioned views of the hull" class="img-fill">
+    <em class="cap">Original concept drawing by an earlier POBS team member</em>
   </div>
-  <div style="flex:1.9911 1 0; min-width:0; text-align:center;">
-    <img src="/images/portfolioImages/pobs/cadRender/cadRender.png" alt="CAD Render of the current POBS CAD assembly" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Current POBS assembly</em>
+  <div class="img-cell" style="flex:1.9911 1 0;">
+    <img src="/images/portfolioImages/pobs/cadRender/cadRender.png" alt="CAD Render of the current POBS CAD assembly" class="img-fill">
+    <em class="cap">Current POBS assembly</em>
   </div>
 </div>
 

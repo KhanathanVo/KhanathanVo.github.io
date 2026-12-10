@@ -20,23 +20,23 @@ timeline: "January 2026 – Present"
 - Designed multiple high-torque (30 N·m) power transmission systems: a **10:1 cycloidal drive**, a **24.3:1 gear and sprocket system**, and a **20:1 gear train**, fabricated via 3D printing and CNC-milled aluminum
 - Constructed a chain and sprocket transmission system to transfer **30 N·m across 55 cm**
 
-<img src="/images/portfolioImages/blnc/finalAssembly.jpg" alt="The finished BLNC mechanical assembly: white 3D-printed body on aluminum legs with wheels" style="display:block; width:100%; max-width:480px; margin:0 auto;">
+<img src="/images/portfolioImages/blnc/finalAssembly.jpg" alt="The finished BLNC mechanical assembly: white 3D-printed body on aluminum legs with wheels" class="img-center" style="max-width:480px;">
 <p align="center"><em>Finished mechanical assembly</em></p>
 
 ## Power Transmission
 
-<div style="display:flex; gap:15px; align-items:flex-start;">
-  <div style="flex:1.0 1 0; min-width:0; text-align:center;">
-    <img src="/images/portfolioImages/blnc/gearboxCycloidal.png" alt="CAD model of a cycloidal gearbox" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">CAD model of a cycloidal gearbox</em>
+<div class="img-row" style="margin-bottom:0;">
+  <div class="img-cell" style="flex:1.0 1 0;">
+    <img src="/images/portfolioImages/blnc/gearboxCycloidal.png" alt="CAD model of a cycloidal gearbox" class="img-fill">
+    <em class="cap">CAD model of a cycloidal gearbox</em>
   </div>
-  <div style="flex:0.9935 1 0; min-width:0; text-align:center;">
-    <img src="/images/portfolioImages/blnc/gearboxPlanetary.png" alt="CAD model of a planetary gearbox" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">CAD model of a planetary gearbox</em>
+  <div class="img-cell" style="flex:0.9935 1 0;">
+    <img src="/images/portfolioImages/blnc/gearboxPlanetary.png" alt="CAD model of a planetary gearbox" class="img-fill">
+    <em class="cap">CAD model of a planetary gearbox</em>
   </div>
-  <div style="flex:0.7864 1 0; min-width:0; text-align:center;">
-    <img src="/images/portfolioImages/blnc/gearboxGearSprocket.png" alt="CAD model of a spur gear and sprocket gearbox" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">CAD model of a spur gearbox</em>
+  <div class="img-cell" style="flex:0.7864 1 0;">
+    <img src="/images/portfolioImages/blnc/gearboxGearSprocket.png" alt="CAD model of a spur gear and sprocket gearbox" class="img-fill">
+    <em class="cap">CAD model of a spur gearbox</em>
   </div>
 </div>
 
@@ -45,51 +45,51 @@ timeline: "January 2026 – Present"
 - However, it was decided to use a **spur gear train** that utilizes multiple different 20 DP gears to end in a **20:1 gear ratio**
 - This is to facilitate the advancement of the project timeline to finish either this semester or next semester
 
-<img src="/images/portfolioImages/blnc/gearboxAssembled.jpg" alt="The assembled spur gear train inside the 3D-printed gearbox housing" style="display:block; width:100%; max-width:432px; margin:0 auto;">
+<img src="/images/portfolioImages/blnc/gearboxAssembled.jpg" alt="The assembled spur gear train inside the 3D-printed gearbox housing" class="img-center" style="max-width:432px;">
 <p align="center"><em>Assembled spur gear train</em></p>
 
 - So, spur gears were chosen due to their ease of assembly and iteration
 
 ### Chassis Visual Design
 
-<img src="/images/portfolioImages/blnc/shoulder.jpg" alt="The 3D-printed shoulder section of the BLNC chassis with its bearings and wiring" style="display:block; width:100%; max-width:432px; margin:0 auto;">
+<img src="/images/portfolioImages/blnc/shoulder.jpg" alt="The 3D-printed shoulder section of the BLNC chassis with its bearings and wiring" class="img-center" style="max-width:432px;">
 <p align="center"><em>The shoulder</em></p>
 
 - The shoulder is part of the chassis and was the first part designed for this robot; most of the chassis takes its angular design and visual elements from it
 
 ### Middle Chassis
 
-<div style="display:flex; gap:15px; align-items:flex-start;">
-  <div style="flex:1.3333 1 0; min-width:0; text-align:center;">
-    <img src="/images/portfolioImages/blnc/chassisSupportTube.jpg" alt="Aluminum square tube passing through the 3D-printed middle chassis" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Aluminum square tube running through the middle chassis</em>
+<div class="img-row" style="margin-bottom:0;">
+  <div class="img-cell" style="flex:1.3333 1 0;">
+    <img src="/images/portfolioImages/blnc/chassisSupportTube.jpg" alt="Aluminum square tube passing through the 3D-printed middle chassis" class="img-fill">
+    <em class="cap">Aluminum square tube running through the middle chassis</em>
   </div>
-  <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
-    <img src="/images/portfolioImages/blnc/chassisSprocketMount.jpg" alt="Machined aluminum sprocket bolted to the middle chassis with the drive chain" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Machined sprocket secured to the middle chassis</em>
+  <div class="img-cell" style="flex:0.7500 1 0;">
+    <img src="/images/portfolioImages/blnc/chassisSprocketMount.jpg" alt="Machined aluminum sprocket bolted to the middle chassis with the drive chain" class="img-fill">
+    <em class="cap">Machined sprocket secured to the middle chassis</em>
   </div>
 </div>
 
 - An **aluminum square tube** runs through the middle chassis to support it against bending
 - The machined sprocket is secured to the middle chassis, and the tube passes through it as a skeleton that also lets wires cross through the chassis
 
-<img src="/images/portfolioImages/blnc/gearSprocketCad.png" alt="CAD model of the hybrid gear and sprocket reduction system inside the robot body" style="display:block; width:100%; height:auto;">
+<img src="/images/portfolioImages/blnc/gearSprocketCad.png" alt="CAD model of the hybrid gear and sprocket reduction system inside the robot body" class="img-fill">
 <p align="center"><em>CAD model of the hybrid gear/sprocket reduction system</em></p>
 
-<img src="/images/portfolioImages/blnc/gearSprocketAssembled.jpg" alt="The assembled hybrid gear and sprocket reduction system with its chain running down the robot body" style="display:block; width:100%; max-width:432px; margin:0 auto;">
+<img src="/images/portfolioImages/blnc/gearSprocketAssembled.jpg" alt="The assembled hybrid gear and sprocket reduction system with its chain running down the robot body" class="img-center" style="max-width:432px;">
 <p align="center"><em>Assembled hybrid gear/sprocket reduction system</em></p>
 
 - The middle chassis utilizes a **24.3:1 reduction ratio** that uses a combination of a 4.25:1 gear ratio and a 5.7:1 sprocket reduction ratio
 - It needs lots of torque to be able to lift the long **40 cm arm** that will need to carry up to **3 kg** on its end
 
-<div style="display:flex; gap:15px; align-items:flex-start; max-width:600px; margin:0 auto;">
-  <div style="flex:1.1516 1 0; min-width:0; text-align:center;">
-    <img src="/images/portfolioImages/blnc/gt2PulleyCad.png" alt="CAD model of a 3D-printed GT2 timing belt pulley" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">CAD of a 3D-Printed GT2 Pulley</em>
+<div class="img-row" style="max-width:600px; margin-top:0; margin-bottom:0;">
+  <div class="img-cell" style="flex:1.1516 1 0;">
+    <img src="/images/portfolioImages/blnc/gt2PulleyCad.png" alt="CAD model of a 3D-printed GT2 timing belt pulley" class="img-fill">
+    <em class="cap">CAD of a 3D-Printed GT2 Pulley</em>
   </div>
-  <div style="flex:0.75 1 0; min-width:0; text-align:center;">
-    <img src="/images/portfolioImages/blnc/chainTransmission.jpg" alt="Roller chains running down the aluminum legs of the robot to the wheels" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Final Chain Transmission</em>
+  <div class="img-cell" style="flex:0.75 1 0;">
+    <img src="/images/portfolioImages/blnc/chainTransmission.jpg" alt="Roller chains running down the aluminum legs of the robot to the wheels" class="img-fill">
+    <em class="cap">Final Chain Transmission</em>
   </div>
 </div>
 
@@ -103,14 +103,14 @@ timeline: "January 2026 – Present"
 
 ### Safety Struts
 
-<div style="display:flex; gap:15px; align-items:flex-start;">
-  <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
-    <img src="/images/portfolioImages/blnc/strutDetached.jpg" alt="A black safety strut on a table with a tennis ball on its foot" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Safety strut, detached</em>
+<div class="img-row" style="margin-bottom:0;">
+  <div class="img-cell" style="flex:0.7500 1 0;">
+    <img src="/images/portfolioImages/blnc/strutDetached.jpg" alt="A black safety strut on a table with a tennis ball on its foot" class="img-fill">
+    <em class="cap">Safety strut, detached</em>
   </div>
-  <div style="flex:0.7500 1 0; min-width:0; text-align:center;">
-    <img src="/images/portfolioImages/blnc/strutAttached.jpg" alt="Safety struts mounted on the robot, with tennis balls on their feet" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Safety strut attached to BLNC</em>
+  <div class="img-cell" style="flex:0.7500 1 0;">
+    <img src="/images/portfolioImages/blnc/strutAttached.jpg" alt="Safety struts mounted on the robot, with tennis balls on their feet" class="img-fill">
+    <em class="cap">Safety strut attached to BLNC</em>
   </div>
 </div>
 

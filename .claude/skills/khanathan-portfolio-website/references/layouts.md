@@ -3,6 +3,12 @@
 Copy these patterns rather than inventing new ones, so every page looks the same. All of them are
 plain HTML inside the Markdown page; Kramdown passes them through untouched.
 
+Use the shared classes from `_sass/layout/_project-media.scss` instead of writing the same inline
+styles again: `img-fill` (image fills its box), `img-center` (centred image; size limit inline, e.g.
+`style="max-width:480px;"`), `img-row` (images side by side, 15px gap and 15px below), `img-cell`
+(one image + caption in a row; keep its `flex:<ratio> 1 0` inline) and `cap` (small row caption).
+Only what's special to one image (its flex ratio, max-width, aspect-ratio) stays inline.
+
 ## Contents
 1. Main image at the top of a page
 2. Captions
@@ -30,7 +36,7 @@ Either Markdown (full content width):
 or, for tall/portrait images, a capped width:
 
 ```html
-<img src="/images/portfolioImages/hercOpenSourceLeg/openSourceLeg.jpg" alt="…" style="display:block; width:100%; max-width:480px; margin:0 auto;">
+<img src="/images/portfolioImages/hercOpenSourceLeg/openSourceLeg.jpg" alt="…" class="img-center" style="max-width:480px;">
 ```
 
 ## 2. Captions
@@ -44,7 +50,7 @@ Under a single image or video:
 Inside a flex cell (side-by-side images):
 
 ```html
-<em style="font-size:0.85em;">Current POBS assembly</em>
+<em class="cap">Current POBS assembly</em>
 ```
 
 ## 3. Side-by-side images at equal height
@@ -53,14 +59,14 @@ Give each cell `flex: <width ÷ height of its image> 1 0` — then images of dif
 the same height. Compute the ratio from the real pixel size (`PIL.Image.open(f).size`), 4 decimals.
 
 ```html
-<div style="display:flex; gap:15px; align-items:flex-start;">
-  <div style="flex:1.3003 1 0; min-width:0; text-align:center;">
-    <img src="/images/portfolioImages/pobs/conceptDrawing.png" alt="…" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Original concept drawing by an earlier POBS team member</em>
+<div class="img-row" style="margin-bottom:0;">
+  <div class="img-cell" style="flex:1.3003 1 0;">
+    <img src="/images/portfolioImages/pobs/conceptDrawing.png" alt="…" class="img-fill">
+    <em class="cap">Original concept drawing by an earlier POBS team member</em>
   </div>
-  <div style="flex:1.7817 1 0; min-width:0; text-align:center;">
-    <img src="/images/portfolioImages/pobs/chassisAssembly.gif" alt="…" style="display:block; width:100%; height:auto;">
-    <em style="font-size:0.85em;">Current POBS assembly</em>
+  <div class="img-cell" style="flex:1.7817 1 0;">
+    <img src="/images/portfolioImages/pobs/chassisAssembly.gif" alt="…" class="img-fill">
+    <em class="cap">Current POBS assembly</em>
   </div>
 </div>
 ```
@@ -74,7 +80,7 @@ When asked to put images "side by side" as squares, square-crop the files first
 Shrink a pair by capping the flex container:
 
 ```html
-<div style="display:flex; gap:15px; align-items:flex-start; max-width:600px; margin:0 auto;"> … </div>
+<div class="img-row" style="max-width:600px; margin-top:0; margin-bottom:0;"> … </div>
 ```
 
 Shrink one image: lower its `max-width` (e.g. 480px → 432px is "about 10% smaller").
@@ -85,9 +91,9 @@ Rows of 3 equal square cells; pad the last row with an empty cell so sizes stay 
 
 ```html
 <div style="display:flex; gap:15px; margin-bottom:15px;">
-  <div style="flex:1 1 0; min-width:0; text-align:center;">
+  <div class="img-cell" style="flex:1 1 0;">
     <img src="…/ankleElectronicsCover.png" alt="CAD model of the ankle electronics cover" style="display:block; width:100%; aspect-ratio:1/1; object-fit:contain;">
-    <em style="font-size:0.85em;">1. Ankle Electronics Cover</em>
+    <em class="cap">1. Ankle Electronics Cover</em>
   </div>
   … two more cells …
 </div>
@@ -105,7 +111,7 @@ Always MP4 (not GIF) for clips from a phone: much smaller. Encode with
 240 fps slow-motion clip add `-r 30`. Then grab a thumbnail frame: `ffmpeg -i OUT.mp4 -frames:v 1 -q:v 3 <name>Thumbnail.jpg`.
 
 ```html
-<video src="/images/…/legTest.mp4" poster="/images/…/legTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="…" style="display:block; width:100%; max-width:360px; margin:0 auto;"></video>
+<video src="/images/…/legTest.mp4" poster="/images/…/legTestThumbnail.jpg" controls autoplay loop muted playsinline aria-label="…" class="img-center" style="max-width:360px;"></video>
 <p align="center"><em>Actuator test of the HOSL</em></p>
 ```
 

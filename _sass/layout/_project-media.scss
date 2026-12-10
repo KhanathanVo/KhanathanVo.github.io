@@ -1,0 +1,42 @@
+/* ==========================================================================
+   Shared styles for images, image rows and captions on project pages
+   (used in _portfolio, _side_projects, _archived_projects; see the skill's references/layouts.md)
+
+   img-fill    image that fills its box:            <img class="img-fill" …>
+   img-center  image centred under a size limit:    <img class="img-center" style="max-width:480px;" …>
+   img-row     images side by side:                 <div class="img-row"> … </div>
+               (15px gap, 15px below; add style="max-width:480px;" to keep a row narrow and centred)
+   img-cell    one image + caption in a row; its share of the width stays inline:
+               <div class="img-cell" style="flex:1.3333 1 0;"> … </div>
+   cap         small caption under an image in a row:  <em class="cap">1. Knee Cover</em>
+   ========================================================================== */
+
+.img-fill {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.img-center {
+  display: block;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.img-row {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  margin-bottom: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.img-cell {
+  min-width: 0;
+  text-align: center;
+}
+
+.cap {
+  font-size: 0.85em;
+}
