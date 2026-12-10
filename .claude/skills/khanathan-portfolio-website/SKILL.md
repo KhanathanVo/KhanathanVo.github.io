@@ -249,7 +249,8 @@ Read `images/README.md`. In short:
      of that colour see-through (POBS: the clear polycarbonate tube; Khanh wanted it transparent).
   2. `bash prep_model.sh fixed.glb opt.glb` - compress.
   3. Poster: screenshot the loaded viewer (`toBlob`) at the starting angle, so it matches.
-  Wide models need `orbit="… 125%"` or phones crop them. 7.8 MB POBS export → 1 MB.
+  Wide models need `orbit="… 125%"` or phones crop them. Textured exports (SolidWorks appearances
+  like brushed metal) work the same way; textures stay sRGB and are untouched. 9 MB → 1.4 MB.
   Drawn edge lines were tried and dropped (Khanh: "faster and cleaner" without them; they also
   came out misplaced on repeated parts), so models show surfaces only.
 
