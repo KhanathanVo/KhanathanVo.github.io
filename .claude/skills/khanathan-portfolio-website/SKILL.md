@@ -235,11 +235,15 @@ Read `images/README.md`. In short:
   Check with `ffprobe` that the MP4 has no audio stream before committing. Slow-motion phone clips
   (240 fps) are saved at 30 fps, real speed, unless Khanh asks for slow motion.
 - Keep everything an image uses (alt text, captions) free of usernames and personal data.
-- **Upload PNG/JPG only, never commit `.webp`.** On publish, `scripts/make-webp.py` makes WebP copies
+- **Upload PNG/JPG/GIF only, never commit `.webp`.** On publish, `scripts/make-webp.py` makes WebP copies
+  (GIFs become animated WebP, same frames and timing, usually 1.2-6x smaller)
   and `_plugins/webp-images.rb` points `<img>` tags at them (only when the copy is ≥10% smaller);
   links around images keep the PNG/JPG, so "click to enlarge" and saving from it give the original.
   Favicons and `socialPreview.png` are skipped. To see the site exactly as published, run
   `python3 scripts/make-webp.py` before the local build (the copies are gitignored).
+  Keep looping clips that should act like pictures as GIFs, not MP4: Khanh wants them non-clickable,
+  and iPhones in Low Power Mode don't autoplay videos but do play animated images. A GIF and a
+  PNG/JPG with the same name would share one .webp, so give them different names.
 - **3D models** (`.glb`): folder named after the model with a `…Poster.png`, e.g.
   `pobs/chassisModel/chassisModel.glb` + `chassisModelPoster.png`. Shrink with
   `scripts/prep_model.sh in.glb <dest>.glb` (Draco); keep under 25 MB. Show with the include in
