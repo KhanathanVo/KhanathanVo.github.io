@@ -1,0 +1,130 @@
+/* PREVIEW look B: "Bathymetry" - from POBS's job of mapping the bottom of bodies of water.
+   The page gets deeper (darker) as you scroll, a contour map sits behind everything,
+   a depth gauge on the right reads 0 m to 10 m (POBS's rated depth) as you scroll,
+   project images sit on sonar rings, and the facts read like an instrument panel. */
+:root {
+  --sn-top: #d4fffc;
+  --sn-deep: #9fdadc;
+  --sn-panel: rgba(255, 255, 255, 0.5);
+  --sn-panel-line: rgba(15, 124, 135, 0.28);
+  --sn-ink: #12434a;
+  --sn-acc: #0f7c87;
+  --sn-ring: rgba(15, 124, 135, 0.14);
+  --sn-map: url("contours-light.svg");
+}
+html[data-theme="dark"] {
+  --sn-top: #283d45;
+  --sn-deep: #111d22;
+  --sn-panel: rgba(10, 24, 30, 0.45);
+  --sn-panel-line: rgba(79, 209, 217, 0.25);
+  --sn-ink: #d7f6f7;
+  --sn-acc: #4fd1d9;
+  --sn-ring: rgba(79, 209, 217, 0.12);
+  --sn-map: url("contours-dark.svg");
+}
+
+html { background: var(--sn-deep); }
+body {
+  background:
+    var(--sn-map) right -260px top 40px / 1250px auto no-repeat,
+    linear-gradient(180deg, var(--sn-top) 0, var(--sn-top) 240px, var(--sn-deep) 100%);
+  background-attachment: fixed, scroll;
+}
+
+.page__title { font-size: 2.2rem; letter-spacing: -0.015em; color: var(--sn-ink); }
+.page__content h2 { border-bottom: 1px solid var(--sn-panel-line) !important; }
+.page__content h2::before {
+  content: ""; display: inline-block; width: 0.55em; height: 0.55em; margin-right: 0.5em;
+  border-radius: 50%; border: 2px solid var(--sn-acc); vertical-align: 0.08em;
+  box-shadow: 0 0 0 4px var(--sn-ring);
+}
+
+/* ---------- project selection area: sonar returns in a 2-column grid ---------- */
+.archive { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; align-items: start; }
+.archive > :not(.list__item) { grid-column: 1 / -1; }
+.list__item { margin: 0; }
+.look-card {
+  display: flex; flex-direction: column;
+  background: var(--sn-panel);
+  border: 1px solid var(--sn-panel-line);
+  border-radius: 18px;
+  overflow: hidden;
+  backdrop-filter: blur(3px);
+  margin: 0; padding: 0;
+}
+.look-card .archive__item-excerpt, .look-card .archive__item-excerpt > p { display: contents; }
+.look-card .look-media {
+  order: -1;
+  display: flex; align-items: center; justify-content: center;
+  height: 260px; padding: 1.2rem;
+  background:
+    repeating-radial-gradient(circle at 50% 55%, transparent 0 34px, var(--sn-ring) 34px 35px),
+    radial-gradient(circle at 50% 55%, var(--sn-ring), transparent 70%);
+  border-bottom: 1px solid var(--sn-panel-line);
+}
+.look-card .look-media img { max-width: 100%; max-height: 220px; width: auto; height: auto; }
+.look-card .look-media .glow-stack, .look-card .look-media .mc-stack { max-width: 100%; }
+.look-card .look-media .glow-stack img.glow-target { max-height: 210px; }
+.look-card .archive__item-title { margin: 1rem 1.2rem 0.2rem; font-size: 1.15rem; line-height: 1.25; }
+.look-card .archive__item-title a { color: var(--sn-ink); text-decoration: none; }
+.look-card .archive__item-title a:hover { color: var(--sn-acc); }
+.look-card .look-date { margin: 0 1.2rem; font-size: 0.8rem; color: var(--sn-acc); }
+.look-card .look-date strong { display: none; }
+.look-card .look-blurb { margin: 0.5rem 1.2rem 1.2rem; font-size: 0.85rem; line-height: 1.5; }
+
+/* ---------- project page: instrument panel ---------- */
+.look-glance {
+  margin: 0 0 2rem;
+  background: var(--sn-panel);
+  border: 1px solid var(--sn-panel-line);
+  border-radius: 16px;
+  padding: 0.3rem 0;
+}
+.look-glance__title { display: none; }
+.look-glance dl { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr) minmax(0, 1fr); margin: 0; }
+.look-glance dt { display: none; }
+.look-glance dd { margin: 0; padding: 0.7rem 1.1rem; font-size: 0.9rem; line-height: 1.4; color: var(--sn-ink); }
+.look-glance dd::before {
+  display: block; font-family: "Space Grotesk", sans-serif; font-size: 0.72rem; font-weight: 500;
+  color: var(--sn-acc); margin-bottom: 0.15rem;
+}
+.look-glance dd::before { content: attr(data-label); }
+.look-glance dd.look-tools { grid-column: 1 / -1; border-top: 1px solid var(--sn-panel-line); }
+.look-tools span { display: inline-block; margin: 0.15rem 0.35rem 0.15rem 0; padding: 0.1rem 0.65rem; border-radius: 999px; background: var(--sn-ring); font-size: 0.82rem; }
+
+/* ---------- home ---------- */
+.look-home .page__content > .look-lead {
+  font-family: "Space Grotesk", sans-serif; font-size: 1.5rem; line-height: 1.35; font-weight: 500; color: var(--sn-ink);
+}
+.look-featured__title { border: 0 !important; font-size: 1.05rem !important; }
+.look-featured__row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.look-feat-card {
+  display: flex; flex-direction: column; text-decoration: none !important; color: var(--sn-ink) !important;
+  background: var(--sn-panel); border: 1px solid var(--sn-panel-line); border-radius: 16px; overflow: hidden;
+}
+.look-feat-card__img {
+  height: 140px; display: flex; align-items: center; justify-content: center; padding: 0.8rem;
+  background: repeating-radial-gradient(circle at 50% 55%, transparent 0 22px, var(--sn-ring) 22px 23px);
+}
+.look-feat-card__img img { max-height: 120px; max-width: 100%; object-fit: contain; }
+.look-feat-card__name { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 0.9rem; line-height: 1.25; padding: 0.7rem 0.9rem 0; }
+.look-feat-card__when { font-size: 0.75rem; color: var(--sn-acc); padding: 0.2rem 0.9rem 0.8rem; }
+
+/* ---------- depth gauge ---------- */
+.look-depth { display: none; }
+@media (min-width: 1024px) {
+  body { padding-right: 56px; }
+  .look-depth { display: block; position: fixed; right: 14px; top: 100px; bottom: 40px; width: 40px; z-index: 5; pointer-events: none; }
+  .look-depth__rail { position: absolute; right: 6px; top: 0; bottom: 0; width: 1px; background: var(--sn-panel-line); }
+  .look-depth__tick { position: absolute; right: 0; width: 5px; height: 1px; background: var(--sn-panel-line); font: 500 0.62rem/1 "Space Grotesk", sans-serif; color: var(--global-text-color-light); text-indent: -34px; white-space: nowrap; }
+  .look-depth__tick.is-major { width: 10px; }
+  .look-depth__tick:first-child { text-indent: -9999px; }
+  .look-depth__probe { position: absolute; right: -5px; width: 11px; height: 11px; margin-top: -5px; border-radius: 50%; background: var(--sn-acc); box-shadow: 0 0 0 4px var(--sn-ring); }
+  .look-depth__probe b { position: absolute; right: 18px; top: -3px; font: 700 0.68rem/1 "Space Grotesk", sans-serif; color: var(--sn-acc); white-space: nowrap; background: var(--sn-top); padding: 2px 4px; border-radius: 4px; }
+}
+@media (max-width: 900px) {
+  .archive { grid-template-columns: 1fr; }
+  .look-featured__row { grid-template-columns: 1fr; }
+  .look-glance dl { grid-template-columns: 1fr; }
+}
+.look-featured { margin: 2rem 0 2.4rem; }
