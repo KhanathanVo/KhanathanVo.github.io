@@ -47,7 +47,7 @@ timeline: "August 2024 – April 2025"
  - While rollers were a cool idea, they ultimately lost out to the efficiency of the simpler curved line
 
 <img src="/images/archivedProjectImages/aggieRoboticsWhoop5/rollerSpacingAdapter.png" alt="Small grey 3D-printed adapter block with a row of three holes" class="img-center" style="max-width:257px;">
-<p align="center"><em>Adapter for adjusting the spacing between the intake rollers</em></p>
+<p align="center"><em>Adapter for adjusting the mounting for the intake rollers</em></p>
 
  - Intake is also not pictured. This adaptor was designed to adjust the spacing for an existing intake system.
  - The current intake used C-channels to mount onto the chassis, but those were deemed unsuitable after a manufacturing error caused the chassis width to be slightly too wide
