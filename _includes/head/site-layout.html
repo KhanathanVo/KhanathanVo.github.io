@@ -1,0 +1,18 @@
+{% comment %}
+  Site layout ("CAD workspace"): styles in assets/css/site-layout.css, page structure built by
+  assets/js/site-layout.js (feature tree, Properties panel, status bar, project cards, Home's Featured table).
+  The template below lists every project for the feature tree and Home; it is filled in automatically.
+{% endcomment %}
+<link rel="stylesheet" href="{{ base_path }}/assets/css/site-layout.css">
+<script src="{{ base_path }}/assets/js/site-layout.js" defer></script>
+<template id="look-projects">
+  {% assign cols = "portfolio|Portfolio,side_projects|Side Projects,archived_projects|Archived Projects" | split: "," %}
+  {% for c in cols %}{% assign cc = c | split: "|" %}
+  <div class="look-col" data-name="{{ cc[1] }}" data-url="{{ base_path }}/{{ cc[0] | replace: '_', '-' }}/">
+    {% assign colobj = site.collections | where: "label", cc[0] | first %}{% assign docs = colobj.docs | sort: "date" | reverse %}
+    {% for post in docs %}{% unless post.published == false %}
+    <a class="look-proj" href="{{ base_path }}{{ post.url }}" data-title="{{ post.title | escape }}" data-timeline="{{ post.timeline }}" data-slug="{{ post.slug }}">{{ post.excerpt | markdownify }}</a>
+    {% endunless %}{% endfor %}
+  </div>
+  {% endfor %}
+</template>
