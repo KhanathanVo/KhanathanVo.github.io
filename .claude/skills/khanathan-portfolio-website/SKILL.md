@@ -244,6 +244,10 @@ Read `images/README.md`. In short:
   `pobs/chassisModel/chassisModel.glb` + `chassisModelPoster.png`. Shrink with
   `scripts/prep_model.sh in.glb <dest>.glb` (Draco); keep under 25 MB. Show with the include in
   references/layouts.md §12, never in an excerpt. Steps for a SolidWorks export (all in `scripts/`):
+  0. Check that mirrored parts kept their appearance: SolidWorks exports mirrored configurations
+     without it (POBS: FinV4-1/-4 came out plain orange, FinV4-2/-3 brushed steel). Fix with
+     `node copy_appearance.mjs in.glb out.glb --from FinV4-2 --to FinV4-1,FinV4-4` (run from a
+     folder with the gltf-transform npm packages; it also makes the missing texture coordinates).
   1. `python3 fix_solidworks_glb.py in.glb fixed.glb [--clear 0.75,1,1 --alpha 0.3]` - SolidWorks
      saves colours too bright for glTF (everything looks pale); this fixes them. `--clear` makes parts
      of that colour see-through (POBS: the clear polycarbonate tube; Khanh wanted it transparent).
