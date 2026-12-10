@@ -12,7 +12,6 @@
   --cad-sel: rgba(15, 124, 135, 0.14);
   --cad-vp-top: #ffffff;
   --cad-vp-bot: #c9f3f0;
-  --cad-grid: rgba(15, 124, 135, 0.10);
 }
 html[data-theme="dark"] {
   --cad-chrome: #1c2b31;
@@ -24,7 +23,6 @@ html[data-theme="dark"] {
   --cad-sel: rgba(79, 209, 217, 0.16);
   --cad-vp-top: #3a5560;
   --cad-vp-bot: #1d2d33;
-  --cad-grid: rgba(79, 209, 217, 0.08);
 }
 
 body.cad {
@@ -54,11 +52,6 @@ body.cad {
   float: none !important; width: auto !important; margin: 0 !important;
   padding: 2rem clamp(1.2rem, 3vw, 3rem) 5rem !important;
   position: relative;
-  background-image:
-    linear-gradient(var(--cad-grid) 1px, transparent 1px),
-    linear-gradient(90deg, var(--cad-grid) 1px, transparent 1px);
-  background-size: 40px 40px;
-  background-position: -1px -1px;
 }
 .cad .page__inner-wrap { max-width: 860px; margin: 0 auto; }
 .cad #main > .archive { max-width: none; }
