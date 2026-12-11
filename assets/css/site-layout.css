@@ -422,3 +422,8 @@ body.cad-dragging iframe, body.cad-dragging model-viewer { pointer-events: none;
   .cad.cad-has-props .cad-triad { right: 12px; }
 }
 .cad-tree, .cad-props { overflow-x: hidden; }
+
+/* ===== round 10: footer text lines up with the page text; About intro above Featured ===== */
+.cad .page__footer footer { margin-left: 0 !important; margin-right: 0 !important; max-width: none !important; padding-left: clamp(1.2rem, 3vw, 3rem) !important; }
+.cadx-intro { margin: 1.6rem 0 0; max-width: 62ch; font-size: 1.1rem; line-height: 1.55; color: var(--cad-ink); }
+.cadx-intro p { margin: 0 0 0.4rem; }

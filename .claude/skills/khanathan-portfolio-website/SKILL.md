@@ -106,7 +106,7 @@ the browser on every page; `assets/css/site-layout.css` styles it (all rules are
   Keep the `Role: <role> · <team>` / `Tools: a, b, c` format.
 - **Contents** lives in the feature tree: on a project page its section list hangs under the open
   project like a timeline (active section highlighted). Tree arrows sit ~16 px in from the edge.
-- **Status bar** (bottom): "Viewing: <page>", College Station, Texas A&M, "MMGS".
+- **Status bar** (bottom): "Viewing: <page>", Houston, Texas A&M, "MMGS".
 - **Project selection area**: big tiles, **two per row** (one on phones): image on top, title,
   timeline, excerpt line. The excerpt images stay inside `.archive__item-excerpt`, so glows and the
   runner punch work unchanged. `fitGlows()` shows each CAD image at the size its excerpt asks for
@@ -128,6 +128,12 @@ the browser on every page; `assets/css/site-layout.css` styles it (all rules are
   remembered in localStorage. Wide screens only (the Properties tab above 1100 px, the tree's above 760 px).
 - No name button at the top left of the top bar (Khanh removed it); the Properties panel has no
   "At a glance" title, and its Role/Team/Timeline/Tools labels are larger.
+- GitHub/LinkedIn links appear only in the dark footer (not at the bottom of the tree; Khanh: "same
+  links twice is a bad look"); the footer text lines up with the page text. Location shown: Houston, Texas.
+- Home: the `.cadx-intro` block at the top of `_pages/about.md` (first line + "Here's my currently
+  featured project.") is moved by site-layout.js under the name, above Featured.
+- Cypress Falls glows were remade at their shown heights (`make_glow.py --height 300` for the launcher
+  and tower jig, `--height 163` for the Robot Tour vehicle) so every outline is ~8-9 px like the rest.
 - **Top bar** is one colour edge to edge (`--cad-chrome`); the selected tab is a white tab with no
   extra highlight behind it.
 - Khanh's rules from the previews: **no giant outlined letters** behind projects ("looks horrible"),
@@ -220,10 +226,10 @@ Khanh picked these colours; keep them unless asked.
 
 | | Page | Header (top menu) and footer |
 |---|---|---|
-| Light mode | `#d4fffc`, very pale aqua | `#c3ebe8` (8% darker) |
+| Light mode | `#dbffe6`, pale mint | `#c9ebd4` (8% darker) |
 | Dark mode | `#283d45`, greyish blue | `#203137` (20% darker) |
 
-- Khanh tried `#94e0ff` for light mode first and found it too blue.
+- Khanh tried `#94e0ff` for light mode first and found it too blue, then used `#d4fffc` (pale aqua) until switching to mint `#dbffe6`.
 - The header and footer are a little darker than the page so the site isn't one flat colour; dark
   mode needs a bigger step than light mode for the difference to look the same.
 - Where they're set: `_sass/theme/_default_light.scss` (`--global-bg-color`,

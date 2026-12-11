@@ -29,10 +29,10 @@ $sidebar-screen-min-width   : 1024px;
 /* Default light theme for the site */
 :root {
     --global-base-color                 : #{$primary-color};
-    --global-bg-color                   : #d4fffc;
+    --global-bg-color                   : #dbffe6; /* mint, Khanh's pick (was #d4fffc aqua) */
     --global-accent-color               : #0f7c87; /* menu underline, section lines, active Contents item */
-    --global-header-bg-color            : #c3ebe8; /* 8% darker than the page */
-    --global-footer-bg-color            : #c3ebe8;
+    --global-header-bg-color            : #c9ebd4; /* 8% darker than the page */
+    --global-footer-bg-color            : #c9ebd4;
     --global-border-color               : #9fc9c6; /* visible on the pale aqua */
     --global-dark-border-color          : #7fa9a6;
     --global-code-background-color      : #fafafa;
