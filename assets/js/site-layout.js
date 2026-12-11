@@ -261,7 +261,7 @@
       hero.classList.add('has-featured');
       var ft = document.createElement('div');
       ft.className = 'cadx-featured';
-      ft.innerHTML = '<div class="cadx-featured__row"></div>';
+      ft.innerHTML = '<h2 class="cadx-featured__title">Featured Project</h2><div class="cadx-featured__row"></div>';
       /* the Featured project is rendered by _includes/home-featured.html (so the glow + punch attach); move it here */
       var fe = document.getElementById('home-featured');
       if (fe) {
