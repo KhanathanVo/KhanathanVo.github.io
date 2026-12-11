@@ -161,7 +161,23 @@
     var tree = document.createElement('aside');
     tree.className = 'cad-tree';
     var h = '<div class="cad-tree__who">' + (av ? '<img src="' + esc(av.getAttribute('src')) + '" alt="">' : '') +
-      '<div><b>Khanathan Vo</b><span>B.S. Mechanical Engineering, Class of 2028</span></div></div><div class="cad-tree__label">Projects</div><ul class="cad-tree__root">';
+      '<div><b>Khanathan Vo</b><span>B.S. Mechanical Engineering, Class of 2028</span></div></div>';
+    /* GitHub, LinkedIn and email from the (hidden) theme sidebar, under the name card */
+    var contact = '';
+    if (side) {
+      side.querySelectorAll('.author__urls a').forEach(function (a) {
+        var i = a.querySelector('i');
+        contact += '<a href="' + esc(a.getAttribute('href')) + '"' + (/^https?:/.test(a.getAttribute('href')) ? ' target="_blank" rel="noopener"' : '') + '>' +
+          (i ? '<i class="' + esc(i.className.replace(/icon-pad-right|fa-fw/g, '').trim()) + '" aria-hidden="true"></i>' : '') + esc(a.textContent.trim()) + '</a>';
+      });
+      var mail = side.querySelector('.author__email');
+      if (mail) {
+        var addr = mail.textContent.trim();
+        contact += '<a href="mailto:' + esc(addr) + '"><i class="fas fa-envelope" aria-hidden="true"></i>' + esc(addr) + '</a>';
+      }
+    }
+    if (contact) { h += '<div class="cad-tree__contact">' + contact + '</div>'; }
+    h += '<div class="cad-tree__label">Projects</div><ul class="cad-tree__root">';
     projects().forEach(function (c) {
       var open = here(c.url) || c.items.some(function (it) { return here(it.url); }) || c.name === 'Portfolio';
       h += '<li><details' + (open ? ' open' : '') + '><summary><a class="cad-node' + (here(c.url) ? ' is-current' : '') + '" href="' + esc(c.url) + '">' + FOLDER + esc(c.name) + '</a></summary><ul>';
@@ -241,7 +257,7 @@
       hero.classList.add('has-featured');
       var ft = document.createElement('div');
       ft.className = 'cadx-featured';
-      ft.innerHTML = '<h2 class="cadx-featured__title">Featured</h2><div class="cadx-featured__row"></div>';
+      ft.innerHTML = '<div class="cadx-featured__row"></div>';
       /* the Featured project is rendered by _includes/home-featured.html (so the glow + punch attach); move it here */
       var fe = document.getElementById('home-featured');
       if (fe) {

@@ -128,10 +128,12 @@ the browser on every page; `assets/css/site-layout.css` styles it (all rules are
   remembered in localStorage. Wide screens only (the Properties tab above 1100 px, the tree's above 760 px).
 - No name button at the top left of the top bar (Khanh removed it); the Properties panel has no
   "At a glance" title, and its Role/Team/Timeline/Tools labels are larger.
-- GitHub/LinkedIn links appear only in the dark footer (not at the bottom of the tree; Khanh: "same
-  links twice is a bad look"); the footer text lines up with the page text. Location shown: Houston, Texas.
+- GitHub, LinkedIn and email are listed under the name card at the top of the tree (read from the
+  hidden theme sidebar) and in the dark footer; not at the bottom of the tree (Khanh: "same links
+  twice is a bad look"). The footer text lines up with the page text. Location shown: Houston, Texas.
 - Home: the `.cadx-intro` block at the top of `_pages/about.md` (first line + "Here's my currently
-  featured project.") is moved by site-layout.js under the name, above Featured.
+  featured project.", a blank line apart) is moved by site-layout.js under the name, right above the
+  featured box. The box has no "Featured" heading or line (Khanh removed it; the sentence introduces it).
 - Cypress Falls glows were remade at their shown heights (`make_glow.py --height 300` for the launcher
   and tower jig, `--height 163` for the Robot Tour vehicle) so every outline is ~8-9 px like the rest.
 - **Top bar** is one colour edge to edge (`--cad-chrome`); the selected tab is a white tab with no
@@ -226,10 +228,10 @@ Khanh picked these colours; keep them unless asked.
 
 | | Page | Header (top menu) and footer |
 |---|---|---|
-| Light mode | `#dbffe6`, pale mint | `#c9ebd4` (8% darker) |
+| Light mode | `#edfff3`, very pale mint | `#daebe0` (8% darker) |
 | Dark mode | `#283d45`, greyish blue | `#203137` (20% darker) |
 
-- Khanh tried `#94e0ff` for light mode first and found it too blue, then used `#d4fffc` (pale aqua) until switching to mint `#dbffe6`.
+- Khanh tried `#94e0ff` for light mode first and found it too blue, then used `#d4fffc` (pale aqua) then mint `#dbffe6` ("too harsh"), now `#edfff3`.
 - The header and footer are a little darker than the page so the site isn't one flat colour; dark
   mode needs a bigger step than light mode for the difference to look the same.
 - Where they're set: `_sass/theme/_default_light.scss` (`--global-bg-color`,
