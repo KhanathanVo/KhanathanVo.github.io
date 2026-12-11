@@ -55,7 +55,7 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
 - The **cross-braced rib pattern** carries loads across the wing while leaving most of the volume hollow, keeping the part light and cutting print time and material
 - The shell is purposely left open to allow water to freely flow through it, preventing the shell from being crushed under external pressure
 - The row of **through holes** along the outer edge is used to mount modular attachments to the outside of the vehicle, such as the fins, a sonar mount, or ballast
-- Two long holes run through the part, allowing every shell component to be mounted along **4 5/16" threaded rods** which acts as the vehicles external skeleton
+- Two long holes run through the part, allowing every shell component to be mounted along **4 5/16" threaded rods** which act as the vehicle's external skeleton
 
 ## Pressure Vessel
 
@@ -78,7 +78,7 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
 
 - The electronics and internal hardware sit on a **modular tray that slides out** of the central bay as one unit.
 - Instead of disassembling the hull to reach a component, the whole internal skeleton can be pulled out, worked on, and slid back in. This makes iteration much faster while electrical and software teams manage the layout.
-- A line of 3d-printed polycarbonate rings (green) is placed along the interior walls of the tube as **internal stiffening rings**, splitting the tube into smaller 10 cm sections to increase its resistance to buckling. The current supported tube was calculated to have a **Factor of Safety of 9.08**
+- A line of 3D-printed polycarbonate rings (green) is placed along the interior walls of the tube as **internal stiffening rings**, splitting the tube into smaller 10 cm sections to increase its resistance to buckling. The current supported tube was calculated to have a **Factor of Safety of 9.08**
 
 ## Future Plans
 

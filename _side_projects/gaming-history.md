@@ -14,7 +14,7 @@ timeline: "August 2020 – Present"
 ## Overview
 
 - As seen above, my BedWars stats are not the greatest
-- Here are some games other I like playing
+- Here are some other games I like playing
 
 ## Fortnite
 
