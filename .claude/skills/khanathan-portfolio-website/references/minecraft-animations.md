@@ -11,7 +11,7 @@ are in `scripts/minecraftAnimations/`; the animation code is in
    The run always takes 1 s, on any screen; the avatar is always the same size
    (`RUN.scale`, 0.79 screen px per sheet px), whatever it runs to.
 2. At 0.7 s (`RUN.deathAt`) the glow switches off at once and the skin dies at double speed
-   (`DEATH.speed: 2`): red tint, falls backwards (perspective warp) with a 30 deg lean, one
+   (`DEATH.speed: 2`): red tint, falls backwards (perspective warp) with a 15 deg lean (was 30), one
    delayed-knockback hop, lands, then vanishes into the smoke puff.
 3. The project opens when the smoke clears, about 2.2 s after the click.
 

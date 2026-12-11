@@ -385,7 +385,7 @@ touch images or excerpts:
    image (glow-stack)** makes the running
    avatar (`runPunchSprites.png`) run in from the right along the image's bottom to its middle and punch it (1 s on
    every screen). At 0.7 s (`RUN.deathAt`) the glow goes off at once and the skin dies like a
-   Minecraft mob at double speed (`DEATH.speed`): red tint, falls backwards with a 30° lean,
+   Minecraft mob at double speed (`DEATH.speed`): red tint, falls backwards with a 15° lean,
    delayed knockback hop, then the smoke puff (`deathSmoke.png`); the project opens when the
    smoke clears (~2.2 s). The Bed Wars card stays; the project page has no punch. Any excerpt
    `.mc-stack` or `.glow-stack` gets it automatically (a new CAD image pasted from `make_glow.py` too);
