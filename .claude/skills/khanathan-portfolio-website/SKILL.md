@@ -133,7 +133,7 @@ the browser on every page; `assets/css/site-layout.css` styles it (all rules are
   twice is a bad look"). The footer text lines up with the page text. Location shown: Houston, Texas.
 - Home: the `.cadx-intro` block at the top of `_pages/about.md` (first line + "Here's my currently
   featured project:", a blank line apart) is moved by site-layout.js under the name, right above the
-  featured box. The box has no "Featured" heading or line (Khanh removed it; the sentence introduces it).
+  "Featured Project" heading with its line, then the featured box.
 - Cypress Falls glows were remade at their shown heights (`make_glow.py --height 300` for the launcher
   and tower jig, `--height 163` for the Robot Tour vehicle) so every outline is ~8-9 px like the rest.
 - **Top bar** is one colour edge to edge (`--cad-chrome`); the selected tab is a white tab with no
