@@ -71,7 +71,7 @@
   var SHORT = { 'pobs': 'POBS', 'blnc': 'BLNC', 'herc-open-source-leg': 'Open-Source Leg', 'hatchling-robot': 'Hatchling',
     'foam-cube-cutting-jig': 'Foam Jig', 'gaming-history': 'Gaming', 'mechanical-incubator-tournament': 'Incubator',
     'print-in-place-mechanisms': 'Print in Place', 'turtle-fidget-spinners': 'Spinners', 'aggie-robotics-whoop5': 'Whoop5',
-    'cypress-falls-science-olympiad': 'Science Olympiad' };
+    'cypress-falls-science-olympiad': 'Science Olympiad', 'meen-curriculum-projects': 'MEEN Curriculum' };
   function slugOf(url) { var m = (url || '').match(/\/([^\/]+)\/?$/); return m ? m[1] : ''; }
   function shortOf(url, title) { return SHORT[slugOf(url)] || title; }
   function projects() {
