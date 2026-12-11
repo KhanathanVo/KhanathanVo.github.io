@@ -158,7 +158,6 @@
     document.body.classList.add('cad');
     var side = document.querySelector('.sidebar');
     var av = side && side.querySelector('img.author__avatar');
-    var links = side ? side.querySelectorAll('.author__urls a') : [];
     var tree = document.createElement('aside');
     tree.className = 'cad-tree';
     var h = '<div class="cad-tree__who">' + (av ? '<img src="' + esc(av.getAttribute('src')) + '" alt="">' : '') +
@@ -171,9 +170,7 @@
       });
       h += '</ul></details></li>';
     });
-    h += '<li><a class="cad-node' + (here('/cv/') ? ' is-current' : '') + '" href="/cv/">' + PART.replace('M8 1.5', 'M3 1.5h10v13H3z M8 1.5') + '<span>CV</span></a></li></ul><div class="cad-tree__links">';
-    links.forEach(function (a) { h += '<a href="' + esc(a.getAttribute('href')) + '">' + esc(a.textContent.trim()) + '</a>'; });
-    h += '</div>';
+    h += '<li><a class="cad-node' + (here('/cv/') ? ' is-current' : '') + '" href="/cv/">' + PART.replace('M8 1.5', 'M3 1.5h10v13H3z M8 1.5') + '<span>CV</span></a></li></ul>';
     tree.innerHTML = h;
     main.insertBefore(tree, main.firstChild);
     resizer(tree, 'left');
@@ -209,7 +206,7 @@
     }
     var bar = document.createElement('div');
     bar.className = 'cad-status';
-    bar.innerHTML = '<span>Viewing: ' + esc(isHome() ? 'Home' : pageTitle()) + '</span><span>College Station, Texas</span><span>Texas A&amp;M University</span><span class="cad-status__units">MMGS</span>';
+    bar.innerHTML = '<span>Viewing: ' + esc(isHome() ? 'Home' : pageTitle()) + '</span><span>Houston, Texas</span><span>Texas A&amp;M University</span><span class="cad-status__units">MMGS</span>';
     document.body.appendChild(bar);
     var triad = document.createElement('div');
     triad.className = 'cad-triad';
@@ -260,6 +257,9 @@
         fe.hidden = false;
         ft.querySelector('.cadx-featured__row').appendChild(fe);
       }
+      /* About page intro (the .cadx-intro block at the top of _pages/about.md) goes above Featured */
+      var intro = document.querySelector('.page__content .cadx-intro');
+      if (intro) { hero.appendChild(intro); }
       hero.appendChild(ft);
     }
   }
