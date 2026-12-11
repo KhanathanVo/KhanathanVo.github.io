@@ -163,19 +163,23 @@
     var h = '<div class="cad-tree__who">' + (av ? '<img src="' + esc(av.getAttribute('src')) + '" alt="">' : '') +
       '<div><b>Khanathan Vo</b><span>B.S. Mechanical Engineering, Class of 2028</span></div></div>';
     /* GitHub, LinkedIn and email from the (hidden) theme sidebar, under the name card */
-    var contact = '';
+    /* longest first, so the list steps down in width: email, LinkedIn, GitHub */
+    var items = [];
     if (side) {
-      side.querySelectorAll('.author__urls a').forEach(function (a) {
-        var i = a.querySelector('i');
-        contact += '<a href="' + esc(a.getAttribute('href')) + '"' + (/^https?:/.test(a.getAttribute('href')) ? ' target="_blank" rel="noopener"' : '') + '>' +
-          (i ? '<i class="' + esc(i.className.replace(/icon-pad-right|fa-fw/g, '').trim()) + '" aria-hidden="true"></i>' : '') + esc(a.textContent.trim()) + '</a>';
-      });
       var mail = side.querySelector('.author__email');
       if (mail) {
         var addr = mail.textContent.trim();
-        contact += '<a href="mailto:' + esc(addr) + '"><i class="fas fa-envelope" aria-hidden="true"></i>' + esc(addr) + '</a>';
+        items.push({ len: addr.length, html: '<a href="mailto:' + esc(addr) + '"><i class="fas fa-envelope" aria-hidden="true"></i>' + esc(addr) + '</a>' });
       }
+      side.querySelectorAll('.author__urls a').forEach(function (a) {
+        var i = a.querySelector('i');
+        var label = a.textContent.trim();
+        items.push({ len: label.length, html: '<a href="' + esc(a.getAttribute('href')) + '"' + (/^https?:/.test(a.getAttribute('href')) ? ' target="_blank" rel="noopener"' : '') + '>' +
+          (i ? '<i class="' + esc(i.className.replace(/icon-pad-right|fa-fw/g, '').trim()) + '" aria-hidden="true"></i>' : '') + esc(label) + '</a>' });
+      });
     }
+    items.sort(function (x, y) { return y.len - x.len; });
+    var contact = items.map(function (x) { return x.html; }).join('');
     if (contact) { h += '<div class="cad-tree__contact">' + contact + '</div>'; }
     h += '<div class="cad-tree__label">Projects</div><ul class="cad-tree__root">';
     projects().forEach(function (c) {

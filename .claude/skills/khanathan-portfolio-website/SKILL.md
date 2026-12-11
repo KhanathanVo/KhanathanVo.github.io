@@ -128,11 +128,11 @@ the browser on every page; `assets/css/site-layout.css` styles it (all rules are
   remembered in localStorage. Wide screens only (the Properties tab above 1100 px, the tree's above 760 px).
 - No name button at the top left of the top bar (Khanh removed it); the Properties panel has no
   "At a glance" title, and its Role/Team/Timeline/Tools labels are larger.
-- GitHub, LinkedIn and email are listed under the name card at the top of the tree (read from the
+- Email, LinkedIn and GitHub (longest first, Khanh's order) are listed under the name card at the top of the tree (read from the
   hidden theme sidebar) and in the dark footer; not at the bottom of the tree (Khanh: "same links
   twice is a bad look"). The footer text lines up with the page text. Location shown: Houston, Texas.
 - Home: the `.cadx-intro` block at the top of `_pages/about.md` (first line + "Here's my currently
-  featured project.", a blank line apart) is moved by site-layout.js under the name, right above the
+  featured project:", a blank line apart) is moved by site-layout.js under the name, right above the
   featured box. The box has no "Featured" heading or line (Khanh removed it; the sentence introduces it).
 - Cypress Falls glows were remade at their shown heights (`make_glow.py --height 300` for the launcher
   and tower jig, `--height 163` for the Robot Tour vehicle) so every outline is ~8-9 px like the rest.
