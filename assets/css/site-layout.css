@@ -344,3 +344,26 @@ body.cad.cadx { background: var(--global-bg-color) !important; }
 .cad-toc .page-contents__h3 a { padding-left: 1.5rem; font-size: 0.76rem; }
 .cad-toc a:hover { color: var(--cad-ink) !important; }
 .cad-toc a.is-active { color: var(--cad-acc) !important; border-left-color: var(--cad-acc); font-weight: 600; }
+
+/* ===== round 8: feature tree and Properties stay fixed in the window, flush under the top bar ===== */
+.cad #main, .cad.cad-has-props #main { grid-template-columns: minmax(0, 1fr); padding-left: 250px !important; }
+.cad-tree, .cad-props { position: fixed; top: var(--cad-top, 62px); bottom: 28px; height: auto; z-index: 5; }
+.cad-tree { left: 0; width: 250px; box-sizing: border-box; }
+.cad-props { right: 0; width: 280px; box-sizing: border-box; }
+.cad.cad-has-props #main { padding-right: 280px !important; }
+.cad .page__footer { margin-left: 250px; }
+.cad.cad-has-props .page__footer { margin-right: 280px; }
+@media (max-width: 1100px) {
+  .cad #main, .cad.cad-has-props #main { padding-left: 220px !important; padding-right: 0 !important; }
+  .cad-tree { width: 220px; }
+  .cad .page__footer { margin-left: 220px; }
+  .cad.cad-has-props .page__footer { margin-right: 0; }
+  .cad-props { position: static; width: auto; height: auto; grid-column: 1; }
+}
+@media (max-width: 760px) {
+  .cad #main, .cad.cad-has-props #main { padding-left: 0 !important; }
+  .cad-tree { position: static; width: auto; }
+  .cad .page__footer { margin-left: 0; }
+}
+.cad-tree, .cad-props { align-self: stretch; }
+body.cad { padding-top: var(--cad-top, 62px) !important; }

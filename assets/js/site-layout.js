@@ -122,6 +122,12 @@
     h += '</div>';
     tree.innerHTML = h;
     main.insertBefore(tree, main.firstChild);
+    var mast = document.querySelector('.masthead');
+    var setTop = function () { if (mast) { document.documentElement.style.setProperty('--cad-top', Math.floor(mast.getBoundingClientRect().bottom) + 'px'); } };
+    setTop();
+    window.addEventListener('resize', setTop);
+    window.addEventListener('load', setTop);
+    if (mast && window.ResizeObserver) { new ResizeObserver(setTop).observe(mast); }
 
     var glanceBox = document.querySelector('.look-glance');
     var toc = document.querySelector('.page-contents');
