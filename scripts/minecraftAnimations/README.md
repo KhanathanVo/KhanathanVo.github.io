@@ -10,6 +10,7 @@ Minecraft mob (red, falls backwards, knockback hop, puff of smoke), and then the
 | `make-death-smoke.py` | Cuts the white death smoke out of a mob-death clip on a green floor (the Pig Death clip). Prints the numbers the page needs. | `images/sideProjectImages/gamingHistory/minecraftSkin/deathSmoke.png` |
 | `record-click-preview.js` | Records a smooth 60 fps video of the whole click animation from a local build, to check it. | a preview `.mp4` (not committed) |
 | `alternatives/death-sideways.js` | An earlier version of the death where the skin tips over onto its side instead of falling backwards. Not used on the site; kept for reference. | - |
+| `alternatives/death-lean-right.js` | The death leaning 15° right with the hop also going right. Saved for later; the site leans 15° left. | - |
 
 The animation itself (run, punch, death timing) lives in
 `_includes/footer/project-image-interactions.html`: `RUN` / `RUN_DX` for the runner, `DEATH`
