@@ -31,7 +31,7 @@ timeline: "October 2026"
 ![The first prototype of the print-in-place pumpkin tank next to the final version](/images/sideProjectImages/printInPlaceMechanisms/pumpkinTankPrototypeVsFinal.jpg)
 <p align="center"><em>First prototype of the PIP pumpkin tank next to the final version</em></p>
 
-- The first prototype missed the living hinge and snap-fit joint that was used to hold the final version in place, thus this one was **plastic welded** together in order to keep its shape.
+- The first prototype missed the living hinge and snap-fit joint that were used to hold the final version in place, so this one was **plastic welded** together in order to keep its shape.
 - Additionally, the roller bearing was **under-toleranced**, allowing the head to break free from its constraints, causing all the rollers to fall out onto the floor
 
 <div class="img-row" style="margin-bottom:1.5em;">
@@ -58,7 +58,7 @@ timeline: "October 2026"
 
 - **Snap-fit joint:** a print-in-place joint that snaps together once folded into place
 - **Roller bearing:** a print-in-place roller bearing that can roll immediately after printing
-- **Living hinge:** a living hinge that bends, the end piece slots into a hole to lock the assembly together
+- **Living hinge:** a living hinge that bends; the end piece slots into a hole to lock the assembly together
 - **Cone hinge:** another print-in-place hinge, made from a positive cone and a negative cone
 
 ![The final print-in-place pumpkin tank next to the pumpkin CAD competition trophy](/images/sideProjectImages/printInPlaceMechanisms/pumpkinTankTrophy.jpg)

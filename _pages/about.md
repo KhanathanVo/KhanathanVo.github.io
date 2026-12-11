@@ -21,4 +21,4 @@ Day-to-day, I enjoy designing in **SolidWorks, Fusion 360, and Onshape**.
 Outside of engineering, you can find me skating, running, or playing intramural volleyball.
 
 Check out my [Portfolio](/portfolio/) for project details, or see my [CV](/cv/) for my full experience.
-I have some fun projects listed in [Side Projects](/side-projects/) or some older projects listed in [Archived Projects](/archived-projects/)
+I have some fun projects listed in [Side Projects](/side-projects/) and some older projects listed in [Archived Projects](/archived-projects/).

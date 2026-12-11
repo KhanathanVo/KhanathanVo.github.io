@@ -16,7 +16,7 @@ timeline: "September 2026 – November 2026"
 
 ## Overview
 
-- This was TURTLE Robotic's first time trying out its **Mechanical Incubator**
+- This was TURTLE Robotics' first time trying out its **Mechanical Incubator**
 - More info about TURTLE's Development programs can be found at [turtlerobotics.org/development-programs](https://www.turtlerobotics.org/development-programs)
 - An arena needed to be built and multiple **PLANT class combat robots** needed to be created in order to hold a competition
 - The final arena dimensions are **6' x 6' x 3'** for the lone arena and then **6' x 6' x 5'** for the entire assembly including the folding base
@@ -33,7 +33,7 @@ timeline: "September 2026 – November 2026"
 </div>
 <p align="center"><em>Incubator Combat Robot Arena Split into 2 constituent Halves</em></p>
 
- - The actual arena that the combat robots battle inside consists of a frame made up of **1" Aluminum Extrusions**. The floor and ceiling are made from **3/4" Plywood Sheet**; **1/4" Lexan sheet** is used for the  exterior walls. 
+ - The actual arena that the combat robots battle inside consists of a frame made up of **1" Aluminum Extrusions**. The floor and ceiling are made from **3/4" Plywood Sheet**; **1/4" Lexan sheet** is used for the exterior walls. 
  - The arena sits atop a **folding plywood base** assembly. The base is used to raise the height of the arena up to enable a standing viewpoint during the tournament.
 
 <div style="display:flex; gap:15px; align-items:center;">

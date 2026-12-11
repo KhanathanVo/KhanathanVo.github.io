@@ -62,7 +62,7 @@ timeline: "May 2026 – December 2026"
 - This semester I started work on developing an **impedance controller** for the **AK80-9 Actuators** used on the HOSL
 - The impedance controller makes the actuator behave like a **virtual spring and damper**.
 - I worked in a team of 2 to design a **test fixture** for the controller
-- The **Raspberry PI 5** is connected to and controls the actuator using a **USB-to-CAN adapter**
+- The **Raspberry Pi 5** is connected to and controls the actuator using a **USB-to-CAN adapter**
 
 [![Wiring diagram: a laptop powers a Raspberry Pi 5 over USB-C, the Pi connects over USB to a USB-to-CAN adapter, which drives the AK80-9 actuator over CAN H and CAN L with a 120 ohm termination resistor at each end of the bus; a Kobalt 24 V battery powers the actuator](/images/portfolioImages/hercOpenSourceLeg/wiringDiagram.svg)](/images/portfolioImages/hercOpenSourceLeg/wiringDiagram.svg)
 <p align="center"><em>Wiring diagram (click to enlarge)</em></p>
@@ -89,4 +89,4 @@ $$\omega_n = \sqrt{\frac{k}{J}} \qquad \zeta = \frac{c}{2\sqrt{kJ}}$$
 
 - The controller still requires some tuning. Unfortunately, I was not personally able to finish it or get it to work correctly before this semester's finals season
 - I'm planning to take on more responsibilities within TURTLE, so I am not planning to continue at the HERC Lab in Spring 2027; this controller has been handed off to a peer 
-- Due to timeline shifts, the project has now moved on past the Open Source Leg and is now simply Called the HERC Leg
+- Due to timeline shifts, the project has now moved on past the Open Source Leg and is now simply called the HERC Leg
