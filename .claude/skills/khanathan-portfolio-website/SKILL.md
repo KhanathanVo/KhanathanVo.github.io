@@ -122,6 +122,12 @@ the browser on every page; `assets/css/site-layout.css` styles it (all rules are
 - **Feature tree and Properties stay put** while scrolling (`position: fixed`, round 8 in
   site-layout.css), flush under the top bar: site-layout.js keeps `--cad-top` equal to the top bar's
   height, which also sets the page's top padding. Khanh didn't want them scrolling away or a gap.
+- **Drag tabs:** each side panel has a small trapezoid tab on its inner edge (`resizer()` in
+  site-layout.js, round 9 CSS). Dragging resizes the panel (`--cad-tree-w`, `--cad-props-w`), below
+  60 px it hides completely leaving only the tab; a click hides or restores it. The width is
+  remembered in localStorage. Wide screens only (the Properties tab above 1100 px, the tree's above 760 px).
+- No name button at the top left of the top bar (Khanh removed it); the Properties panel has no
+  "At a glance" title, and its Role/Team/Timeline/Tools labels are larger.
 - **Top bar** is one colour edge to edge (`--cad-chrome`); the selected tab is a white tab with no
   extra highlight behind it.
 - Khanh's rules from the previews: **no giant outlined letters** behind projects ("looks horrible"),

@@ -47,7 +47,7 @@
     var box = document.createElement('aside');
     box.className = 'look-glance';
     box.setAttribute('aria-label', 'At a glance');
-    var html = '<h2 class="look-glance__title">At a glance</h2><dl>';
+    var html = '<dl>';
     html += '<dt>Role</dt><dd data-label="Role">' + parts[0] + '</dd>';
     if (parts[1]) { html += '<dt>Team</dt><dd data-label="Team">' + parts.slice(1).join(' · ') + '</dd>'; }
     if (timeline) { html += '<dt>Timeline</dt><dd data-label="Timeline">' + timeline + '</dd>'; }
@@ -98,6 +98,60 @@
   var PART = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 14 4.8v6.4L8 14.5 2 11.2V4.8z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M2 4.8 8 8l6-3.2M8 8v6.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>';
   var FOLDER = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 3.5h4.5l1.5 1.5h7v8h-13z" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>';
 
+  /* drag tab on a side panel: drag to resize, down to fully hidden; a click hides or restores it */
+  function resizer(panel, side) {
+    var root = document.documentElement;
+    var v = side === 'left' ? '--cad-tree-w' : '--cad-props-w';
+    var key = 'cadPanel-' + side;
+    var tab = document.createElement('button');
+    tab.type = 'button';
+    tab.className = 'cad-tab cad-tab--' + side;
+    tab.setAttribute('aria-label', side === 'left' ? 'Resize or hide the feature tree' : 'Resize or hide the Properties panel');
+    document.body.appendChild(tab);
+    var last = 0;
+    var apply = function (w) {
+      w = Math.max(0, Math.round(w));
+      root.style.setProperty(v, w + 'px');
+      panel.classList.toggle('is-hidden', w === 0);
+      tab.classList.toggle('is-closed', w === 0);
+    };
+    var cur = function () { return panel.getBoundingClientRect().width; };
+    var saved = null;
+    try { saved = localStorage.getItem(key); } catch (e) { saved = null; }
+    if (saved !== null && saved !== '' && !isNaN(+saved)) { apply(+saved); }
+    var save = function (w) { try { localStorage.setItem(key, String(w)); } catch (e) { /* ignore */ } };
+    var startX = 0, startW = 0, moved = false, dragging = false;
+    tab.addEventListener('pointerdown', function (e) {
+      dragging = true; moved = false; startX = e.clientX; startW = panel.classList.contains('is-hidden') ? 0 : cur();
+      tab.setPointerCapture(e.pointerId);
+      document.body.classList.add('cad-dragging');
+      e.preventDefault();
+    });
+    tab.addEventListener('pointermove', function (e) {
+      if (!dragging) { return; }
+      var dx = e.clientX - startX;
+      if (Math.abs(dx) > 3) { moved = true; }
+      if (!moved) { return; }
+      var w = startW + (side === 'left' ? dx : -dx);
+      var max = Math.min(560, window.innerWidth * 0.45);
+      w = Math.min(max, w);
+      if (w < 60) { w = 0; }
+      apply(w);
+    });
+    var end = function () {
+      if (!dragging) { return; }
+      dragging = false;
+      document.body.classList.remove('cad-dragging');
+      if (!moved) {
+        if (panel.classList.contains('is-hidden')) { root.style.removeProperty(v); panel.classList.remove('is-hidden'); tab.classList.remove('is-closed'); if (last) { apply(last); } }
+        else { last = cur(); apply(0); }
+      }
+      save(panel.classList.contains('is-hidden') ? 0 : cur());
+    };
+    tab.addEventListener('pointerup', end);
+    tab.addEventListener('pointercancel', end);
+  }
+
   function cad() {
     var main = document.getElementById('main');
     if (!main) { return; }
@@ -122,6 +176,7 @@
     h += '</div>';
     tree.innerHTML = h;
     main.insertBefore(tree, main.firstChild);
+    resizer(tree, 'left');
     var mast = document.querySelector('.masthead');
     var setTop = function () { if (mast) { document.documentElement.style.setProperty('--cad-top', Math.floor(mast.getBoundingClientRect().bottom) + 'px'); } };
     setTop();
@@ -150,6 +205,7 @@
       if (toc) { props.appendChild(toc); }
       main.appendChild(props);
       document.body.classList.add('cad-has-props');
+      resizer(props, 'right');
     }
     var bar = document.createElement('div');
     bar.className = 'cad-status';

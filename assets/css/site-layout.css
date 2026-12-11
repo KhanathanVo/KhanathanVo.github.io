@@ -367,3 +367,58 @@ body.cad.cadx { background: var(--global-bg-color) !important; }
 }
 .cad-tree, .cad-props { align-self: stretch; }
 body.cad { padding-top: var(--cad-top, 62px) !important; }
+
+/* ===== round 9: no name button, bigger Properties labels, drag tabs on the side panels ===== */
+.cad .masthead__menu-item--lg { display: none !important; }
+.cad-props .look-glance dl { padding-top: 0.3rem; }
+.cad-props .look-glance dt { font-size: 0.9rem; font-weight: 600; color: var(--cad-ink); margin-top: 0.75rem; }
+.cad-props .look-glance dd { font-size: 0.95rem; }
+
+:root { --cad-tree-w: 250px; --cad-props-w: 280px; }
+.cad #main, .cad.cad-has-props #main { padding-left: var(--cad-tree-w) !important; }
+.cad.cad-has-props #main { padding-right: var(--cad-props-w) !important; }
+.cad-tree { width: var(--cad-tree-w); }
+.cad-props { width: var(--cad-props-w); }
+.cad .page__footer { margin-left: var(--cad-tree-w); }
+.cad.cad-has-props .page__footer { margin-right: var(--cad-props-w); }
+.cad.cad-has-props .cad-triad { right: calc(var(--cad-props-w) + 18px); }
+.cad-tree.is-hidden, .cad-props.is-hidden { visibility: hidden; border: 0; }
+
+.cad-tab {
+  position: fixed; z-index: 31; top: calc(var(--cad-top, 62px) + (100vh - var(--cad-top, 62px) - 28px) / 2 - 30px);
+  width: 14px; height: 60px; padding: 0; border: 0; cursor: ew-resize; touch-action: none;
+  background: var(--cad-line);
+}
+.cad-tab::after {
+  content: ""; position: absolute; inset: 1px; background: var(--cad-chrome);
+  background-image: linear-gradient(var(--cad-mute), var(--cad-mute)), linear-gradient(var(--cad-mute), var(--cad-mute));
+  background-size: 1px 16px, 1px 16px; background-repeat: no-repeat;
+  background-position: calc(50% - 2px) 50%, calc(50% + 2px) 50%;
+}
+.cad-tab--left { left: var(--cad-tree-w); }
+.cad-tab--left, .cad-tab--left::after { clip-path: polygon(0 0, 100% 18%, 100% 82%, 0 100%); }
+.cad-tab--right { right: var(--cad-props-w); }
+.cad-tab--right, .cad-tab--right::after { clip-path: polygon(100% 0, 0 18%, 0 82%, 100% 100%); }
+.cad-tab:hover::after, .cad-tab:focus-visible::after { background-color: var(--cad-sel); }
+.cad-tab:focus-visible { outline: 2px solid var(--cad-acc); }
+body.cad-dragging { user-select: none; cursor: ew-resize; }
+body.cad-dragging iframe, body.cad-dragging model-viewer { pointer-events: none; }
+
+@media (max-width: 1100px) {
+  :root { --cad-tree-w: 220px; }
+  .cad.cad-has-props #main { padding-right: 0 !important; }
+  .cad.cad-has-props .page__footer { margin-right: 0; }
+  .cad-props { width: auto; }
+  .cad-props.is-hidden { visibility: visible; }
+  .cad-tab--right { display: none; }
+  .cad.cad-has-props .cad-triad { right: 18px; }
+}
+@media (max-width: 760px) {
+  .cad #main, .cad.cad-has-props #main { padding-left: 0 !important; }
+  .cad-tree { width: auto; }
+  .cad-tree.is-hidden { visibility: visible; }
+  .cad .page__footer { margin-left: 0; }
+  .cad-tab { display: none; }
+  .cad.cad-has-props .cad-triad { right: 12px; }
+}
+.cad-tree, .cad-props { overflow-x: hidden; }
