@@ -427,3 +427,12 @@ body.cad-dragging iframe, body.cad-dragging model-viewer { pointer-events: none;
 .cad .page__footer footer { margin-left: 0 !important; margin-right: 0 !important; max-width: none !important; padding-left: clamp(1.2rem, 3vw, 3rem) !important; }
 .cadx-intro { margin: 1.6rem 0 0; max-width: 62ch; font-size: 1.1rem; line-height: 1.55; color: var(--cad-ink); }
 .cadx-intro p { margin: 0 0 0.4rem; }
+
+/* ===== round 11: contact links under the name card, no Featured heading, intro spacing ===== */
+.cad-tree__who { border-bottom: 0; padding-bottom: 0.5rem; }
+.cad-tree__contact { display: flex; flex-direction: column; gap: 0.35rem; padding: 0.2rem 0.9rem 0.8rem; border-bottom: 1px solid var(--cad-line); font-size: 0.8rem; }
+.cad-tree__contact a { color: var(--cad-acc); text-decoration: none; display: flex; align-items: center; gap: 0.45rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cad-tree__contact a:hover { text-decoration: underline; }
+.cad-tree__contact i { width: 1rem; text-align: center; flex: none; }
+.cadx-intro p + p { margin-top: 1.6rem; }
+.cadx .cadx-featured { padding-top: 1.4rem; }
