@@ -119,6 +119,9 @@ the browser on every page; `assets/css/site-layout.css` styles it (all rules are
   hover glow and runner punch attach to it) and moved under the name by the script; change the
   slug there to feature another project. Hovering the box tints it blue; the image does not grow.
   No "Selected work" section and no 3D model on Home (Khanh removed both).
+- **Feature tree and Properties stay put** while scrolling (`position: fixed`, round 8 in
+  site-layout.css), flush under the top bar: site-layout.js keeps `--cad-top` equal to the top bar's
+  height, which also sets the page's top padding. Khanh didn't want them scrolling away or a gap.
 - **Top bar** is one colour edge to edge (`--cad-chrome`); the selected tab is a white tab with no
   extra highlight behind it.
 - Khanh's rules from the previews: **no giant outlined letters** behind projects ("looks horrible"),
