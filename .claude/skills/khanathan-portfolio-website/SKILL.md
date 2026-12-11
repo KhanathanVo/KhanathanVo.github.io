@@ -228,10 +228,10 @@ Khanh picked these colours; keep them unless asked.
 
 | | Page | Header (top menu) and footer |
 |---|---|---|
-| Light mode | `#edfff3`, very pale mint | `#daebe0` (8% darker) |
+| Light mode | `#edfffc`, very pale aqua | `#daebe8` (8% darker) |
 | Dark mode | `#283d45`, greyish blue | `#203137` (20% darker) |
 
-- Khanh tried `#94e0ff` for light mode first and found it too blue, then used `#d4fffc` (pale aqua) then mint `#dbffe6` ("too harsh"), now `#edfff3`.
+- Khanh tried `#94e0ff` for light mode first and found it too blue, then used `#d4fffc` (pale aqua) then mint `#dbffe6` ("too harsh"), then `#edfff3`, now `#edfffc`.
 - The header and footer are a little darker than the page so the site isn't one flat colour; dark
   mode needs a bigger step than light mode for the difference to look the same.
 - Where they're set: `_sass/theme/_default_light.scss` (`--global-bg-color`,
