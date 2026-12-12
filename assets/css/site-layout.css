@@ -555,3 +555,12 @@ a.cad-cmd__who:hover { background: var(--cad-sel); }
 /* project selection pages: same space above and below the intro line */
 .cad #main > .archive > .page__title { margin-bottom: 0 !important; }
 .cad #main > .archive > .list-intro { margin-top: 1.4rem !important; margin-bottom: 1.4rem !important; }
+
+/* light/dark switch: the whole page cross-fades over 0.5 s (toggleTheme in assets/js/_main.js) */
+@keyframes cad-fade-out { from { opacity: 1; } to { opacity: 0; } }
+@keyframes cad-fade-in { from { opacity: 0; } to { opacity: 1; } }
+html.theme-fade::view-transition-group(*) { animation: none; }
+html.theme-fade::view-transition-old(*) { display: block; animation: cad-fade-out var(--theme-fade, 0.5s) ease both; }
+html.theme-fade::view-transition-new(*) { animation: cad-fade-in var(--theme-fade, 0.5s) ease both; }
+html.theme-fade::view-transition-old(root) { animation: none; }
+html.theme-fade::view-transition-new(root) { animation: cad-fade-in var(--theme-fade, 0.5s) ease both; }

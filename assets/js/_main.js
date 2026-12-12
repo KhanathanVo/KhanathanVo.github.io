@@ -44,8 +44,13 @@ function toggleTheme() {
   const current_theme = $("html").attr("data-theme");
   const new_theme = current_theme === "dark" ? "light" : "dark";
   localStorage.setItem("theme", new_theme);
-  setTheme(new_theme);
-  redrawPlotly();
+  const apply = () => { setTheme(new_theme); redrawPlotly(); };
+  // Cross-fade the whole page over 0.5 s (site-layout.css, html.theme-fade); instant where unsupported
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!document.startViewTransition || reduce) { apply(); return; }
+  document.documentElement.classList.add("theme-fade");
+  const t = document.startViewTransition(apply);
+  t.finished.finally(() => document.documentElement.classList.remove("theme-fade"));
 }
 
 // Defer the loading of Mermaid to only if there is a field on the page to be rendered
