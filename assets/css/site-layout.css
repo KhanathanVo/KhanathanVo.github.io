@@ -31,7 +31,7 @@ body.cad {
 }
 /* ribbon */
 .cad .masthead { background: var(--cad-chrome); border-bottom: 1px solid var(--cad-line); }
-.cad .masthead__menu-item a { font-family: "Space Grotesk", sans-serif; font-size: 0.95rem; color: var(--cad-ink); }
+.cad .masthead__menu-item a { font-family: "Manrope", sans-serif; font-size: 0.95rem; color: var(--cad-ink); }
 .cad .masthead__menu-item:not(.masthead__menu-item--lg) a { padding: 0.35rem 0.9rem; border-radius: 6px 6px 0 0; }
 .cad .masthead__menu-item.selected a { background: var(--cad-vp-top); box-shadow: inset 0 -2px 0 var(--cad-acc); }
 
@@ -66,7 +66,7 @@ body.cad {
 }
 .cad-tree__who { display: flex; gap: 0.7rem; align-items: center; padding: 0.9rem; border-bottom: 1px solid var(--cad-line); }
 .cad-tree__who img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex: none; }
-.cad-tree__who b { display: block; font-family: "Space Grotesk", sans-serif; font-size: 0.98rem; }
+.cad-tree__who b { display: block; font-family: "Manrope", sans-serif; font-size: 0.98rem; }
 .cad-tree__who span { display: block; color: var(--cad-mute); font-size: 0.75rem; line-height: 1.3; }
 .cad-tree__label { padding: 0.7rem 0.9rem 0.3rem; color: var(--cad-mute); font-size: 0.75rem; }
 .cad-tree ul { list-style: none; margin: 0; padding: 0; }
@@ -94,7 +94,7 @@ html[data-theme="dark"] .cad-node.is-current { color: #0e1d22 !important; }
   background: var(--cad-chrome); border-left: 1px solid var(--cad-line);
   font-size: 0.86rem; color: var(--cad-ink);
 }
-.cad-props__head { padding: 0.75rem 1rem; font: 700 0.9rem "Space Grotesk", sans-serif; border-bottom: 1px solid var(--cad-line); background: var(--cad-chrome-2); }
+.cad-props__head { padding: 0.75rem 1rem; font: 700 0.9rem "Manrope", sans-serif; border-bottom: 1px solid var(--cad-line); background: var(--cad-chrome-2); }
 .cad-props .look-glance { margin: 0; border-bottom: 1px solid var(--cad-line); }
 .cad-props .look-glance__title { margin: 0; padding: 0.6rem 1rem 0.2rem; font-size: 0.78rem; color: var(--cad-mute); border: 0; }
 .cad-props .look-glance dl { margin: 0; padding: 0 1rem 0.8rem; }
@@ -142,7 +142,7 @@ html[data-theme="dark"] .cad-node.is-current { color: #0e1d22 !important; }
 .cad .look-feat-card { display: flex; flex-direction: column; padding: 0.7rem; background: var(--cad-chrome); border: 1px solid var(--cad-line); border-radius: 6px; text-decoration: none !important; color: var(--cad-ink) !important; }
 .cad .look-feat-card__img { height: 110px; display: flex; align-items: center; justify-content: center; }
 .cad .look-feat-card__img img { max-height: 105px; max-width: 100%; object-fit: contain; }
-.cad .look-feat-card__name { font: 700 0.85rem/1.25 "Space Grotesk", sans-serif; margin-top: 0.4rem; }
+.cad .look-feat-card__name { font: 700 0.85rem/1.25 "Manrope", sans-serif; margin-top: 0.4rem; }
 .cad .look-feat-card__when { font-size: 0.72rem; color: var(--cad-mute); }
 .cad .look-glance { margin-bottom: 0; }
 
@@ -156,7 +156,7 @@ html[data-theme="dark"] .cad-node.is-current { color: #0e1d22 !important; }
 .cad-status span:first-child { color: var(--cad-ink); }
 .cad-status__units { margin-left: auto; }
 .cad-triad { position: fixed; right: 18px; bottom: 40px; width: 56px; height: 56px; z-index: 4; pointer-events: none; }
-.cad-triad svg { width: 100%; height: 100%; font: 700 9px "Space Grotesk", sans-serif; }
+.cad-triad svg { width: 100%; height: 100%; font: 700 9px "Manrope", sans-serif; }
 .cad.cad-has-props .cad-triad { right: 298px; }
 .cad .page__footer { position: relative; z-index: 1; margin-bottom: 28px; background: var(--cad-chrome); }
 
@@ -205,16 +205,16 @@ html[data-theme="dark"] { --cx-stroke: rgba(79, 209, 217, 0.32); --cx-band: #101
 }
 .cadx-scene__big, .cadx .list__item::before {
   position: absolute; left: 0; right: 0; top: 50%; transform: translateY(-50%); pointer-events: none;
-  font: 700 clamp(4.5rem, 15vw, 14rem)/0.85 "Space Grotesk", sans-serif; letter-spacing: -0.05em;
+  font: 700 clamp(4.5rem, 15vw, 14rem)/0.85 "Manrope", sans-serif; letter-spacing: -0.05em;
   text-align: center; white-space: nowrap; color: transparent; -webkit-text-stroke: 2px var(--cx-stroke);
 }
 .cadx-scene__img { position: relative; z-index: 1; max-width: min(60vw, 720px); max-height: 56vh; width: auto; height: auto; filter: drop-shadow(0 28px 28px rgba(0, 40, 45, 0.22)); transition: transform 0.5s cubic-bezier(.2,.7,.2,1); }
 .cadx-scene:hover .cadx-scene__img { transform: scale(1.04) rotate(-1.5deg); }
 .cadx-scene__meta { position: absolute; z-index: 2; left: clamp(1.2rem, 3vw, 3rem); bottom: 5vh; max-width: 24rem; display: flex; flex-direction: column; gap: 0.2rem; }
 .cadx-scene.is-flip .cadx-scene__meta { left: auto; right: clamp(1.2rem, 3vw, 3rem); text-align: right; }
-.cadx-scene__meta b { font: 700 1.35rem/1.15 "Space Grotesk", sans-serif; }
+.cadx-scene__meta b { font: 700 1.35rem/1.15 "Manrope", sans-serif; }
 .cadx-scene__meta span { font-size: 0.9rem; color: var(--cad-acc); }
-.cadx-scene__go { margin-top: 0.3rem; color: var(--cad-ink) !important; font: 500 0.92rem "Space Grotesk", sans-serif; text-decoration: underline; text-decoration-color: var(--cad-acc); text-underline-offset: 4px; }
+.cadx-scene__go { margin-top: 0.3rem; color: var(--cad-ink) !important; font: 500 0.92rem "Manrope", sans-serif; text-decoration: underline; text-decoration-color: var(--cad-acc); text-underline-offset: 4px; }
 .cadx.look-home .page__inner-wrap { padding-top: 6vh; }
 
 /* ---------- project selection area: big tiles with the outlined name behind ---------- */
@@ -274,7 +274,7 @@ html[data-theme="dark"] { --cx-stroke: rgba(79, 209, 217, 0.32); --cx-band: #101
 .cadx-feat:hover, .cadx-feat:focus-visible { background: var(--cad-sel); outline: none; }
 .cadx-feat__img { height: 170px; display: flex; align-items: center; justify-content: center; margin-bottom: 0.8rem; }
 .cadx-feat__img img { max-height: 170px; max-width: 100%; object-fit: contain; transition: transform 0.3s; }
-.cadx-feat__name { font: 700 1rem/1.25 "Space Grotesk", sans-serif; }
+.cadx-feat__name { font: 700 1rem/1.25 "Manrope", sans-serif; }
 .cadx-feat__when { font-size: 0.8rem; color: var(--cad-mute); margin-top: 0.25rem; }
 @media (max-width: 760px) {
   .cadx-featured__row { grid-template-columns: 1fr; }
@@ -313,7 +313,7 @@ body.cad.cadx { background: var(--global-bg-color) !important; }
 .cadx-feat__text { display: flex; flex-direction: column; gap: 0.3rem; }
 .cadx-feat__name { font-size: 1.5rem; line-height: 1.15; }
 .cadx-feat__blurb { margin-top: 0.4rem; font-size: 0.98rem; line-height: 1.5; color: var(--cad-ink); }
-.cadx-feat__go { margin-top: 0.6rem; font: 500 0.95rem "Space Grotesk", sans-serif; text-decoration: underline; text-decoration-color: var(--cad-acc); text-underline-offset: 4px; }
+.cadx-feat__go { margin-top: 0.6rem; font: 500 0.95rem "Manrope", sans-serif; text-decoration: underline; text-decoration-color: var(--cad-acc); text-underline-offset: 4px; }
 @media (max-width: 760px) {
   .cadx-feat { flex-direction: column; align-items: stretch; gap: 0.8rem; }
   .cadx-feat__img { flex: none; height: 200px; }
@@ -445,7 +445,7 @@ body.cad-dragging iframe, body.cad-dragging model-viewer { pointer-events: none;
 }
 .cad-cmd__who { display: flex; align-items: center; gap: 0.75rem; padding: 0 1.1rem 0 0.2rem; }
 .cad-cmd__who img { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; flex: none; border: 1px solid var(--cad-line); }
-.cad-cmd__who b { display: block; font: 700 1.1rem/1.15 "Space Grotesk", sans-serif; }
+.cad-cmd__who b { display: block; font: 700 1.1rem/1.15 "Manrope", sans-serif; }
 .cad-cmd__who span { display: block; font-size: 0.76rem; line-height: 1.3; color: var(--cad-mute); }
 .cad-cmd__sep { width: 1px; margin: 0.25rem 0.3rem; background: var(--cad-line); }
 .cad-cmd__group { display: flex; align-items: stretch; gap: 0.15rem; padding: 0 0.3rem; }
@@ -466,7 +466,7 @@ body.cad-dragging iframe, body.cad-dragging model-viewer { pointer-events: none;
 .cad-two-row .masthead__menu-item:nth-child(2) { border-left: 1px solid var(--cad-line); }
 .cad-two-row .masthead__menu-item a {
   display: block; margin: 0 !important; padding: 0.3rem 1.05rem !important; border-radius: 0 !important;
-  font: 500 0.9rem "Space Grotesk", sans-serif !important; box-shadow: none !important;
+  font: 500 0.9rem "Manrope", sans-serif !important; box-shadow: none !important;
 }
 .cad-two-row .masthead__menu-item a::before { display: none !important; }
 .cad-two-row .masthead__menu-item.selected { background: var(--cad-chrome) !important; margin-top: -1px; }
