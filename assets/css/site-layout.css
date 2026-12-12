@@ -503,3 +503,17 @@ body.cad-dragging iframe, body.cad-dragging model-viewer { pointer-events: none;
 .cad-win__btn { display: flex; width: 30px; height: 26px; align-items: center; justify-content: center; }
 .cad-win__btn svg { width: 19px; height: 19px; }
 @media (max-width: 760px) { .cad-win { display: none; } }
+
+/* ===== SolidWorks layout: line under the profile row only; tab row sits on the page colour;
+   the Properties panel starts right under the profile row, beside the tabs ===== */
+.cad-two-row .masthead { border-bottom: 0 !important; }
+.cad-two-row .cad-cmd { border-bottom: 1px solid var(--cad-line); }
+.cad-two-row .masthead__menu, .cad-two-row .masthead__inner-wrap { background: var(--global-bg-color) !important; }
+.cad-two-row .masthead { background: transparent !important; }
+.cad-two-row .greedy-nav .visible-links { border-top: 0; border-bottom: 1px solid var(--cad-line); }
+.cad-two-row .masthead__menu-item.selected { margin-top: 0; border-bottom: 0; }
+.cad-two-row .masthead__menu-item.selected a { margin-bottom: -1px !important; padding-bottom: calc(0.3rem + 1px) !important; background: var(--cad-chrome) !important; }
+@media (min-width: 1101px) {
+  .cad-two-row.cad-has-props .cad-props { top: var(--cad-top-1, var(--cad-top, 62px)); z-index: 21; }
+  .cad-two-row.cad-has-props .cad-win { right: calc(var(--cad-props-w) + 0.6rem); }
+}

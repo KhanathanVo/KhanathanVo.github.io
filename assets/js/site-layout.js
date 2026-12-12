@@ -220,7 +220,13 @@
     main.insertBefore(tree, main.firstChild);
     resizer(tree, 'left');
     var mast = document.querySelector('.masthead');
-    var setTop = function () { if (mast) { document.documentElement.style.setProperty('--cad-top', Math.floor(mast.getBoundingClientRect().bottom) + 'px'); } };
+    var setTop = function () {
+      if (!mast) { return; }
+      document.documentElement.style.setProperty('--cad-top', Math.floor(mast.getBoundingClientRect().bottom) + 'px');
+      /* bottom of the upper (profile) row: the Properties panel starts here, beside the tab row */
+      var row1 = mast.querySelector('.cad-cmd');
+      if (row1) { document.documentElement.style.setProperty('--cad-top-1', Math.floor(row1.getBoundingClientRect().bottom) + 'px'); }
+    };
     setTop();
     window.addEventListener('resize', setTop);
     window.addEventListener('load', setTop);
