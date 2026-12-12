@@ -492,3 +492,14 @@ body.cad-dragging iframe, body.cad-dragging model-viewer { pointer-events: none;
 .cad-two-row .masthead__menu-item a, .cad-two-row .masthead__menu-item.selected a:hover { border-bottom: 0 !important; }
 .cad-two-row .greedy-nav > .greedy-nav__toggle { height: auto; bottom: 0; background: var(--cad-chrome-2) !important; border-left: 1px solid var(--cad-line); }
 .cad-two-row .greedy-nav .hidden-links { top: calc(100% + 1px); }
+
+/* ===== tab row ends after the last tab; window buttons in the free space on the right ===== */
+.cad-two-row .masthead__menu { position: relative; background: var(--cad-chrome) !important; border-top: 0; }
+.cad-two-row .greedy-nav { background: transparent !important; }
+.cad-two-row .greedy-nav .visible-links { width: auto; background: var(--cad-chrome-2); border-top: 1px solid var(--cad-line); }
+.cad-two-row #theme-toggle { border-right: 1px solid var(--cad-line); }
+.cad-two-row #theme-toggle > button { margin: 0 0.9rem; }
+.cad-win { position: absolute; right: 0.6rem; top: 0; bottom: 0; display: flex; align-items: center; gap: 0.15rem; color: var(--cad-mute); }
+.cad-win__btn { display: flex; width: 30px; height: 26px; align-items: center; justify-content: center; }
+.cad-win__btn svg { width: 19px; height: 19px; }
+@media (max-width: 760px) { .cad-win { display: none; } }

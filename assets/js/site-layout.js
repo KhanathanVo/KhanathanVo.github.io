@@ -188,6 +188,22 @@
       cmdRow.innerHTML = cmd;
       mastWrap.insertBefore(cmdRow, mastWrap.firstChild);
       document.body.classList.add('cad-two-row');
+      /* window buttons at the right end of the tab row (cosmetic for now: they do nothing) */
+      var menu = document.querySelector('.masthead__menu');
+      if (menu) {
+        var S = 'fill="none" stroke="currentColor" stroke-width="1.3"';
+        var win = document.createElement('div');
+        win.className = 'cad-win';
+        win.setAttribute('aria-hidden', 'true');
+        win.innerHTML = [
+          '<svg viewBox="0 0 20 20"><rect x="4.5" y="2.5" width="11" height="15" ' + S + '/><path d="M7.5 2.5v15" ' + S + '/><path d="M5.6 8.2 7.1 10l-1.5 1.8z" fill="currentColor"/></svg>',
+          '<svg viewBox="0 0 20 20"><rect x="4.5" y="2.5" width="11" height="15" ' + S + '/><path d="M12.5 2.5v15" ' + S + '/><path d="M13.4 8.2 14.9 10l-1.5 1.8z" fill="currentColor"/></svg>',
+          '<svg viewBox="0 0 20 20"><path d="M4 14.5h12" fill="none" stroke="currentColor" stroke-width="2"/></svg>',
+          '<svg viewBox="0 0 20 20"><rect x="3.5" y="7.5" width="10" height="9" ' + S + '/><path d="M6.5 7.5v-3h10v9h-3" ' + S + '/></svg>',
+          '<svg viewBox="0 0 20 20"><path d="M4.5 4.5l11 11M15.5 4.5l-11 11" ' + S + '/></svg>'
+        ].map(function (svg) { return '<span class="cad-win__btn">' + svg + '</span>'; }).join('');
+        menu.appendChild(win);
+      }
     }
     var h = '';
     h += '<div class="cad-tree__label">Projects</div><ul class="cad-tree__root">';
