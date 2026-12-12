@@ -517,3 +517,5 @@ body.cad-dragging iframe, body.cad-dragging model-viewer { pointer-events: none;
   .cad-two-row.cad-has-props .cad-props { top: var(--cad-top-1, var(--cad-top, 62px)); z-index: 21; }
   .cad-two-row.cad-has-props .cad-win { right: calc(var(--cad-props-w) + 0.6rem); }
 }
+/* the theme draws a full-width line under the top bar with .masthead::after; the tab box has its own */
+.cad-two-row .masthead::after { display: none; }
