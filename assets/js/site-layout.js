@@ -116,13 +116,26 @@
       tab.classList.toggle('is-closed', w === 0);
     };
     var cur = function () { return panel.getBoundingClientRect().width; };
+    /* the left width is kept in sessionStorage (reset on reload, see _includes/head/site-layout.html) */
+    var store = function () { return side === 'left' ? sessionStorage : localStorage; };
     var saved = null;
-    try { saved = localStorage.getItem(key); } catch (e) { saved = null; }
+    try { saved = store().getItem(key); } catch (e) { saved = null; }
     if (saved !== null && saved !== '' && !isNaN(+saved)) { apply(+saved); }
-    var save = function (w) { try { localStorage.setItem(key, String(w)); } catch (e) { /* ignore */ } };
+    var save = function (w) { try { store().setItem(key, String(w)); } catch (e) { /* ignore */ } };
+    /* the default width (the stylesheet's, without a dragged width) */
+    var defW = function () {
+      var keep = root.style.getPropertyValue(v), hid = panel.classList.contains('is-hidden');
+      root.style.removeProperty(v); panel.classList.remove('is-hidden');
+      var d = panel.getBoundingClientRect().width;
+      if (keep) { root.style.setProperty(v, keep); }
+      if (hid) { panel.classList.add('is-hidden'); }
+      return d;
+    };
+    var snapTo = 0;
     var startX = 0, startW = 0, moved = false, dragging = false;
     tab.addEventListener('pointerdown', function (e) {
       dragging = true; moved = false; startX = e.clientX; startW = panel.classList.contains('is-hidden') ? 0 : cur();
+      snapTo = side === 'left' ? defW() : 0;
       tab.setPointerCapture(e.pointerId);
       document.body.classList.add('cad-dragging');
       e.preventDefault();
@@ -136,6 +149,7 @@
       var max = Math.min(560, window.innerWidth * 0.45);
       w = Math.min(max, w);
       if (w < 60) { w = 0; }
+      if (snapTo && Math.abs(w - snapTo) <= 8) { w = snapTo; }   /* gentle snap to the default width (left tree) */
       apply(w);
     });
     var end = function () {
