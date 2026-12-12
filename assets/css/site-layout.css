@@ -551,3 +551,7 @@ a.cad-cmd__who:hover { background: var(--cad-sel); }
 .cad-two-row #theme-toggle > button i { color: var(--cad-ink) !important; }
 .cad-two-row #theme-toggle:hover { background: var(--cad-sel) !important; }
 .cad-two-row #theme-toggle > button:hover { background: transparent !important; }
+
+/* project selection pages: same space above and below the intro line */
+.cad #main > .archive > .page__title { margin-bottom: 0 !important; }
+.cad #main > .archive > .list-intro { margin-top: 1.4rem !important; margin-bottom: 1.4rem !important; }
