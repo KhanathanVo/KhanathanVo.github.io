@@ -4,10 +4,11 @@
    narrower than its default width reveals it: it holds still for 1.5 s, sneaks a few steps, stares
    at the camera for 1.5 s, then sneaks away to the left, behind the tree and fully off the page.
    Dragging wider never starts it.
-   It comes back to its hiding spot (ready to play again) when the tree sits for 5 s either at its
-   default width or at least 30 px past the sprite's resting edge.
-   Every third reveal (counted per tab, reset on reload) the runner from the project-list click
-   animation runs in from the right instead and punches it 1.5 s after the opening pause; the sneaker
+   It comes back to its hiding spot (ready to play again), sliding in from the left edge, when the
+   tree sits for 5 s either at its default width or at least 30 px past the sprite's resting edge.
+   On the third reveal (counted per tab, reset on reload), and on a 50/50 coin flip for every later
+   one, the runner from the project-list click animation runs in from the right instead and punches
+   it 1 s into its walk after the stare; the sneaker
    dies like a Minecraft mob in the pose it had at that moment (red, falls back, hop, smoke), the
    runner waits 1 s, then runs on to the left until it is off the page. The runner, death tracks and
    smoke come from window.mcFX (_includes/footer/project-image-interactions.html).
@@ -28,7 +29,8 @@
     hold: 45,             /* frames each pause lasts (1.5 s) */
     stare: 17,            /* frame where it looks at the camera */
     loopFrom: 87, loopTo: 117, /* walking frames repeated if it is still on the page at the end */
-    punchAt: 45,          /* third reveal: frames after the opening pause when the punch lands (1.5 s) */
+    punchAt: 30,          /* runner reveal: frames into the walk after the stare when the punch lands (1 s) */
+    slideMs: 900,         /* respawn: slides in from the left edge, this long */
     runnerH: 92,          /* runner's height on screen, px (about the sneaker standing up) */
     dx: [0,-2,-4,-5,-7,-9,-9,-9,-9,-9,-9,-9,-8,-8,-7,-7,-6,-6,-5,-5,-5,-5,-5,-6,-8,-9,-10,-11,-11,-12,-12,-13,-15,-16,-17,-19,-21,-25,-29,-33,-38,-43,-48,-53,-58,-63,-68,-73,-78,-83,-89,-94,-99,-104,-109,-114,-119,-124,-129,-134,-139,-144,-149,-154,-158,-163,-168,-173,-178,-183,-188,-193,-198,-203,-208,-213,-218,-223,-228,-233,-238,-243,-248,-253,-257,-262,-267,-271,-276,-280,-285,-289,-294,-298,-303,-307,-312,-317,-322,-326,-331,-335,-340,-344,-349,-354,-358,-363,-367,-372,-376,-380,-385,-389,-393,-398,-402,-406,-410,-414,-418,-423,-427,-431,-435,-440,-444,-448,-453,-457,-462,-466,-471,-475,-479,-483,-486,-489]
   };
@@ -92,26 +94,32 @@
       fxImgs.run.src = window.mcFX.SHEETS + 'runPunchSprites.png';
       fxImgs.smoke.src = window.mcFX.SHEETS + 'deathSmoke.png';
     };
-    if (plays % 3 === 2) { loadFx(); }
+    if (plays >= 2) { loadFx(); }
     var clearExtras = function () {
       extras.forEach(function (x) { if (x.cancel) { x.cancel(); } else { x.remove(); } });
       extras = [];
     };
     var hide = function () {              /* back in its hiding spot, ready to play again */
-      run++; clearExtras(); state = 'hidden'; el.style.display = ''; show(0, 0);
+      run++; clearExtras(); state = 'hidden';
+      /* slide in from beyond the left edge instead of popping in (one pose, no walk) */
+      el.style.transition = 'none'; el.style.display = ''; show(0, -(left0 + S.w * k) / k - 10);
+      el.getBoundingClientRect();
+      el.style.transition = 'transform ' + S.slideMs + 'ms cubic-bezier(.25,.7,.3,1)';
+      show(0, 0);
     };
     var gone = function () { state = 'done'; el.style.display = 'none'; };
     if (treeW() < def - 2) { gone(); }    /* opened narrower than the default: nothing to hide behind */
 
     var play = function () {
       var me = ++run, t0 = null;
-      state = 'playing';
+      state = 'playing'; el.style.transition = 'none';
       plays++;
       try { sessionStorage.setItem('sneakerPlays', String(plays)); } catch (e) { /* ignore */ }
-      if (plays % 3 === 2) { loadFx(); }
-      var special = plays % 3 === 0 && fxImgs && fxImgs.run.complete && fxImgs.run.naturalWidth &&
+      if (plays >= 2) { loadFx(); }
+      /* the 3rd reveal is always the runner, every later one is a coin flip */
+      var special = (plays === 3 || (plays > 3 && Math.random() < 0.5)) && fxImgs && fxImgs.run.complete && fxImgs.run.naturalWidth &&
         fxImgs.smoke.complete && fxImgs.smoke.naturalWidth;
-      var punchJ = S.hold + S.punchAt, runnerJ = -1;
+      var punchJ = S.hold + (S.stare - 1) + S.hold + S.punchAt, runnerJ = -1;
       if (special) { runnerJ = punchJ - Math.round(window.mcFX.RUN.deathAt / 1000 * S.fps); }
       var step = function (now) {
         if (me !== run) { return; }
