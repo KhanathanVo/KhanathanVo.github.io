@@ -83,7 +83,7 @@ and usually ends with "merge". Explain results in plain language, without jargon
 | WebP copies of images | `scripts/make-webp.py` (run by the deploy workflow) + `_plugins/webp-images.rb` |
 | Footer | `_includes/footer.html` (GitHub, LinkedIn, copyright only) |
 | Site layout ("CAD workspace") | `_includes/head/site-layout.html` + `assets/css/site-layout.css` + `assets/js/site-layout.js` (see "Site layout" below) |
-| Heading font | Space Grotesk, self-hosted in `assets/fonts/spaceGrotesk/` (`_sass/layout/_base.scss`) |
+| Heading font | Manrope, self-hosted in `assets/fonts/manrope/` (`_sass/layout/_base.scss`) |
 | Colours (theme "default") | `_sass/theme/_default_light.scss` (`--global-bg-color` / `--global-footer-bg-color`) and `_sass/theme/_default_dark.scss` (`$background`); see "Colours" below |
 
 ## Site layout ("CAD workspace")
@@ -93,10 +93,12 @@ previews: "CAD workspace" plus a few "Cinematic" touches). `assets/js/site-layou
 the browser on every page; `assets/css/site-layout.css` styles it (all rules are scoped to
 `body.cad` / `body.cadx`, so with JavaScript off the plain theme shows). Pieces:
 
-- **Top menu** = command ribbon (selected tab looks like an open tab).
-- **Feature tree** (left, replaces the profile sidebar, which is hidden): avatar, name, then every
-  project grouped under Portfolio / Side Projects / Archived Projects, then CV; GitHub/LinkedIn at
-  the bottom. The list comes from the `<template id="look-projects">` in `site-layout.html`, so new
+- **Top bar** = two layers like the SolidWorks CommandManager (Khanh's pick, Dec 2026): an upper
+  "command" row (`.cad-cmd`, built in `cad()`) with avatar, name, major, then big icon-over-label
+  Email / LinkedIn / GitHub buttons; below it the page tabs (the theme menu) as flat tabs with
+  dividers, the open tab bold and joined to the row above (`body.cad-two-row` CSS).
+- **Feature tree** (left, replaces the profile sidebar, which is hidden): every
+  project grouped under Portfolio / Side Projects / Archived Projects, then CV. The list comes from the `<template id="look-projects">` in `site-layout.html`, so new
   projects appear automatically. Tree labels use the short names in `SHORT` at the top of the
   "workspace shell" part of `site-layout.js` (`pobs` → "POBS"); **add an entry for a new project**,
   otherwise the full title is shown.
@@ -128,7 +130,7 @@ the browser on every page; `assets/css/site-layout.css` styles it (all rules are
   remembered in localStorage. Wide screens only (the Properties tab above 1100 px, the tree's above 760 px).
 - No name button at the top left of the top bar (Khanh removed it); the Properties panel has no
   "At a glance" title, and its Role/Team/Timeline/Tools labels are larger.
-- Email, LinkedIn and GitHub (longest first, Khanh's order) are listed under the name card at the top of the tree (read from the
+- Email, LinkedIn and GitHub (longest first, Khanh's order) are the buttons in the top bar's upper row (read from the
   hidden theme sidebar) and in the dark footer; not at the bottom of the tree (Khanh: "same links
   twice is a bad look"). The footer text lines up with the page text. Location shown: Houston, Texas.
 - Home: the `.cadx-intro` block at the top of `_pages/about.md` (first line + "Here's my currently
@@ -140,7 +142,7 @@ the browser on every page; `assets/css/site-layout.css` styles it (all rules are
   extra highlight behind it.
 - Khanh's rules from the previews: **no giant outlined letters** behind projects ("looks horrible"),
   **titles all one colour**, **name not too big**, **no background gradient** (flat page colour).
-- Footer is a dark band. Phones: tree collapses to the profile row; panels stack.
+- Footer is a dark band. Phones: the tree is hidden (the top bar carries the profile); panels stack.
 
 **Words Khanh uses:**
 - **Project selection area** (also "project selection pages" or "project selection tabs"): the three pages that list projects - Portfolio (`/portfolio/`),
@@ -243,7 +245,7 @@ Khanh picked these colours; keep them unless asked.
   `#7fa9a6`); the template's pale greys vanished on the aqua (e.g. the Previous/Next buttons).
 - **Accent colour** (top-menu underline, the line under `##` headings, the active "Contents" item):
   `--global-accent-color`, light `#0f7c87`, dark `#4fd1d9`.
-- **Headings and the site name** use Space Grotesk (500/700, self-hosted woff2, SIL OFL licence in
+- **Headings and the site name** use Manrope (Khanh picked it over Space Grotesk in Dec 2026; 500/700, self-hosted woff2, SIL OFL licence in
   the font folder); body text stays the system font.
 - Light-mode links are deep blue `#0b5d80` (visited too): the template's `#52adc8` is too faint on
   the pale aqua (2.4 : 1). Light-mode secondary text (footer, dates, sidebar notes) is `#5a6064`:
