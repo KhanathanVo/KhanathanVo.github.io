@@ -4,7 +4,29 @@
   The template below lists every project for the feature tree and Home; it is filled in automatically.
 {% endcomment %}
 <link rel="stylesheet" href="{{ base_path }}/assets/css/site-layout.css">
-<script src="{{ base_path }}/assets/js/site-layout.js" defer></script>
+{% comment %}
+  Before the first paint: apply the saved theme, panel widths and top-bar heights, so nothing jumps or
+  flashes between pages. site-layout.js itself runs at the end of <body> (see _layouts/default.html), and
+  the "expect" link holds the first paint until it has built the workspace (#cad-ready comes right after it).
+  Block comments only: production compression puts this on one line.
+{% endcomment %}
+<link rel="expect" href="#cad-ready" blocking="render">
+<script>
+(function () {
+  var r = document.documentElement;
+  try {
+    var t = localStorage.getItem('theme');
+    if (t !== 'dark' && t !== 'light') { t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
+    if (t === 'dark') { r.setAttribute('data-theme', 'dark'); }
+    var l = localStorage.getItem('cadPanel-left'), p = localStorage.getItem('cadPanel-right');
+    if (l !== null && l !== '' && !isNaN(+l)) { r.style.setProperty('--cad-tree-w', (+l) + 'px'); }
+    if (p !== null && p !== '' && !isNaN(+p)) { r.style.setProperty('--cad-props-w', (+p) + 'px'); }
+    var top = sessionStorage.getItem('cadTop'), top1 = sessionStorage.getItem('cadTop1');
+    if (top) { r.style.setProperty('--cad-top', top); }
+    if (top1) { r.style.setProperty('--cad-top-1', top1); }
+  } catch (e) { /* storage blocked: defaults */ }
+})();
+</script>
 <template id="look-projects">
   {% assign cols = "portfolio|Portfolio,side_projects|Side Projects,archived_projects|Archived Projects" | split: "," %}
   {% for c in cols %}{% assign cc = c | split: "|" %}

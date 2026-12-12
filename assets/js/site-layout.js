@@ -152,6 +152,101 @@
     tab.addEventListener('pointercancel', end);
   }
 
+  /* Feature tree between pages: the page is new, but the tree should look like it stayed and moved.
+     On leaving a page its tree state is saved (open folders, selected item, its Contents list, scroll);
+     the next page first draws the tree that way, then animates to its own state: folders open or close,
+     the old Contents list folds away, the selection slides to the new item and its Contents list unfolds. */
+  function folderKey(d) { var a = d.querySelector('summary a'); return a ? a.getAttribute('href') : ''; }
+  function saveTree(tree) {
+    var cur = tree.querySelector('.cad-node.is-current');
+    var toc = tree.querySelector('.cad-toc');
+    var st = { t: Date.now(), scroll: tree.scrollTop, cur: cur ? cur.getAttribute('href') : '',
+      toc: toc ? toc.outerHTML : '', open: [] };
+    tree.querySelectorAll('details').forEach(function (d) { if (d.open) { st.open.push(folderKey(d)); } });
+    try { sessionStorage.setItem('cadTree', JSON.stringify(st)); } catch (e) { /* ignore */ }
+  }
+  function slide(el, from, to, ms, done) {
+    el.style.overflow = 'hidden';
+    el.style.height = from + 'px';
+    el.getBoundingClientRect();
+    el.style.transition = 'height ' + ms + 'ms cubic-bezier(.3,.7,.3,1)';
+    el.style.height = to + 'px';
+    setTimeout(function () { el.style.transition = ''; el.style.height = ''; el.style.overflow = ''; if (done) { done(); } }, ms + 20);
+  }
+  function treeMotion(tree) {
+    window.addEventListener('pagehide', function () { saveTree(tree); });
+    var st = null;
+    try { st = JSON.parse(sessionStorage.getItem('cadTree') || 'null'); sessionStorage.removeItem('cadTree'); } catch (e) { st = null; }
+    if (!st || Date.now() - st.t > 8000) { return; }
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var newCur = tree.querySelector('.cad-node.is-current');
+    var newToc = tree.querySelector('.cad-toc');
+    var oldCur = null;
+    tree.querySelectorAll('.cad-node').forEach(function (a) { if (a.getAttribute('href') === st.cur) { oldCur = a; } });
+    tree.scrollTop = st.scroll;
+    if (reduce || oldCur === newCur) { return; }
+    var MS = 260;
+    /* 1. draw the old state */
+    var opening = [], closing = [];
+    tree.querySelectorAll('details').forEach(function (d) {
+      var was = st.open.indexOf(folderKey(d)) !== -1;
+      if (was && !d.open) { d.open = true; closing.push(d); }
+      if (!was && d.open) { d.open = false; opening.push(d); }
+    });
+    var oldToc = null;
+    if (st.toc && oldCur && oldCur.parentNode) {
+      var box = document.createElement('div');
+      box.innerHTML = st.toc;
+      oldToc = box.firstChild;
+      oldToc.classList.add('cad-toc--old');
+      oldCur.parentNode.appendChild(oldToc);
+    }
+    if (newCur) { newCur.classList.remove('is-current'); newCur.classList.add('is-target'); }
+    if (oldCur) { oldCur.classList.add('is-current'); }
+    if (newToc) { newToc.style.display = 'none'; }
+    tree.scrollTop = st.scroll;
+    /* 2. folders open / close and the old Contents folds away */
+    requestAnimationFrame(function () {
+      opening.forEach(function (d) {
+        var ul = d.querySelector('ul'); d.open = true; slide(ul, 0, ul.scrollHeight, MS);
+      });
+      closing.forEach(function (d) {
+        var ul = d.querySelector('ul'); slide(ul, ul.scrollHeight, 0, MS, function () { d.open = false; });
+      });
+      if (oldToc) { slide(oldToc, oldToc.scrollHeight, 0, MS, function () { oldToc.remove(); }); }
+      /* 3. the selection slides to the new item */
+      setTimeout(function () {
+        if (!newCur) { if (oldCur) { oldCur.classList.remove('is-current'); } return; }
+        var tr = tree.getBoundingClientRect();
+        var to = newCur.getBoundingClientRect();
+        var ghost = document.createElement('div');
+        ghost.className = 'cad-sel-ghost';
+        var place = function (r) {
+          ghost.style.top = (r.top - tr.top + tree.scrollTop) + 'px';
+          ghost.style.left = (r.left - tr.left) + 'px';
+          ghost.style.width = r.width + 'px';
+          ghost.style.height = r.height + 'px';
+        };
+        if (oldCur) { place(oldCur.getBoundingClientRect()); oldCur.classList.remove('is-current'); }
+        else { place(to); ghost.style.opacity = '0'; }
+        tree.appendChild(ghost);
+        ghost.getBoundingClientRect();
+        ghost.style.transition = 'top ' + MS + 'ms cubic-bezier(.3,.7,.3,1), left ' + MS + 'ms, width ' + MS + 'ms, height ' + MS + 'ms, opacity ' + MS + 'ms';
+        place(to);
+        ghost.style.opacity = '1';
+        var vis = to.top - tr.top;
+        if (vis < 0 || vis + to.height > tr.height) { newCur.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
+        /* 4. the new item is selected and its Contents list unfolds */
+        setTimeout(function () {
+          newCur.classList.remove('is-target');
+          newCur.classList.add('is-current');
+          ghost.remove();
+          if (newToc) { newToc.style.display = ''; slide(newToc, 0, newToc.scrollHeight, MS); }
+        }, MS + 10);
+      }, opening.length || closing.length || oldToc ? MS - 60 : 0);
+    });
+  }
+
   function cad() {
     var main = document.getElementById('main');
     if (!main) { return; }
@@ -226,6 +321,10 @@
       /* bottom of the upper (profile) row: the Properties panel starts here, beside the tab row */
       var row1 = mast.querySelector('.cad-cmd');
       if (row1) { document.documentElement.style.setProperty('--cad-top-1', Math.floor(row1.getBoundingClientRect().bottom) + 'px'); }
+      try {
+        sessionStorage.setItem('cadTop', Math.floor(mast.getBoundingClientRect().bottom) + 'px');
+        if (row1) { sessionStorage.setItem('cadTop1', Math.floor(row1.getBoundingClientRect().bottom) + 'px'); }
+      } catch (e) { /* ignore */ }
     };
     setTop();
     window.addEventListener('resize', setTop);
@@ -234,6 +333,7 @@
 
     var glanceBox = document.querySelector('.look-glance');
     var toc = document.querySelector('.page-contents');
+    if (toc && toc.cadBuild) { toc.cadBuild(); }
     /* Contents: hang the page's section list under the open project in the tree, like a timeline */
     var cur = tree.querySelector('ul ul .cad-node.is-current');
     if (toc && cur && toc.style.display !== 'none') {
@@ -245,6 +345,7 @@
       toc.style.display = 'none';
       toc = null;
     }
+    treeMotion(tree);
     if (glanceBox || (toc && toc.style.display !== 'none')) {
       var props = document.createElement('aside');
       props.className = 'cad-props';
@@ -356,7 +457,7 @@
     });
   }
 
-  document.addEventListener('DOMContentLoaded', function () {
+  (function () {
     cards();
     glance();
     if (isHome()) {
@@ -367,5 +468,5 @@
     cad();
     cadx();
     fitGlows();
-  });
+  })();
 })();
