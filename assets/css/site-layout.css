@@ -519,3 +519,5 @@ body.cad-dragging iframe, body.cad-dragging model-viewer { pointer-events: none;
 }
 /* the theme draws a full-width line under the top bar with .masthead::after; the tab box has its own */
 .cad-two-row .masthead::after { display: none; }
+/* keep the line under the open tab too, so it doesn't run into the feature tree below */
+.cad-two-row .masthead__menu-item.selected a { margin-bottom: 0 !important; padding-bottom: 0.3rem !important; }
