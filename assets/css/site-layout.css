@@ -492,3 +492,32 @@ body.cad-dragging iframe, body.cad-dragging model-viewer { pointer-events: none;
 .cad-two-row .masthead__menu-item a, .cad-two-row .masthead__menu-item.selected a:hover { border-bottom: 0 !important; }
 .cad-two-row .greedy-nav > .greedy-nav__toggle { height: auto; bottom: 0; background: var(--cad-chrome-2) !important; border-left: 1px solid var(--cad-line); }
 .cad-two-row .greedy-nav .hidden-links { top: calc(100% + 1px); }
+
+/* ===== tab row ends after the last tab; window buttons in the free space on the right ===== */
+.cad-two-row .masthead__menu { position: relative; background: var(--cad-chrome) !important; border-top: 0; }
+.cad-two-row .greedy-nav { background: transparent !important; }
+.cad-two-row .greedy-nav .visible-links { width: auto; background: var(--cad-chrome-2); border-top: 1px solid var(--cad-line); }
+.cad-two-row #theme-toggle { border-right: 1px solid var(--cad-line); }
+.cad-two-row #theme-toggle > button { margin: 0 0.9rem; }
+.cad-win { position: absolute; right: 0.6rem; top: 0; bottom: 0; display: flex; align-items: center; gap: 0.15rem; color: var(--cad-mute); }
+.cad-win__btn { display: flex; width: 30px; height: 26px; align-items: center; justify-content: center; }
+.cad-win__btn svg { width: 19px; height: 19px; }
+@media (max-width: 760px) { .cad-win { display: none; } }
+
+/* ===== SolidWorks layout: line under the profile row only; tab row sits on the page colour;
+   the Properties panel starts right under the profile row, beside the tabs ===== */
+.cad-two-row .masthead { border-bottom: 0 !important; }
+.cad-two-row .cad-cmd { border-bottom: 1px solid var(--cad-line); }
+.cad-two-row .masthead__menu, .cad-two-row .masthead__inner-wrap { background: var(--global-bg-color) !important; }
+.cad-two-row .masthead { background: transparent !important; }
+.cad-two-row .greedy-nav .visible-links { border-top: 0; border-bottom: 1px solid var(--cad-line); }
+.cad-two-row .masthead__menu-item.selected { margin-top: 0; border-bottom: 0; }
+.cad-two-row .masthead__menu-item.selected a { margin-bottom: -1px !important; padding-bottom: calc(0.3rem + 1px) !important; background: var(--cad-chrome) !important; }
+@media (min-width: 1101px) {
+  .cad-two-row.cad-has-props .cad-props { top: var(--cad-top-1, var(--cad-top, 62px)); z-index: 21; }
+  .cad-two-row.cad-has-props .cad-win { right: calc(var(--cad-props-w) + 0.6rem); }
+}
+/* the theme draws a full-width line under the top bar with .masthead::after; the tab box has its own */
+.cad-two-row .masthead::after { display: none; }
+/* keep the line under the open tab too, so it doesn't run into the feature tree below */
+.cad-two-row .masthead__menu-item.selected a { margin-bottom: 0 !important; padding-bottom: 0.3rem !important; }
