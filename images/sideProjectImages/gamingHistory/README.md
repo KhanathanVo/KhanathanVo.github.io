@@ -20,5 +20,6 @@ All images in this folder (made by `scripts/make-image-readmes.py`; rerun it aft
 </tr>
 <tr>
 <td align="center" valign="bottom"><a href="minecraftSkin/runPunchSprites.png"><img src="minecraftSkin/runPunchSprites.png" width="220" alt="minecraftSkin/runPunchSprites.png"></a><br><sub>runPunchSprites.png</sub></td>
+<td align="center" valign="bottom"><a href="minecraftSkin/sneakSprites.png"><img src="minecraftSkin/sneakSprites.png" height="220" alt="minecraftSkin/sneakSprites.png"></a><br><sub>sneakSprites.png</sub></td>
 </tr>
 </table>

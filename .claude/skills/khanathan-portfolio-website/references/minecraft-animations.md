@@ -65,3 +65,18 @@ opens a new tab with no animation; reduced-motion visitors skip it.
   `record-click-preview.js` (pauses the clock, steps 1/60 s). Its fake clock must be *paused*
   (`clock.pauseAt`), otherwise it runs on in real time during slow screenshots.
 - Source videos stay out of the repo: the runner render shows a gaming username.
+
+## Sneaker easter egg (feature tree)
+
+`assets/js/sneaker.js` (loaded after site-layout.js in `_layouts/default.html`), sheet
+`images/sideProjectImages/gamingHistory/minecraftSkin/sneakSprites.png` (138 frames, 170x199, 30 fps).
+Made from Khanh's sneaking render: background (two median plates, camera fixed), name tag and the
+game's shadow removed, the ellipse from `minecraftSkinShadow.png` drawn under the feet instead;
+starts at the first crouched frame (the first video frame renders the wrong skin).
+
+Khanh's choices: crouches behind the feature tree at the bottom of the window, only the black edge of
+the visor peeking past the tree at its default width (shadow tip showing is fine); scale 0.45. The first
+drag narrower than the default reveals it: 1.5 s hold, a few steps, 1.5 s stare at the camera
+(sheet frame 17), then it sneaks left behind the tree. Dragging wider never starts it. The tree pulled
+at least 30 px past the sprite's edge for 5 s puts it back for a replay. Hidden on phones, with the
+tree hidden, a saved width narrower than default, or reduced motion.
