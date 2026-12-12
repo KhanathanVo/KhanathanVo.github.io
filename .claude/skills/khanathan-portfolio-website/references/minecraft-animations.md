@@ -79,9 +79,10 @@ the visor peeking past the tree at its default width (shadow tip showing is fine
 the tree narrower than the default reveals it: 1.5 s hold, a few steps, 1.5 s stare at the camera
 (sheet frame 17), then it sneaks left behind the tree and always walks fully off the page (no fade;
 it loops walking frames if needed). Dragging wider never starts it. It respawns after the tree sits
-5 s at the default width or at least 30 px past the sprite's edge. Every third reveal per tab (count in
+5 s at the default width or at least 30 px past the sprite's edge, sliding in from the left edge (0.9 s, one
+pose). The third reveal per tab, then a 50/50 coin flip for each later one (count in
 sessionStorage `sneakerPlays`, reset on reload) the runner (`window.mcFX`, exported by
-project-image-interactions.html) runs in and punches it 1.5 s after the opening pause; the sneaker
+project-image-interactions.html) runs in and punches it 1 s into its walk after the stare; the sneaker
 dies in that pose (same DEATH tracks and smoke as the project-list death), the runner waits 1 s and
 runs on left off the page. Hidden on phones, with a saved width narrower than default at load (until
 it respawns), or reduced motion.
