@@ -521,3 +521,19 @@ body.cad-dragging iframe, body.cad-dragging model-viewer { pointer-events: none;
 .cad-two-row .masthead::after { display: none; }
 /* keep the line under the open tab too, so it doesn't run into the feature tree below */
 .cad-two-row .masthead__menu-item.selected a { margin-bottom: 0 !important; padding-bottom: 0.3rem !important; }
+
+/* ===== between pages: no flash; the top bar, feature tree and status bar stay put ===== */
+@view-transition { navigation: auto; }
+.cad .masthead { view-transition-name: cad-top; }
+.cad-tree { view-transition-name: cad-tree; }
+.cad-status { view-transition-name: cad-status; }
+::view-transition-group(cad-top), ::view-transition-group(cad-tree), ::view-transition-group(cad-status) { animation: none; }
+::view-transition-old(cad-top), ::view-transition-old(cad-tree), ::view-transition-old(cad-status) { display: none; }
+::view-transition-new(cad-top), ::view-transition-new(cad-tree), ::view-transition-new(cad-status) { animation: none; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.2s; }
+/* the theme fades the top bar and page in on every load: that is the flash */
+.cad .masthead, .cad .greedy-nav, .cad #main, .cad .page, .cad .archive, .cad .page__content, .cad .sidebar { animation: none !important; }
+/* tree motion (site-layout.js treeMotion) */
+.cad-tree .cad-node { position: relative; z-index: 1; }
+.cad-sel-ghost { position: absolute; z-index: 0; border-radius: 4px; background: var(--cad-acc); pointer-events: none; }
+.cad-node.is-target { transition: color 0.2s; }

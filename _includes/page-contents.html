@@ -12,7 +12,10 @@
   </details>
 </nav>
 <script>
-(function (nav) { document.addEventListener('DOMContentLoaded', function () {
+(function (nav) { var done = false; function build() {
+  if (done) { return; }
+  done = true;
+  /* site-layout.js calls this (nav.cadBuild) before it moves the list into the feature tree */
   var box = nav.querySelector('details');
   var list = nav.querySelector('ul');
   var heads = document.querySelectorAll('.page__content h2[id], .page__content h3[id]');
@@ -41,5 +44,7 @@
   }
   window.addEventListener('scroll', mark, { passive: true });
   mark();
-}); })(document.currentScript.previousElementSibling);
+}
+nav.cadBuild = build;
+document.addEventListener('DOMContentLoaded', build); })(document.currentScript.previousElementSibling);
 </script>

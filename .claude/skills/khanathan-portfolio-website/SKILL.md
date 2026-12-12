@@ -121,6 +121,19 @@ the browser on every page; `assets/css/site-layout.css` styles it (all rules are
   hover glow and runner punch attach to it) and moved under the name by the script; change the
   slug there to feature another project. Hovering the box tints it blue; the image does not grow.
   No "Selected work" section and no 3D model on Home (Khanh removed both).
+- **Window buttons** (`.cad-win`): left/right panel, minimize, restore, close at the right end of the
+  tab row (cosmetic, no action yet). The tab row's box stops after the last tab (no full-width line;
+  the theme's `.masthead::after` line is hidden), and on project pages the Properties panel starts
+  under the profile row (`--cad-top-1`), beside the tabs, with the window buttons just left of it.
+- **Page changes without a flash** (Khanh, Dec 2026): cross-document view transitions
+  (`@view-transition` in site-layout.css) keep the top bar, feature tree and status bar still while the
+  middle cross-fades; the theme's intro fade-ins are off. `site-layout.js` runs at the end of `<body>`
+  (`_layouts/default.html`), not deferred, and `<link rel="expect" href="#cad-ready" blocking="render">`
+  holds the first paint until it has built the workspace. An inline script in
+  `_includes/head/site-layout.html` applies the saved theme, panel widths and top-bar heights before
+  paint. The Contents list is built by `page-contents.html`'s `cadBuild()`, which site-layout.js calls
+  first. `treeMotion()` saves the tree on `pagehide` and replays it on the next page: folders open or
+  close, the old Contents folds, the selection slides to the new item, its Contents unfolds.
 - **Feature tree and Properties stay put** while scrolling (`position: fixed`, round 8 in
   site-layout.css), flush under the top bar: site-layout.js keeps `--cad-top` equal to the top bar's
   height, which also sets the page's top padding. Khanh didn't want them scrolling away or a gap.
