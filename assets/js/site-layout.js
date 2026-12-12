@@ -240,7 +240,7 @@
         setTimeout(function () {
           newCur.classList.remove('is-target');
           newCur.classList.add('is-current');
-          ghost.remove();
+          requestAnimationFrame(function () { ghost.remove(); });
           if (newToc) { newToc.style.display = ''; slide(newToc, 0, newToc.scrollHeight, MS); }
         }, MS + 10);
       }, opening.length || closing.length || oldToc ? MS - 60 : 0);
@@ -256,8 +256,8 @@
     var tree = document.createElement('aside');
     tree.className = 'cad-tree';
     /* SolidWorks-style two-layer top bar: profile "command" row on top, page tabs (the theme menu) below */
-    var cmd = '<div class="cad-cmd__who">' + (av ? '<img src="' + esc(av.getAttribute('src')) + '" alt="">' : '') +
-      '<div><b>Khanathan Vo</b><span>B.S. Mechanical Engineering</span><span>Texas A&amp;M University, Class of 2028</span></div></div>';
+    var cmd = '<a class="cad-cmd__who" href="/" title="Home">' + (av ? '<img src="' + esc(av.getAttribute('src')) + '" alt="">' : '') +
+      '<div><b>Khanathan Vo</b><span>B.S. Mechanical Engineering</span><span>Texas A&amp;M University, Class of 2028</span></div></a>';
     /* GitHub, LinkedIn and email from the (hidden) theme sidebar, as big icon-over-label buttons */
     var btns = [];
     if (side) {

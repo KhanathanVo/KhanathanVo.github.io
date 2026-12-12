@@ -537,3 +537,17 @@ body.cad-dragging iframe, body.cad-dragging model-viewer { pointer-events: none;
 .cad-tree .cad-node { position: relative; z-index: 1; }
 .cad-sel-ghost { position: absolute; z-index: 0; border-radius: 4px; background: var(--cad-acc); pointer-events: none; }
 .cad-node.is-target { transition: color 0.2s; }
+
+/* name card in the top bar links Home */
+a.cad-cmd__who, a.cad-cmd__who:hover { color: var(--cad-ink) !important; text-decoration: none !important; }
+a.cad-cmd__who { border-radius: 2px; }
+a.cad-cmd__who:hover { background: var(--cad-sel); }
+/* tree items switch instantly (the theme fades link colours/backgrounds, which flickered after the slide) */
+.cad-tree .cad-node, .cad-node.is-target { transition: none !important; }
+/* light/dark button: same box and subtle highlight as the tabs, centred icon, no underline or colour change */
+.cad-two-row #theme-toggle > button { margin: 0 !important; padding: 0.3rem 0.85rem !important; width: auto !important; display: flex; justify-content: center; align-items: center; color: var(--cad-ink) !important; background: transparent; }
+.cad-two-row #theme-toggle > button::before { display: none !important; }
+.cad-two-row #theme-toggle > button:hover { background: var(--cad-sel) !important; color: var(--cad-ink) !important; }
+.cad-two-row #theme-toggle > button i { color: var(--cad-ink) !important; }
+.cad-two-row #theme-toggle:hover { background: var(--cad-sel) !important; }
+.cad-two-row #theme-toggle > button:hover { background: transparent !important; }
