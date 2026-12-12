@@ -65,7 +65,16 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
   
 ## External Interface
 
-![CAD render of the POBS pressure vessel end cap](/images/portfolioImages/pobs/endCap.png)
+<div class="img-row">
+  <div class="img-cell" style="flex:1.2630 1 0;">
+    <img src="/images/portfolioImages/pobs/rearEndCap.png" alt="CAD render of the POBS rear end cap" class="img-fill">
+    <em class="cap">POBS Rear End Cap</em>
+  </div>
+  <div class="img-cell" style="flex:1.2628 1 0;">
+    <img src="/images/portfolioImages/pobs/frontEndCap.png" alt="CAD render of the POBS front end cap with a window for the camera" class="img-fill">
+    <em class="cap">POBS Front End Cap, with window for camera view</em>
+  </div>
+</div>
 
 - The end cap will be machined from an **aluminum pipe** and filled with an aluminum round that is sealed using **flexible marine epoxy**
 - It seals against the pressure vessel using a **double radial O-ring seal**
