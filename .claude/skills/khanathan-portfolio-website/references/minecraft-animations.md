@@ -75,8 +75,16 @@ game's shadow removed, the ellipse from `minecraftSkinShadow.png` drawn under th
 starts at the first crouched frame (the first video frame renders the wrong skin).
 
 Khanh's choices: crouches behind the feature tree at the bottom of the window, only the black edge of
-the visor peeking past the tree at its default width (shadow tip showing is fine); scale 0.45. The first
-drag narrower than the default reveals it: 1.5 s hold, a few steps, 1.5 s stare at the camera
-(sheet frame 17), then it sneaks left behind the tree. Dragging wider never starts it. The tree pulled
-at least 30 px past the sprite's edge for 5 s puts it back for a replay. Hidden on phones, with the
-tree hidden, a saved width narrower than default, or reduced motion.
+the visor peeking past the tree at its default width (shadow tip showing is fine); scale 0.45. Dragging
+the tree narrower than the default reveals it: 1.5 s hold, a few steps, 1.5 s stare at the camera
+(sheet frame 17), then it sneaks left behind the tree and always walks fully off the page (no fade;
+it loops walking frames if needed). Dragging wider never starts it. It respawns after the tree sits
+5 s at the default width or at least 30 px past the sprite's edge. Every third reveal per tab (count in
+sessionStorage `sneakerPlays`, reset on reload) the runner (`window.mcFX`, exported by
+project-image-interactions.html) runs in and punches it 1.5 s after the opening pause; the sneaker
+dies in that pose (same DEATH tracks and smoke as the project-list death), the runner waits 1 s and
+runs on left off the page. Hidden on phones, with a saved width narrower than default at load (until
+it respawns), or reduced motion.
+
+Feature tree width (Dec 2026): kept in sessionStorage, so it lasts between pages but resets to the
+default on reload or a new tab; dragging snaps to the default width within 8 px (left tree only).

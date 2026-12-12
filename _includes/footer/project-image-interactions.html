@@ -293,5 +293,7 @@
       if (stack) runThenGo(stack, go); else go();
     });
   });
+  /* shared with assets/js/sneaker.js (the runner punches the sneaker on its third reveal) */
+  window.mcFX = { RUN: RUN, RUN_DX: RUN_DX, runFrame: runFrame, SMOKE: SMOKE, DEATH: DEATH, trackAt: trackAt, SHEETS: SHEETS };
 })();
 </script>

@@ -18,7 +18,10 @@
     var t = localStorage.getItem('theme');
     if (t !== 'dark' && t !== 'light') { t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; }
     if (t === 'dark') { r.setAttribute('data-theme', 'dark'); }
-    var l = localStorage.getItem('cadPanel-left'), p = localStorage.getItem('cadPanel-right');
+    /* the feature tree's width lasts while moving between pages, not across a reload or a new tab (Khanh) */
+    var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+    if (nav && nav.type === 'reload') { sessionStorage.removeItem('cadPanel-left'); sessionStorage.removeItem('sneakerPlays'); }
+    var l = sessionStorage.getItem('cadPanel-left'), p = localStorage.getItem('cadPanel-right');
     if (l !== null && l !== '' && !isNaN(+l)) { r.style.setProperty('--cad-tree-w', (+l) + 'px'); }
     if (p !== null && p !== '' && !isNaN(+p)) { r.style.setProperty('--cad-props-w', (+p) + 'px'); }
     var top = sessionStorage.getItem('cadTop'), top1 = sessionStorage.getItem('cadTop1');
