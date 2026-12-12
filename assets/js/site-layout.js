@@ -160,27 +160,36 @@
     var av = side && side.querySelector('img.author__avatar');
     var tree = document.createElement('aside');
     tree.className = 'cad-tree';
-    var h = '<div class="cad-tree__who">' + (av ? '<img src="' + esc(av.getAttribute('src')) + '" alt="">' : '') +
-      '<div><b>Khanathan Vo</b><span>B.S. Mechanical Engineering, Class of 2028</span></div></div>';
-    /* GitHub, LinkedIn and email from the (hidden) theme sidebar, under the name card */
-    /* longest first, so the list steps down in width: email, LinkedIn, GitHub */
-    var items = [];
+    /* SolidWorks-style two-layer top bar: profile "command" row on top, page tabs (the theme menu) below */
+    var cmd = '<div class="cad-cmd__who">' + (av ? '<img src="' + esc(av.getAttribute('src')) + '" alt="">' : '') +
+      '<div><b>Khanathan Vo</b><span>B.S. Mechanical Engineering</span><span>Texas A&amp;M University, Class of 2028</span></div></div>';
+    /* GitHub, LinkedIn and email from the (hidden) theme sidebar, as big icon-over-label buttons */
+    var btns = [];
     if (side) {
       var mail = side.querySelector('.author__email');
       if (mail) {
         var addr = mail.textContent.trim();
-        items.push({ len: addr.length, html: '<a href="mailto:' + esc(addr) + '"><i class="fas fa-envelope" aria-hidden="true"></i>' + esc(addr) + '</a>' });
+        btns.push('<a class="cad-cmd__btn" href="mailto:' + esc(addr) + '" title="' + esc(addr) + '"><i class="fas fa-envelope" aria-hidden="true"></i><span>Email</span></a>');
       }
       side.querySelectorAll('.author__urls a').forEach(function (a) {
         var i = a.querySelector('i');
         var label = a.textContent.trim();
-        items.push({ len: label.length, html: '<a href="' + esc(a.getAttribute('href')) + '"' + (/^https?:/.test(a.getAttribute('href')) ? ' target="_blank" rel="noopener"' : '') + '>' +
-          (i ? '<i class="' + esc(i.className.replace(/icon-pad-right|fa-fw/g, '').trim()) + '" aria-hidden="true"></i>' : '') + esc(label) + '</a>' });
+        btns.push('<a class="cad-cmd__btn" href="' + esc(a.getAttribute('href')) + '"' + (/^https?:/.test(a.getAttribute('href')) ? ' target="_blank" rel="noopener"' : '') + '>' +
+          (i ? '<i class="' + esc(i.className.replace(/icon-pad-right|fa-fw/g, '').trim()) + '" aria-hidden="true"></i>' : '') + '<span>' + esc(label) + '</span></a>');
       });
     }
-    items.sort(function (x, y) { return y.len - x.len; });
-    var contact = items.map(function (x) { return x.html; }).join('');
-    if (contact) { h += '<div class="cad-tree__contact">' + contact + '</div>'; }
+    /* Email first, then LinkedIn, then GitHub (longest label first, Khanh's order) */
+    btns = btns.slice(0, 1).concat(btns.slice(1).sort(function (x, y) { return y.replace(/<[^>]+>/g, '').length - x.replace(/<[^>]+>/g, '').length; }));
+    if (btns.length) { cmd += '<div class="cad-cmd__sep" aria-hidden="true"></div><div class="cad-cmd__group">' + btns.join('') + '</div>'; }
+    var mastWrap = document.querySelector('.masthead__inner-wrap');
+    if (mastWrap) {
+      var cmdRow = document.createElement('div');
+      cmdRow.className = 'cad-cmd';
+      cmdRow.innerHTML = cmd;
+      mastWrap.insertBefore(cmdRow, mastWrap.firstChild);
+      document.body.classList.add('cad-two-row');
+    }
+    var h = '';
     h += '<div class="cad-tree__label">Projects</div><ul class="cad-tree__root">';
     projects().forEach(function (c) {
       var open = here(c.url) || c.items.some(function (it) { return here(it.url); }) || c.name === 'Portfolio';
