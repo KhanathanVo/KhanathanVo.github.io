@@ -28,10 +28,10 @@
     rearmMs: 5000,        /* ... (or left at its default width) this long puts the sprite back */
     hold: 45,             /* frames each pause lasts (1.5 s) */
     stare: 17,            /* frame where it looks at the camera */
+    runFoot: [90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,84,76,82,82,82,90,90,90,90,92,92,92,92,92,92,92,92,92,92,92,92,92,92,92,92,92,92,92,92,92,92,92,82,76,84,84,84,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,90,94,94,94,94,94,94,94,94,94,94,94,94,92,92,92,92,88,88,88,88,84,84,84,78,78,78,78,76,76,76],   /* runner: its ground line in each sheet frame (lowest body pixel within 4 frames, so jumps stay jumps), sheet px from the frame top */
     loopFrom: 87, loopTo: 117, /* walking frames repeated if it is still on the page at the end */
     punchAt: 30,          /* runner reveal: frames into the walk after the stare when the punch lands (1 s) */
     slideMs: 900,         /* respawn: slides in from the left edge, this long */
-    runnerH: 92,          /* runner's height on screen, px (about the sneaker standing up) */
     dx: [0,-2,-4,-5,-7,-9,-9,-9,-9,-9,-9,-9,-8,-8,-7,-7,-6,-6,-5,-5,-5,-5,-5,-6,-8,-9,-10,-11,-11,-12,-12,-13,-15,-16,-17,-19,-21,-25,-29,-33,-38,-43,-48,-53,-58,-63,-68,-73,-78,-83,-89,-94,-99,-104,-109,-114,-119,-124,-129,-134,-139,-144,-149,-154,-158,-163,-168,-173,-178,-183,-188,-193,-198,-203,-208,-213,-218,-223,-228,-233,-238,-243,-248,-253,-257,-262,-267,-271,-276,-280,-285,-289,-294,-298,-303,-307,-312,-317,-322,-326,-331,-335,-340,-344,-349,-354,-358,-363,-367,-372,-376,-380,-385,-389,-393,-398,-402,-406,-410,-414,-418,-423,-427,-431,-435,-440,-444,-448,-453,-457,-462,-466,-471,-475,-479,-483,-486,-489]
   };
 
@@ -150,22 +150,23 @@
     var sheetImg = new Image(); sheetImg.src = S.src;
 
     var runner = function (me, target) {  /* runs in from the right to where the sneaker will be at the punch */
-      var FX = window.mcFX, R = FX.RUN, s = S.runnerH / R.bodyH;
+      var FX = window.mcFX, R = FX.RUN, s = R.scale;   /* the same size as in the project-list click animation */
       var box = cellBox(target[0]);
       var cellL = left0 + target[1] * k, cellT = window.innerHeight - 28 - S.h * k;
-      var cx = cellL + (box[4] + box[5]) / 2 * k, cy = cellT + box[3] * k - R.feet * s;
+      /* every runner frame stands with the bottom of its body on the sneaker's soles */
+      var cx = cellL + (box[4] + box[5]) / 2 * k, ground = cellT + (box[3] + 1) * k;
       var W = window.innerWidth, f0 = 0;
       if (cx + FX.runFrame(0)[1] * s > W) { while (f0 < R.n - 1 && cx + FX.runFrame(f0 + 1)[1] * s > W) { f0++; } }
       else { while (cx + FX.runFrame(f0)[1] * s <= W && f0 > -2000) { f0--; } }
       var r = document.createElement('div');
       r.setAttribute('aria-hidden', 'true');
-      r.style.cssText = 'position:fixed; left:0; top:0; z-index:4; pointer-events:none; transition:none; image-rendering:pixelated;' +
+      r.style.cssText = 'position:fixed; left:0; top:0; z-index:4; pointer-events:none; transition:none;' +
         'background-repeat:no-repeat; width:' + R.w * s + 'px; height:' + R.h * s + 'px;' +
         'background-image:url(' + fxImgs.run.src + '); background-size:' + R.cols * R.w * s + 'px auto;';
       document.body.appendChild(r); extras.push(r);
       var put = function (i, x) {
         r.style.backgroundPosition = -(i % R.cols) * R.w * s + 'px ' + -Math.floor(i / R.cols) * R.h * s + 'px';
-        r.style.transform = 'translate(' + x + 'px,' + (cy + R.dy * s) + 'px)';
+        r.style.transform = 'translate(' + x + 'px,' + (ground - S.runFoot[i] * s) + 'px)';
       };
       /* after the punch: wait 1 s, then run on to the left at the speed it came in */
       var v = (FX.runFrame(f0)[1] - FX.RUN_DX[R.runEnd]) * s / R.runMs;   /* px per ms */
@@ -209,7 +210,7 @@
         c.setAttribute('aria-hidden', 'true');
         c.style.cssText = BASE + 'width:' + S.w * k + 'px; height:' + S.h * k + 'px; transform-origin:' + origin + ';' +
           'translate:' + cellL + 'px 0;' + (n ? 'opacity:0;' : '');
-        document.body.appendChild(c); extras.push(c);
+        document.body.insertBefore(c, el.nextSibling); extras.push(c);   /* under the runner */
         extras.push(c.animate(ts.map(function (t) {
           return { offset: t / T, translate: (cellL + tr(D.X, t) * H) + 'px ' + Math.max(tr(D.Y, t), -10) * H + 'px', scale: String(tr(D.S, t)),
                    transform: 'perspective(' + 3 * H + 'px) rotateZ(' + tr(D.LEAN, t) + 'deg) rotateX(' + tr(D.BACK, t) + 'deg)' };
