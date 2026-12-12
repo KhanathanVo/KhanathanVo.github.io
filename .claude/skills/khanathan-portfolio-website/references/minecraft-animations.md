@@ -89,3 +89,6 @@ it respawns), or reduced motion.
 
 Feature tree width (Dec 2026): kept in sessionStorage, so it lasts between pages but resets to the
 default on reload or a new tab; dragging snaps to the default width within 8 px (left tree only).
+
+Keep as is: switching light/dark mode briefly shows the whole sneaker for a moment (the tree's
+cross-fade). Khanh likes this; don't "fix" it.
