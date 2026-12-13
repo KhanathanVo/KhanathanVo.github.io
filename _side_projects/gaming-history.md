@@ -13,6 +13,7 @@ timeline: "August 2020 – Present"
 
 ## Overview
 
+- You might have seen this guy around on my page, this is my current minecraft skin
 - As seen above, my BedWars stats are not the greatest
 - Here are some other games I like playing
 
