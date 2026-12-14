@@ -52,6 +52,7 @@ Currently, the project is in its early design phases; electronics, design, and m
 
 Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thick)** stiffened by an **internal grid of ribs**:
 
+- Every part of the shell is **optimized for 3D-printing**. All overhangs and bridges are sized/angled to allow the parts to print without the need for supports. 
 - The **cross-braced rib pattern** carries loads across the wing while leaving most of the volume hollow, keeping the part light and cutting print time and material
 - The shell is purposely left open to allow water to freely flow through it, preventing the shell from being crushed under external pressure
 - The row of **through holes** along the outer edge is used to mount modular attachments to the outside of the vehicle, such as the fins, a sonar mount, or ballast
