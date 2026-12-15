@@ -12,16 +12,16 @@ redirect_from:
 Education
 ======
 **Texas A&M University** — College Station, TX  
-*Bachelor of Science in Mechanical Engineering* · Expected May 2028 · GPA: 3.24 / 4.00
+*Bachelor of Science in Mechanical Engineering* · Expected May 2028 · GPA: 3.16 / 4.00
 
 * **Honors:** National Merit Finalist, President's Endowed Scholarship recipient
-* **Relevant Coursework:** Thermodynamics, Materials and Manufacturing, Solid Mechanics, Fluid Mechanics
+* **Relevant Coursework:** Thermodynamics, Materials and Manufacturing, Solid Mechanics, Fluid Mechanics, Dynamics & Vibrations, Solid Mechanics in Mechanical Design
 * **Activities:** TAMU SASE, TAMU Skaters, Cloud-9 Run Club, Intramural Volleyball, TAMU CSA
 
 Skills
 ======
 * **Mechanical Design:** Fusion 360, SolidWorks, ANSYS FEA, ANSYS CFD, Onshape, GD&T, DFMA
-* **Software:** Java, Python, C++, Git/GitHub, R, Linux, MATLAB, Multisim, LabVIEW
+* **Software:** Java, Python, C++, Git/GitHub, R, Linux, MATLAB, Multisim, LabVIEW, Microsoft Office Suite
 * **Hardware:** 3D Printing, Laser Cutting, Soldering, Power Tools, Manual Mill/Lathe
 * **Electronics:** ESP32, Raspberry Pi, CAN bus
 
