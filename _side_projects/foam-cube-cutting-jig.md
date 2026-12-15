@@ -8,7 +8,7 @@ timeline: "November 2026"
 
 {% include model-viewer.html src="/images/sideProjectImages/foamCubeCuttingJig/jigModel/jigModel.glb"
    poster="/images/sideProjectImages/foamCubeCuttingJig/jigModel/jigModelPoster.png"
-   alt="3D model of the foam cube cutting jig" orbit="-40deg 65deg 125%" %}
+   alt="3D model of the foam cube cutting jig" orbit="-40deg 65deg 125%" lighting="studio" %}
 <p align="center"><em>3D model of the jig (drag to rotate)</em></p>
 
 **Role:** Team Lead · TURTLE Robotics  

@@ -16,6 +16,8 @@
     rotate       "false" turns off the slow automatic turning
     orbit        starting camera angle and distance, e.g. "-40deg 65deg 125%" (optional; over 100% zooms out,
                  needed on phones for wide models)
+    lighting     "studio" lights the model from one side (model-viewer's "legacy" lighting) with a darker
+                 ground shadow, so edges and faces read better; default is the soft, even "neutral" light
 
   The script is loaded once per page, however many models the page has.
 {% endcomment %}
@@ -33,7 +35,7 @@
   touch-action="pan-y"
   {% unless include.rotate == "false" %}auto-rotate auto-rotate-delay="1500" rotation-per-second="20deg"{% endunless %}
   interaction-prompt="auto"
-  shadow-intensity="0.8"
+  {% if include.lighting == "studio" %}environment-image="legacy" shadow-intensity="1"{% else %}shadow-intensity="0.8"{% endif %}
   exposure="1"
   loading="lazy"
   style="height:{{ include.height | default: '420px' }}; max-width:{{ include.max_width | default: '100%' }};">

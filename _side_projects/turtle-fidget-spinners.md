@@ -8,7 +8,7 @@ timeline: "October 2026"
 
 {% include model-viewer.html src="/images/sideProjectImages/turtleFidgetSpinners/spinnerModel/spinnerModel.glb"
    poster="/images/sideProjectImages/turtleFidgetSpinners/spinnerModel/spinnerModelPoster.png"
-   alt="3D model of the TURTLE fidget spinner" orbit="-40deg 55deg 110%" %}
+   alt="3D model of the TURTLE fidget spinner" orbit="-40deg 55deg 110%" lighting="studio" %}
 <p align="center"><em>3D model of the spinner (drag to rotate)</em></p>
 
 **Role:** Team Lead · TURTLE Robotics  
