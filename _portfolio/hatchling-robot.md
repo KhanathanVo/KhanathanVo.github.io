@@ -8,7 +8,7 @@ timeline: "August 2025 – December 2025"
 
 {% include model-viewer.html src="/images/portfolioImages/hatchlingRobot/robotModel/robotModel.glb"
    poster="/images/portfolioImages/hatchlingRobot/robotModel/robotModelPoster.png"
-   alt="3D model of the Hatchling cube-stacking robot" orbit="-40deg 65deg 125%" %}
+   alt="3D model of the Hatchling cube-stacking robot" orbit="-40deg 65deg 125%" lighting="studio" %}
 <p align="center"><em>3D model of the robot (drag to rotate)</em></p>
 
 **Role:** Team Lead · TURTLE Hatchling Development Program  

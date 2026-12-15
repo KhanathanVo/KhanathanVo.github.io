@@ -334,6 +334,11 @@ Read `images/README.md`. In short:
   2. `bash prep_model.sh fixed.glb opt.glb` - compress. Add `--instance false` if the viewer frames
      the model small and off-centre (BLNC, which sits far from the CAD origin).
   3. Poster: screenshot the loaded viewer (`toBlob`) at the starting angle, so it matches.
+  4. Contrast (Khanh, Dec 2026: Hatchling, foam jig and fidget spinner looked "too low contrast"):
+     `python3 shade_glb.py model.glb out.glb --shade 0.8 --saturate 1.8` darkens / deepens the colours of
+     a finished .glb, palette texture included (Hatchling 0.8/1.8, foam jig 0.6, spinner 0.8/1.1), and
+     `lighting="studio"` in the include gives side lighting and a darker shadow (all three use it).
+     Remake the poster after either.
   Look at every model upright and centred before publishing. Models so far: POBS chassis, Mechanical
   Incubator arena, foam cube cutting jig, BLNC rover, TURTLE fidget spinner, Hatchling robot; each
   replaces the page's first image only (the excerpt keeps its CAD image). Only the arena and POBS
