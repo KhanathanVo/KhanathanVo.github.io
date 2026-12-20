@@ -93,7 +93,7 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
 ## CFD
 
 [![ANSYS Fluent body pressure contour on the POBS chassis](/images/portfolioImages/pobs/cfdBodyPressure.png)](/images/portfolioImages/pobs/cfdBodyPressure.png)
-<p align="center"><em>Placeholder caption (click to enlarge)</em></p>
+<p align="center"><em>Surface pressure on POBS at 4 m/s in Ansys Fluent (click to enlarge)</em></p>
 
 - Placeholder bullet
 - Placeholder bullet
