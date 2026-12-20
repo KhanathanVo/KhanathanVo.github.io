@@ -98,15 +98,19 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
 - Placeholder bullet
 - Placeholder bullet
 
-[![Side view of the low-speed wake behind the POBS chassis, shown as a velocity isovolume](/images/portfolioImages/pobs/cfdWakeSideView.png)](/images/portfolioImages/pobs/cfdWakeSideView.png)
-<p align="center"><em>Placeholder caption (click to enlarge)</em></p>
+<div class="img-row" style="margin-bottom:0;">
+  <div class="img-cell" style="flex:1.4204 1 0;">
+    <a href="/images/portfolioImages/pobs/cfdWakeSideView.png"><img src="/images/portfolioImages/pobs/cfdWakeSideView.png" alt="Side view of the low-speed wake behind the POBS chassis, shown as a velocity isovolume" class="img-fill"></a>
+    <em class="cap">Placeholder caption (click to enlarge)</em>
+  </div>
+  <div class="img-cell" style="flex:1.4176 1 0;">
+    <a href="/images/portfolioImages/pobs/cfdWakeTopView.png"><img src="/images/portfolioImages/pobs/cfdWakeTopView.png" alt="Top view of the low-speed wake behind the POBS chassis, shown as a velocity isovolume" class="img-fill"></a>
+    <em class="cap">Placeholder caption (click to enlarge)</em>
+  </div>
+</div>
 
 - Placeholder bullet
 - Placeholder bullet
-
-[![Top view of the low-speed wake behind the POBS chassis, shown as a velocity isovolume](/images/portfolioImages/pobs/cfdWakeTopView.png)](/images/portfolioImages/pobs/cfdWakeTopView.png)
-<p align="center"><em>Placeholder caption (click to enlarge)</em></p>
-
 - Placeholder bullet
 - Placeholder bullet
 
