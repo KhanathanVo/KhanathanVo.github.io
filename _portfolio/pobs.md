@@ -93,7 +93,7 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
 ## CFD
 
 [![ANSYS Fluent body pressure contour on the POBS chassis](/images/portfolioImages/pobs/cfdBodyPressure.png)](/images/portfolioImages/pobs/cfdBodyPressure.png)
-<p align="center"><em>Surface pressure on POBS at 4 m/s in Ansys Fluent (click to enlarge)</em></p>
+<p align="center"><em>Surface pressure on POBS at 4 m/s in Ansys Fluent</em></p>
 
 - Placeholder bullet
 - Placeholder bullet
@@ -101,13 +101,12 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
 <div class="img-row" style="margin-bottom:0;">
   <div class="img-cell" style="flex:1.4204 1 0;">
     <a href="/images/portfolioImages/pobs/cfdWakeSideView.png"><img src="/images/portfolioImages/pobs/cfdWakeSideView.png" alt="Side view of the low-speed wake behind the POBS chassis, shown as a velocity isovolume" class="img-fill"></a>
-    <em class="cap">Low-speed wake (below 3 m/s), side view (click to enlarge)</em>
   </div>
   <div class="img-cell" style="flex:1.4176 1 0;">
     <a href="/images/portfolioImages/pobs/cfdWakeTopView.png"><img src="/images/portfolioImages/pobs/cfdWakeTopView.png" alt="Top view of the low-speed wake behind the POBS chassis, shown as a velocity isovolume" class="img-fill"></a>
-    <em class="cap">Low-speed wake (below 3 m/s), top view (click to enlarge)</em>
   </div>
 </div>
+<p align="center"><em>Low-speed wake (below 3 m/s), side and top views</em></p>
 
 - Placeholder bullet
 - Placeholder bullet
@@ -116,7 +115,6 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
 
 ## Future Plans
 
-- **CFD simulations in ANSYS Fluent** to model flow around the chassis and reduce hydrodynamic drag
 - Wind Tunnel Tests using **TecQuipment AF1300 Subsonic Wind Tunnel**, located in Zachry Common Labs, to validate Reynolds number and drag coefficient.
 - Manufacturing of Chassis parts
 
