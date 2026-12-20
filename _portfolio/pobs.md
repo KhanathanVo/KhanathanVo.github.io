@@ -90,6 +90,30 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
 - Instead of disassembling the hull to reach a component, the whole internal skeleton can be pulled out, worked on, and slid back in. This makes iteration much faster while electrical and software teams manage the layout.
 - A line of 3D-printed polycarbonate rings (green) is placed along the interior walls of the tube as **internal stiffening rings**, splitting the tube into smaller 10 cm sections to increase its resistance to buckling. The current supported tube was calculated to have a **Factor of Safety of 9.08**
 
+## CFD
+
+[![ANSYS Fluent body pressure contour on the POBS chassis](/images/portfolioImages/pobs/cfdBodyPressure.png)](/images/portfolioImages/pobs/cfdBodyPressure.png)
+<p align="center"><em>Placeholder caption (click to enlarge)</em></p>
+
+- Placeholder bullet
+- Placeholder bullet
+
+<div class="img-row" style="margin-bottom:0;">
+  <div class="img-cell" style="flex:1.4204 1 0;">
+    <a href="/images/portfolioImages/pobs/cfdWakeSideView.png"><img src="/images/portfolioImages/pobs/cfdWakeSideView.png" alt="Side view of the low-speed wake behind the POBS chassis, shown as a velocity isovolume" class="img-fill"></a>
+    <em class="cap">Placeholder caption (click to enlarge)</em>
+  </div>
+  <div class="img-cell" style="flex:1.4176 1 0;">
+    <a href="/images/portfolioImages/pobs/cfdWakeTopView.png"><img src="/images/portfolioImages/pobs/cfdWakeTopView.png" alt="Top view of the low-speed wake behind the POBS chassis, shown as a velocity isovolume" class="img-fill"></a>
+    <em class="cap">Placeholder caption (click to enlarge)</em>
+  </div>
+</div>
+
+- Placeholder bullet
+- Placeholder bullet
+- Placeholder bullet
+- Placeholder bullet
+
 ## Future Plans
 
 - **CFD simulations in ANSYS Fluent** to model flow around the chassis and reduce hydrodynamic drag

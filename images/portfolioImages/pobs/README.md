@@ -4,6 +4,11 @@ All images in this folder (made by `scripts/make-image-readmes.py`; rerun it aft
 
 <table>
 <tr>
+<td align="center" valign="bottom"><a href="cfdBodyPressure.png"><img src="cfdBodyPressure.png" width="220" alt="cfdBodyPressure.png"></a><br><sub>cfdBodyPressure.png</sub></td>
+<td align="center" valign="bottom"><a href="cfdWakeSideView.png"><img src="cfdWakeSideView.png" width="220" alt="cfdWakeSideView.png"></a><br><sub>cfdWakeSideView.png</sub></td>
+<td align="center" valign="bottom"><a href="cfdWakeTopView.png"><img src="cfdWakeTopView.png" width="220" alt="cfdWakeTopView.png"></a><br><sub>cfdWakeTopView.png</sub></td>
+</tr>
+<tr>
 <td align="center" valign="bottom"><a href="chassisAssembly.gif"><img src="chassisAssembly.gif" width="220" alt="chassisAssembly.gif"></a><br><sub>chassisAssembly.gif</sub></td>
 <td align="center" valign="bottom"><a href="conceptDrawing.png"><img src="conceptDrawing.png" width="220" alt="conceptDrawing.png"></a><br><sub>conceptDrawing.png</sub></td>
 <td align="center" valign="bottom"><a href="frontEndCap.png"><img src="frontEndCap.png" width="220" alt="frontEndCap.png"></a><br><sub>frontEndCap.png</sub></td>
