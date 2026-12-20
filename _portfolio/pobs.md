@@ -92,7 +92,7 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
 
 ## CFD
 
-![ANSYS Fluent body pressure contour on the POBS chassis](/images/portfolioImages/pobs/cfdBodyPressure.png)
+[![ANSYS Fluent body pressure contour on the POBS chassis](/images/portfolioImages/pobs/cfdBodyPressure.png)](/images/portfolioImages/pobs/cfdBodyPressure.png)
 <p align="center"><em>Surface pressure on POBS at 4 m/s in Ansys Fluent</em></p>
 
 - Placeholder bullet
@@ -100,10 +100,10 @@ Each wing of the chassis is a 3D-printed part with a **thin outer skin (5mm thic
 
 <div class="img-row" style="margin-bottom:0;">
   <div class="img-cell" style="flex:1.4204 1 0;">
-    <img src="/images/portfolioImages/pobs/cfdWakeSideView.png" alt="Side view of the low-speed wake behind the POBS chassis, shown as a velocity isovolume" class="img-fill">
+    <a href="/images/portfolioImages/pobs/cfdWakeSideView.png"><img src="/images/portfolioImages/pobs/cfdWakeSideView.png" alt="Side view of the low-speed wake behind the POBS chassis, shown as a velocity isovolume" class="img-fill"></a>
   </div>
   <div class="img-cell" style="flex:1.4176 1 0;">
-    <img src="/images/portfolioImages/pobs/cfdWakeTopView.png" alt="Top view of the low-speed wake behind the POBS chassis, shown as a velocity isovolume" class="img-fill">
+    <a href="/images/portfolioImages/pobs/cfdWakeTopView.png"><img src="/images/portfolioImages/pobs/cfdWakeTopView.png" alt="Top view of the low-speed wake behind the POBS chassis, shown as a velocity isovolume" class="img-fill"></a>
   </div>
 </div>
 <p align="center"><em>Low-speed wake (below 3 m/s), side and top views</em></p>
